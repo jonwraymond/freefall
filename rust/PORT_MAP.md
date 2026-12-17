@@ -44,6 +44,7 @@ predicates, full case folding, the Mn category (`rust/oracles/tools/*gen*.py`).
 | `rust/egress-rs` | `safety/egress.py` — which providers and deciders a caller may pick: what stays on this computer (`is_local`, `stt_is_local`), `keep_local` / `keep_unnamed_local`, the allow-list `check`; plus `config.split_spec`, `config._is_loopback`, `config.check_base_url` | 3,025 (3025/3025) | 1.6x | `fc3a13e` |
 | `rust/prompt-rs` | `brain/prompt.py` — the planner prompt assembled per OS, client and mode (`system_prompt`: the app client's `open` lines, the overlay and element sections, the pointer lane, the language hint) and the per-turn context (`build_context`: task, transcript, notes, the user's app notes, the screenshot line in pixels or on the 0-1000 grid, cursor, elements, held modifiers, confirmed commands, feedback, hints, the mode line) plus `plain_note`; the speech-to-text language table it reads | 3,133 (3133/3133) | 0.8x | `c330576` |
 | `rust/catalog-rs` | `catalog.py`'s parsing — `parse` over OpenRouter and Vercel answers (which models drive Freefall: text output, image input, tools, context), `Catalog.filtered`, `Model.drives_freefall`, `_valid_cached_model`, `to_json` with its date line | 1,795 (1795/1795) | 1.9x | `0e4a92a` |
+| `rust/questions-rs` | `decide/base.py`'s five standard questions (`addressed_to_agent`, `target`, `step_done`, `risk`, `needs_replan`) — the wording every backend sees, in one place | 67 (67/67) | 0.6x | `06ed2be` |
 
 `commands.py` (581 lines) and `act/keys.py`'s `parse_combo` are **not
 duplicated**: upstream's `clients/brain/lines` already has `commands.rs` and
@@ -104,10 +105,9 @@ Data-only surfaces (the API change `analyze` names for a class):
    `element_dialog` with the `ACTIONABLE` / `MUTATING` sets. Order: move
    `readings` and `redact` into plain library crates, port the gate's fast-path
    name checks as their own unit, then routines.
-2. **`decide/base.py` (141)** — the `Question` / `Answer` constructors (small, pure).
-3. **`safety/`** rules beyond the gate upstream ports (confirm-before-send and
+2. **`safety/`** rules beyond the gate upstream ports (confirm-before-send and
    the rest): each needs the same risk-word machinery as (1).
-4. `app_notes.py`'s validation (`app_key`, `shown_name_hint`, `_check_app`,
+3. `app_notes.py`'s validation (`app_key`, `shown_name_hint`, `_check_app`,
    `_check_line`) as data-only; the rest of the module is file I/O.
    units, if the brain's Rust consumers want them.
 
