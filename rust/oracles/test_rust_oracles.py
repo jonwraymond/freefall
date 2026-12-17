@@ -163,3 +163,55 @@ def test_redact_facade_is_the_live_module_with_the_values_passed_in() -> None:
     exc.request = types.SimpleNamespace(url=types.SimpleNamespace(host="h"))
     assert facade.error_text_flat("ValueError", str(exc), "h", 300) == live.error_text(exc, 300)
     assert facade.error_text_flat("ValueError", str(exc), None, 20) == live.error_text(exc, 20)
+
+
+# ---- local decider -------------------------------------------------------------
+
+
+def test_decide_local_oracle_is_the_live_module() -> None:
+    """`rust/oracles/decide_local/local_source.py` is `src/freefall/decide/local.py`
+    verbatim but for its two relative imports, made absolute."""
+    oracle = (ROOT / "rust/oracles/decide_local/local_source.py").read_text()
+    live = (ROOT / "src/freefall/decide/local.py").read_text()
+    assert oracle == live.replace(
+        "from ..types import Frame\nfrom .base import Answer, Question\n",
+        "from freefall.types import Frame\nfrom freefall.decide.base import Answer, Question\n",
+    )
+
+
+def test_decide_local_patterns_rs_is_what_the_module_compiles() -> None:
+    """The generated Rust constants are the live regex sources and lookalikes."""
+    import importlib
+
+    from freefall.decide import local as live  # noqa: E402
+
+    sys.path.insert(0, str(ROOT / "rust/oracles/tools"))
+    gen = importlib.import_module("decide_local_gen_patterns")
+    rs = (ROOT / "rust/decide-local-rs/src/port/patterns.rs").read_text()
+    for name, rx in gen.NAMES:
+        assert f"pub const {name}: &str = " in rs, name
+    for a, b in live._LOOKALIKES.items():
+        assert f"('{chr(a)}', '{b}')" in rs
+    assert "BACKS_OUT" not in rs  # not this unit's surface
+
+
+def test_decide_local_hook_agrees_with_the_live_module() -> None:
+    """The facade's decide_flat is LocalDecider.decide without the clock."""
+    import asyncio  # noqa: F401
+    import importlib
+
+    from freefall.decide.base import Question  # noqa: E402
+    from freefall.decide.local import LocalDecider  # noqa: E402
+
+    sys.path.insert(0, str(ROOT / "rust/oracles"))
+    facade = importlib.import_module("decide_local.local")
+    flat = [
+        {"name": "addressed_to_agent", "kind": "predicate", "instructions": "", "options": None, "levels": None},
+        {"name": "target", "kind": "choice", "instructions": "Which?", "options": ["Save As", "Open Recent"], "levels": None},
+        {"name": "risk", "kind": "score", "instructions": "", "options": None, "levels": 4},
+    ]
+    out = facade.decide_flat(flat, "open the recent file and send it")
+    real = asyncio.run(LocalDecider().decide([Question(**q) for q in flat], text="open the recent file and send it"))
+    for a, r in zip(out, real):
+        assert (a["probability"], a["choice"], a["probabilities"], a["score"]) == (r.probability, r.choice, r.probabilities, r.score)
+    assert facade.decider_name() == LocalDecider.name == "local"

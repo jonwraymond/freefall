@@ -7,6 +7,7 @@ publish = false
 description = "Python str predicates (isdigit, isalpha, isalnum, isupper, islower) exact over every code point, for the Rust ports of the freefall brain"
 
 [dependencies]
+unicode-normalization = "=0.1.22"
 freefall-pycompat = { path = "../../clients/brain/pycompat" }
 unicode-general-category = "0.6"
 

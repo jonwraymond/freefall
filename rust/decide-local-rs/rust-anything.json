@@ -1,0 +1,175 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/freefall",
+  "unit": "rust/oracles/decide_local/",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "decide-local-rs",
+  "exports": [
+    {
+      "name": "decide_flat",
+      "file": "rust/oracles/decide_local/local.py",
+      "line": 16,
+      "params": [
+        {
+          "name": "questions",
+          "ts_type": "dict[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "dict[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "decider_name",
+      "file": "rust/oracles/decide_local/local.py",
+      "line": 44,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "normalize",
+      "file": "rust/oracles/decide_local/local_source.py",
+      "line": 163,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "strip_marks",
+      "file": "rust/oracles/decide_local/local_source.py",
+      "line": 171,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "readings",
+      "file": "rust/oracles/decide_local/local_source.py",
+      "line": 184,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "risky",
+      "file": "rust/oracles/decide_local/local_source.py",
+      "line": 196,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "imperative",
+      "file": "rust/oracles/decide_local/local_source.py",
+      "line": 213,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "risk_level",
+      "file": "rust/oracles/decide_local/local_source.py",
+      "line": 217,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "levels",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "5"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "create",
+      "file": "rust/oracles/decide_local/local_source.py",
+      "line": 258,
+      "reason": "needs the config object"
+    },
+    {
+      "name": "LocalDecider",
+      "file": "rust/oracles/decide_local/local_source.py",
+      "line": 227,
+      "reason": "class: async class; decide_flat is the data-only export"
+    }
+  ]
+}

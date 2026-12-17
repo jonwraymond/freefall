@@ -3,9 +3,10 @@
 //! for the digit arithmetic)
 //! (`rust/oracles/tools/pytext_gen_fixture.py` writes the fixture).
 
-use freefall_pytext::{holds, is_alnum, is_alpha, is_digit, is_lower, is_upper};
+use freefall_pytext::unicodedata::{is_mn, nfc, nfd, nfkc};
+use freefall_pytext::{casefold, holds, is_alnum, is_alpha, is_digit, is_lower, is_upper};
 use serde_json::Value;
-use std::collections::BTreeSet;
+use std::collections::{BTreeMap, BTreeSet};
 
 type Table = Vec<(u32, u32)>;
 
@@ -81,5 +82,70 @@ fn digit_not_decimal_table_is_pythons() {
         .map(|c| c as u32)
         .collect();
     assert_eq!(want.len(), 128);
+    assert_eq!(got, want);
+}
+
+fn changes(f: &Value, key: &str) -> Vec<(u32, String)> {
+    f[key]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|r| {
+            (
+                r[0].as_u64().unwrap() as u32,
+                r[1].as_str().unwrap().to_string(),
+            )
+        })
+        .collect()
+}
+
+/// Over every code point: the function equals the fixture's mapping where the
+/// fixture has one, and the code point itself where it has none.
+fn check_all(f: &Value, key: &str, what: &str, mut fun: impl FnMut(char) -> String) {
+    let table: BTreeMap<u32, String> = changes(f, key).into_iter().collect();
+    let mut mismatches = 0;
+    for c in code_points() {
+        let got = fun(c);
+        let cp = c as u32;
+        let want = table.get(&cp).cloned().unwrap_or_else(|| c.to_string());
+        if got != want {
+            mismatches += 1;
+            if mismatches <= 15 {
+                eprintln!("U+{cp:04X} {what}: rust {got:?}, python {want:?}");
+            }
+        }
+    }
+    assert_eq!(
+        mismatches, 0,
+        "{mismatches} {what} mismatches over the code point space"
+    );
+}
+
+#[test]
+fn every_code_point_casefolds_like_python() {
+    check_all(&fixture(), "casefold", "casefold", |c| {
+        casefold(&c.to_string())
+    });
+}
+
+#[test]
+fn every_code_point_normalizes_like_python() {
+    let f = fixture();
+    check_all(&f, "nfc", "NFC", |c| nfc(&c.to_string()));
+    check_all(&f, "nfd", "NFD", |c| nfd(&c.to_string()));
+    check_all(&f, "nfkc", "NFKC", |c| nfkc(&c.to_string()));
+}
+
+#[test]
+fn mn_table_is_pythons() {
+    let f = fixture();
+    let want: BTreeSet<u32> = ranges(&f, "is_mn")
+        .iter()
+        .flat_map(|(a, b)| *a..=*b)
+        .collect();
+    let got: BTreeSet<u32> = code_points()
+        .filter(|&c| is_mn(c))
+        .map(|c| c as u32)
+        .collect();
     assert_eq!(got, want);
 }

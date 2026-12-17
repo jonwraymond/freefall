@@ -17,6 +17,7 @@
 mod tables;
 
 pub use tables::holds;
+pub mod unicodedata;
 
 /// `str.isdigit()`: a decimal digit or a Numeric_Type Digit character.
 pub fn is_digit(c: char) -> bool {
@@ -41,4 +42,10 @@ pub fn is_upper(c: char) -> bool {
 /// `str.islower()` of one character: the Lowercase property.
 pub fn is_lower(c: char) -> bool {
     tables::islower(c)
+}
+
+/// `str.casefold()`: full Unicode case folding (Paßwort → passwort, ß → ss),
+/// where Rust's `to_lowercase` keeps ß. Python's own mappings (`tables.rs`).
+pub fn casefold(s: &str) -> String {
+    tables::casefold(s)
 }
