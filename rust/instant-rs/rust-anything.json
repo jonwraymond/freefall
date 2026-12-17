@@ -1,0 +1,204 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/freefall",
+  "unit": "rust/oracles/instant/",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "instant-rs",
+  "exports": [
+    {
+      "name": "match_flat",
+      "file": "rust/oracles/instant/instant.py",
+      "line": 16,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "last_scroll",
+          "ts_type": "dict | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "now",
+          "ts_type": "number | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "platform",
+          "ts_type": "string | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "app",
+          "ts_type": "string | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "dict | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "plan_lines",
+      "file": "rust/oracles/instant/instant.py",
+      "line": 24,
+      "params": [
+        {
+          "name": "intent",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "width",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "height",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "pointer",
+          "ts_type": "unknown[] | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "pointer_in_frame_flat",
+      "file": "rust/oracles/instant/instant.py",
+      "line": 29,
+      "params": [
+        {
+          "name": "gx",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "gy",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "frame",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "displays",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "int[] | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "is_browser",
+      "file": "rust/oracles/instant/instant_source.py",
+      "line": 139,
+      "params": [
+        {
+          "name": "app",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolve_platform",
+      "file": "rust/oracles/instant/platforms_source.py",
+      "line": 22,
+      "params": [
+        {
+          "name": "platform",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "match",
+      "file": "rust/oracles/instant/instant_source.py",
+      "line": 190,
+      "reason": "returns an Intent object; match_flat is the data-only export"
+    },
+    {
+      "name": "plan",
+      "file": "rust/oracles/instant/instant_source.py",
+      "line": 375,
+      "reason": "takes an Intent; plan_lines is the data-only export"
+    },
+    {
+      "name": "pointer_in_frame",
+      "file": "rust/oracles/instant/instant_source.py",
+      "line": 418,
+      "reason": "takes a Frame object; pointer_in_frame_flat is the data-only export"
+    },
+    {
+      "name": "InstantError",
+      "file": "rust/oracles/instant/instant_source.py",
+      "line": 164,
+      "reason": "class: inherits from ValueError"
+    },
+    {
+      "name": "Intent",
+      "file": "rust/oracles/instant/instant_source.py",
+      "line": 169,
+      "reason": "class: decorated with `@dataclass`, public class attribute `button`, public class attribute `count`, public class attribute `dx`, public class attribute `dy`, public class attribute `keys`, public class attribute `kind`, public class attribute `pages`, public class attribute `scale`, public class attribute `text`"
+    },
+    {
+      "name": "local_platform",
+      "file": "rust/oracles/instant/platforms_source.py",
+      "line": 17,
+      "reason": "reads sys.platform; the brain's own OS"
+    }
+  ]
+}

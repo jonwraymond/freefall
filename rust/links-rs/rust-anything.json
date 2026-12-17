@@ -7,9 +7,27 @@
   "crate_name": "links-rs",
   "exports": [
     {
-      "name": "instant_link",
+      "name": "is_tld",
       "file": "rust/oracles/links/links.py",
-      "line": 16,
+      "line": 14,
+      "params": [
+        {
+          "name": "label",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "instant_link",
+      "file": "rust/oracles/links/open_links_source.py",
+      "line": 17,
       "params": [
         {
           "name": "name",
@@ -26,8 +44,8 @@
     },
     {
       "name": "link_error",
-      "file": "rust/oracles/links/links.py",
-      "line": 21,
+      "file": "rust/oracles/links/open_links_source.py",
+      "line": 37,
       "params": [
         {
           "name": "name",
@@ -37,24 +55,6 @@
         }
       ],
       "returns": "string | undefined",
-      "is_async": false,
-      "is_generator": false,
-      "type_params": [],
-      "uses_instanceof": false
-    },
-    {
-      "name": "is_tld",
-      "file": "rust/oracles/links/links.py",
-      "line": 26,
-      "params": [
-        {
-          "name": "label",
-          "ts_type": "string",
-          "optional": false,
-          "rest": false
-        }
-      ],
-      "returns": "boolean",
       "is_async": false,
       "is_generator": false,
       "type_params": [],

@@ -1,26 +1,14 @@
-"""Oracle for `freefall.open_links` and `freefall.tlds`: the pure URL rules for `open`.
-
-`rust-anything` ports one directory as one unit, and `src/freefall/` holds the
-async CLI and server next to these rules. This module re-exposes exactly the
-pure functions of the two modules (and the TLD table behind a function), so
-the Rust port is recorded and diffed against the real code. No logic lives
-here: every function calls `freefall`.
+"""The data-only surface of `freefall.open_links` and `freefall.tlds`: the TLD
+table behind a function. The two modules themselves sit next to this file,
+verbatim but for one import made relative to the copy (`open_links_source.py`,
+`tlds_source.py`; test_rust_oracles.py asserts both), so `instant_link` and
+`link_error` are exported from the module and recorded against the real code.
 """
 
-from freefall import open_links as _links
-from freefall.tlds import TLDS
+from __future__ import annotations
 
-__all__ = ["instant_link", "is_tld", "link_error"]
-
-
-def instant_link(name: str) -> str | None:
-    """`freefall.open_links.instant_link`."""
-    return _links.instant_link(name)
-
-
-def link_error(name: str) -> str | None:
-    """`freefall.open_links.link_error`."""
-    return _links.link_error(name)
+from .open_links_source import instant_link, link_error  # noqa: F401
+from .tlds_source import TLDS
 
 
 def is_tld(label: str) -> bool:

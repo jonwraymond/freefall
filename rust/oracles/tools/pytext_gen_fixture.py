@@ -23,7 +23,7 @@ PREDICATES = ("isdigit", "isalpha", "isalnum", "isupper", "islower")
 # Also in the fixture, for the parity test's set arithmetic.
 FIXTURE_ONLY = ("isdecimal",)
 # In tables.rs: `unicodedata.category(c) == "Mn"`, the marks `strip_marks` drops.
-TABLE_PREDICATES = PREDICATES + ("is_mn",)
+TABLE_PREDICATES = PREDICATES + ("is_mn", "nonprintable")
 
 
 def casefold_table() -> list[list]:
@@ -35,6 +35,28 @@ def casefold_table() -> list[list]:
         if f != c:
             out.append([cp, f])
     return out
+
+
+def nonprintable_ranges() -> list[list[int]]:
+    """The code points where `str.isprintable()` is false for one character
+    (categories Cc, Cf, Cs, Co, Cn, Zl, Zp; the space U+0020 is printable)."""
+    out: list[list[int]] = []
+    start: int | None = None
+    for cp in range(sys.maxunicode + 1):
+        bad = not chr(cp).isprintable()
+        if bad and start is None:
+            start = cp
+        elif not bad and start is not None:
+            out.append([start, cp - 1])
+            start = None
+    if start is not None:
+        out.append([start, sys.maxunicode])
+    return out
+
+
+def digit_values() -> list[list[int]]:
+    """Every code point with a decimal digit value: [cp, value] (`int()` reads them)."""
+    return [[cp, unicodedata.digit(chr(cp))] for cp in range(sys.maxunicode + 1) if chr(cp).isdecimal()]
 
 
 def normalization_changes(form: str) -> list[list]:
@@ -89,6 +111,20 @@ pub fn casefold(s: &str) -> String {
         }
     }
     out
+}
+
+/// `unicodedata.digit(c)`: the decimal value of a digit, when it is one
+/// ({ndigits} code points, sorted). `int()` reads them all.
+#[rustfmt::skip]
+pub const DIGIT_VALUES: &[(u32, u8)] = &[{digits}];
+
+/// The decimal value of a digit code point.
+pub fn digit_value(c: char) -> Option<u8> {
+    let cp = c as u32;
+    DIGIT_VALUES
+        .binary_search_by_key(&cp, |(k, _)| *k)
+        .ok()
+        .map(|i| DIGIT_VALUES[i].1)
 }
 
 /// Whether `cp` is in the sorted `ranges`.
@@ -158,6 +194,7 @@ def mn_ranges() -> list[list[int]]:
 def main() -> None:
     tables = {pred: ranges(pred) for pred in PREDICATES + FIXTURE_ONLY}
     tables["is_mn"] = mn_ranges()
+    tables["nonprintable"] = nonprintable_ranges()
     # The digits Python reads that are not decimal digits (Nd): superscripts,
     # subscripts and the like (Numeric_Type Digit), for the parity test.
     extra = [cp for cp in range(sys.maxunicode + 1) if chr(cp).isdigit() and not chr(cp).isdecimal()]
@@ -166,6 +203,7 @@ def main() -> None:
         "ranges": tables,
         "digit_not_decimal": extra,
         "casefold": casefold_table(),
+        "digit_values": digit_values(),
         "nfc": normalization_changes("NFC"),
         "nfd": normalization_changes("NFD"),
         "nfkc": normalization_changes("NFKC"),
@@ -176,13 +214,24 @@ def main() -> None:
     for pred in TABLE_PREDICATES:
         compact = ",".join(f"{a:X}" if a == b else f"{a:X}-{b:X}" for a, b in tables[pred])
         block = ONE_TABLE
-        doc = f"`str.{pred}()`" if pred in PREDICATES else '`unicodedata.category(c) == "Mn"`'
-        doc2 = f"`str.{pred}()` over Python's own table." if pred in PREDICATES else "A nonspacing mark (category Mn), over Python\'s own table."
+        if pred in PREDICATES:
+            doc, doc2 = f"`str.{pred}()`", f"`str.{pred}()` over Python's own table."
+        elif pred == "nonprintable":
+            doc, doc2 = "Where `str.isprintable()` is false for one character", "A code point `str.isprintable()` reads as not printable, over Python\'s own table."
+        else:
+            doc, doc2 = '`unicodedata.category(c) == "Mn"`', "A nonspacing mark (category Mn), over Python\'s own table."
         for key, value in (("pred", pred), ("const", pred.upper()), ("compact", compact), ("count", str(len(tables[pred]))), ("doc", doc), ("doc2", doc2)):
             block = block.replace("{" + key + "}", value)
         blocks.append(block)
     cf = ",".join(f'({cp:#x},"{folded}")' for cp, folded in cases["casefold"])
-    text = TABLES_RS.replace("{tables}", "".join(blocks)).replace("{count}", str(len(cases["casefold"]))).replace("{entries}", cf)
+    digits = ",".join(f'({cp:#x},{v})' for cp, v in cases["digit_values"])
+    text = (
+        TABLES_RS.replace("{tables}", "".join(blocks))
+        .replace("{count}", str(len(cases["casefold"])))
+        .replace("{entries}", cf)
+        .replace("{ndigits}", str(len(cases["digit_values"])))
+        .replace("{digits}", digits)
+    )
     RS.write_text(text)
     print(
         f"wrote {OUT}: "

@@ -38,6 +38,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "freefall-links"
+version = "0.1.0"
+dependencies = [
+ "freefall-pycompat",
+ "freefall-pyurl",
+]
+
+[[package]]
 name = "freefall-pycompat"
 version = "0.3.0"
 dependencies = [
@@ -68,8 +76,7 @@ checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
 name = "links-rs"
 version = "0.1.0"
 dependencies = [
- "freefall-pycompat",
- "freefall-pyurl",
+ "freefall-links",
  "pyo3",
 ]
 

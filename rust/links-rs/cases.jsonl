@@ -1,325 +1,3 @@
-{"fn": "instant_link", "args": ["line1\nline2"], "ok": null}
-{"fn": "instant_link", "args": ["HELLO😀"], "ok": null}
-{"fn": "instant_link", "args": ["a"], "ok": null}
-{"fn": "instant_link", "args": ["abc"], "ok": null}
-{"fn": "instant_link", "args": ["hello"], "ok": null}
-{"fn": "instant_link", "args": ["Hello World"], "ok": null}
-{"fn": "instant_link", "args": [""], "ok": null}
-{"fn": "instant_link", "args": ["ΣΊΣΥΦΟΣİstanbul"], "ok": null}
-{"fn": "instant_link", "args": ["src/a/b.ts"], "ok": null}
-{"fn": "instant_link", "args": ["tab\tseparated"], "ok": null}
-{"fn": "instant_link", "args": ["ΣΊΣΥΦΟΣ"], "ok": null}
-{"fn": "instant_link", "args": ["a..b"], "ok": null}
-{"fn": "instant_link", "args": ["emoji 👍🏽 mix"], "ok": null}
-{"fn": "instant_link", "args": [":"], "ok": null}
-{"fn": "instant_link", "args": ["key_name-1"], "ok": null}
-{"fn": "instant_link", "args": ["line1\nline2HELLO"], "ok": null}
-{"fn": "instant_link", "args": ["  padded  "], "ok": null}
-{"fn": "instant_link", "args": ["{name} has {count} items"], "ok": null}
-{"fn": "instant_link", "args": ["İstanbul"], "ok": null}
-{"fn": "instant_link", "args": ["﻿bom"], "ok": null}
-{"fn": "instant_link", "args": ["trailing."], "ok": null}
-{"fn": "instant_link", "args": ["a😀b😀c"], "ok": null}
-{"fn": "instant_link", "args": ["ünïcödé"], "ok": null}
-{"fn": "instant_link", "args": [".leading"], "ok": null}
-{"fn": "instant_link", "args": ["﻿bom😀"], "ok": null}
-{"fn": "instant_link", "args": ["hello world"], "ok": null}
-{"fn": "instant_link", "args": ["ab"], "ok": null}
-{"fn": "instant_link", "args": ["./x/**/*.json"], "ok": null}
-{"fn": "instant_link", "args": ["key_name-1trailing."], "ok": null}
-{"fn": "instant_link", "args": ["İstanbul./x/**/*.json"], "ok": null}
-{"fn": "instant_link", "args": ["﻿bomsrc/a/b.ts"], "ok": null}
-{"fn": "instant_link", "args": ["hello world😀"], "ok": null}
-{"fn": "instant_link", "args": ["İstanbul{name} has {count} items"], "ok": null}
-{"fn": "instant_link", "args": ["日本語のテキスト﻿bom"], "ok": null}
-{"fn": "instant_link", "args": ["😀"], "ok": null}
-{"fn": "instant_link", "args": ["ns:key.path"], "ok": "ns:key.path"}
-{"fn": "instant_link", "args": ["HELLO"], "ok": null}
-{"fn": "instant_link", "args": ["éa.b.c"], "ok": null}
-{"fn": "instant_link", "args": ["src/a/b.tstrailing."], "ok": null}
-{"fn": "instant_link", "args": ["日本語のテキスト"], "ok": null}
-{"fn": "instant_link", "args": ["éHello World"], "ok": null}
-{"fn": "instant_link", "args": ["a..ba:b:c"], "ok": "a..ba:b:c"}
-{"fn": "instant_link", "args": ["key_name-1日本語のテキスト"], "ok": null}
-{"fn": "instant_link", "args": ["a:b:c"], "ok": "a:b:c"}
-{"fn": "instant_link", "args": ["straße"], "ok": null}
-{"fn": "instant_link", "args": ["é"], "ok": null}
-{"fn": "instant_link", "args": ["a..bns:key.path"], "ok": "a..bns:key.path"}
-{"fn": "instant_link", "args": ["😀hello world"], "ok": null}
-{"fn": "instant_link", "args": ["Hello Worldline1\nline2"], "ok": null}
-{"fn": "instant_link", "args": ["tab\tseparated:"], "ok": null}
-{"fn": "instant_link", "args": ["ns:key.pathtrailing."], "ok": "ns:key.pathtrailing."}
-{"fn": "instant_link", "args": ["abemoji 👍🏽 mix"], "ok": null}
-{"fn": "instant_link", "args": ["ΣΊΣΥΦΟΣünïcödé"], "ok": null}
-{"fn": "instant_link", "args": ["a😀b😀ctrailing."], "ok": null}
-{"fn": "instant_link", "args": ["ab{name} has {count} items"], "ok": null}
-{"fn": "instant_link", "args": ["ns:key.path﻿bom"], "ok": "ns:key.path﻿bom"}
-{"fn": "instant_link", "args": ["﻿bomhello"], "ok": null}
-{"fn": "instant_link", "args": [":{name} has {count} items"], "ok": null}
-{"fn": "instant_link", "args": ["ünïcödéHELLO"], "ok": null}
-{"fn": "instant_link", "args": ["tab\tseparated  padded  "], "ok": null}
-{"fn": "instant_link", "args": ["src/a/b.tsa:b:c"], "ok": null}
-{"fn": "instant_link", "args": ["ΣΊΣΥΦΟΣline1\nline2"], "ok": null}
-{"fn": "instant_link", "args": ["./x/**/*.jsona😀b😀c"], "ok": null}
-{"fn": "instant_link", "args": ["{name} has {count} itemshello world"], "ok": null}
-{"fn": "instant_link", "args": [":line1\nline2"], "ok": null}
-{"fn": "instant_link", "args": ["./x/**/*.jsonHello World"], "ok": null}
-{"fn": "instant_link", "args": ["tab\tseparatedhello"], "ok": null}
-{"fn": "instant_link", "args": ["a.b.c"], "ok": null}
-{"fn": "instant_link", "args": ["😀a.b.c"], "ok": null}
-{"fn": "instant_link", "args": ["Hello WorldHello World"], "ok": null}
-{"fn": "instant_link", "args": ["aba😀b😀c"], "ok": null}
-{"fn": "instant_link", "args": ["HELLOünïcödé"], "ok": null}
-{"fn": "instant_link", "args": ["ΣΊΣΥΦΟΣ{name} has {count} items"], "ok": null}
-{"fn": "instant_link", "args": ["a..bİstanbul"], "ok": null}
-{"fn": "instant_link", "args": ["src/a/b.tsline1\nline2"], "ok": null}
-{"fn": "instant_link", "args": ["a.leading"], "ok": null}
-{"fn": "instant_link", "args": ["straßestraße"], "ok": null}
-{"fn": "instant_link", "args": [":﻿bom"], "ok": null}
-{"fn": "instant_link", "args": ["a.b.ca..b"], "ok": null}
-{"fn": "instant_link", "args": ["😀  padded  "], "ok": null}
-{"fn": "instant_link", "args": ["ahello"], "ok": null}
-{"fn": "instant_link", "args": ["ΣΊΣΥΦΟΣHello World"], "ok": null}
-{"fn": "instant_link", "args": ["abc  padded  "], "ok": null}
-{"fn": "instant_link", "args": ["HELLOemoji 👍🏽 mix"], "ok": null}
-{"fn": "instant_link", "args": ["tab\tseparatedline1\nline2"], "ok": null}
-{"fn": "instant_link", "args": ["日本語のテキストHELLO"], "ok": null}
-{"fn": "instant_link", "args": ["emoji 👍🏽 mixsrc/a/b.ts"], "ok": null}
-{"fn": "instant_link", "args": ["ababc"], "ok": null}
-{"fn": "instant_link", "args": ["straßetab\tseparated"], "ok": null}
-{"fn": "instant_link", "args": ["emoji 👍🏽 mix.leading"], "ok": null}
-{"fn": "instant_link", "args": ["trailing../x/**/*.json"], "ok": null}
-{"fn": "instant_link", "args": ["./x/**/*.jsonabc"], "ok": null}
-{"fn": "instant_link", "args": [":a..b"], "ok": null}
-{"fn": "instant_link", "args": ["{name} has {count} itemsa😀b😀c"], "ok": null}
-{"fn": "instant_link", "args": [":abc"], "ok": null}
-{"fn": "instant_link", "args": ["😀日本語のテキスト"], "ok": null}
-{"fn": "instant_link", "args": ["a😀b😀c.leading"], "ok": null}
-{"fn": "instant_link", "args": ["a.b.c:"], "ok": "a.b.c:"}
-{"fn": "instant_link", "args": ["a.b.ca😀b😀c"], "ok": null}
-{"fn": "instant_link", "args": ["  padded  日本語のテキスト"], "ok": null}
-{"fn": "instant_link", "args": ["ns:key.pathab"], "ok": "ns:key.pathab"}
-{"fn": "instant_link", "args": ["ns:key.pathhello"], "ok": "ns:key.pathhello"}
-{"fn": "instant_link", "args": ["a😀b😀c:"], "ok": null}
-{"fn": "instant_link", "args": ["straßekey_name-1"], "ok": null}
-{"fn": "instant_link", "args": ["aabc"], "ok": null}
-{"fn": "instant_link", "args": ["İstanbulabc"], "ok": null}
-{"fn": "instant_link", "args": ["tab\tseparatedtrailing."], "ok": null}
-{"fn": "instant_link", "args": ["line1\nline2hello"], "ok": null}
-{"fn": "instant_link", "args": ["Hello Worlda"], "ok": null}
-{"fn": "instant_link", "args": [":hello"], "ok": null}
-{"fn": "instant_link", "args": ["straßea:b:c"], "ok": null}
-{"fn": "instant_link", "args": ["{name} has {count} itemsHELLO"], "ok": null}
-{"fn": "instant_link", "args": ["hello world  padded  "], "ok": null}
-{"fn": "instant_link", "args": ["ahello world"], "ok": null}
-{"fn": "instant_link", "args": ["  padded  a"], "ok": null}
-{"fn": "instant_link", "args": ["a😀b😀cemoji 👍🏽 mix"], "ok": null}
-{"fn": "instant_link", "args": ["İstanbulHELLO"], "ok": null}
-{"fn": "instant_link", "args": ["aHELLO"], "ok": null}
-{"fn": "instant_link", "args": ["a.b.ca"], "ok": "https://a.b.ca"}
-{"fn": "instant_link", "args": ["a:b:cΣΊΣΥΦΟΣ"], "ok": "a:b:cΣΊΣΥΦΟΣ"}
-{"fn": "instant_link", "args": ["ns:key.pathé"], "ok": "ns:key.pathé"}
-{"fn": "instant_link", "args": ["ünïcödéns:key.path"], "ok": null}
-{"fn": "instant_link", "args": ["﻿bomhello world"], "ok": null}
-{"fn": "instant_link", "args": ["HELLOabc"], "ok": null}
-{"fn": "instant_link", "args": ["tab\tseparatedİstanbul"], "ok": null}
-{"fn": "instant_link", "args": ["😀straße"], "ok": null}
-{"fn": "instant_link", "args": ["a..bline1\nline2"], "ok": null}
-{"fn": "instant_link", "args": ["key_name-1😀"], "ok": null}
-{"fn": "instant_link", "args": [":.leading"], "ok": null}
-{"fn": "instant_link", "args": ["straße:"], "ok": null}
-{"fn": "instant_link", "args": ["straßetrailing."], "ok": null}
-{"fn": "instant_link", "args": ["ns:key.pathstraße"], "ok": "ns:key.pathstraße"}
-{"fn": "instant_link", "args": ["  padded  İstanbul"], "ok": null}
-{"fn": "instant_link", "args": [".leadinga.b.c"], "ok": null}
-{"fn": "instant_link", "args": ["İstanbultrailing."], "ok": null}
-{"fn": "instant_link", "args": ["  padded  tab\tseparated"], "ok": null}
-{"fn": "instant_link", "args": ["key_name-1ab"], "ok": null}
-{"fn": "instant_link", "args": ["a:b:ca.b.c"], "ok": "a:b:ca.b.c"}
-{"fn": "instant_link", "args": ["Hello Worldemoji 👍🏽 mix"], "ok": null}
-{"fn": "instant_link", "args": ["a😀b😀cünïcödé"], "ok": null}
-{"fn": "instant_link", "args": ["tab\tseparatedns:key.path"], "ok": null}
-{"fn": "instant_link", "args": ["HELLOtrailing."], "ok": null}
-{"fn": "instant_link", "args": [":hello world"], "ok": null}
-{"fn": "instant_link", "args": ["abcé"], "ok": null}
-{"fn": "instant_link", "args": ["﻿bom日本語のテキスト"], "ok": null}
-{"fn": "instant_link", "args": ["abab"], "ok": null}
-{"fn": "instant_link", "args": ["HELLOa:b:c"], "ok": "HELLOa:b:c"}
-{"fn": "instant_link", "args": ["abca.b.c"], "ok": null}
-{"fn": "instant_link", "args": ["HELLOa.b.c"], "ok": null}
-{"fn": "instant_link", "args": ["ΣΊΣΥΦΟΣtab\tseparated"], "ok": null}
-{"fn": "instant_link", "args": ["héllo wörld"], "ok": null}
-{"fn": "instant_link", "args": ["👍🏽 thumbs"], "ok": null}
-{"fn": "instant_link", "args": ["日本語"], "ok": null}
-{"fn": "instant_link", "args": ["ılık ırmak"], "ok": null}
-{"fn": "instant_link", "args": ["👨‍👩‍👧 family"], "ok": null}
-{"fn": "instant_link", "args": ["a b"], "ok": null}
-{"fn": "instant_link", "args": ["a😀b"], "ok": null}
-{"fn": "instant_link", "args": ["a²b x½ y①"], "ok": null}
-{"fn": "instant_link", "args": ["aⅠb Ⅻ"], "ok": null}
-{"fn": "instant_link", "args": ["a𐐀b 𝐀bc"], "ok": null}
-{"fn": "instant_link", "args": ["कि ٣٤"], "ok": null}
-{"fn": "link_error", "args": ["hello world"], "ok": null}
-{"fn": "link_error", "args": ["hello"], "ok": null}
-{"fn": "link_error", "args": ["ab"], "ok": null}
-{"fn": "link_error", "args": ["line1\nline2"], "ok": null}
-{"fn": "link_error", "args": ["İstanbul"], "ok": null}
-{"fn": "link_error", "args": ["a..b"], "ok": null}
-{"fn": "link_error", "args": ["a:b:c"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
-{"fn": "link_error", "args": ["ns:key.path"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
-{"fn": "link_error", "args": ["ünïcödéHELLO"], "ok": null}
-{"fn": "link_error", "args": [""], "ok": null}
-{"fn": "link_error", "args": ["a.b.ctab\tseparated"], "ok": null}
-{"fn": "link_error", "args": [":"], "ok": null}
-{"fn": "link_error", "args": ["é"], "ok": null}
-{"fn": "link_error", "args": ["trailing.emoji 👍🏽 mix"], "ok": null}
-{"fn": "link_error", "args": [".leading"], "ok": null}
-{"fn": "link_error", "args": ["{name} has {count} items"], "ok": null}
-{"fn": "link_error", "args": ["日本語のテキスト"], "ok": null}
-{"fn": "link_error", "args": ["a.b.c"], "ok": null}
-{"fn": "link_error", "args": ["emoji 👍🏽 mixline1\nline2"], "ok": null}
-{"fn": "link_error", "args": ["key_name-1src/a/b.ts"], "ok": null}
-{"fn": "link_error", "args": ["tab\tseparated"], "ok": null}
-{"fn": "link_error", "args": ["straße"], "ok": null}
-{"fn": "link_error", "args": ["ΣΊΣΥΦΟΣ"], "ok": null}
-{"fn": "link_error", "args": ["key_name-1"], "ok": null}
-{"fn": "link_error", "args": ["ns:key.path﻿bom"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
-{"fn": "link_error", "args": ["😀"], "ok": null}
-{"fn": "link_error", "args": ["HELLO"], "ok": null}
-{"fn": "link_error", "args": ["hello worlda😀b😀c"], "ok": null}
-{"fn": "link_error", "args": ["src/a/b.ts"], "ok": null}
-{"fn": "link_error", "args": ["./x/**/*.json"], "ok": null}
-{"fn": "link_error", "args": ["  padded  "], "ok": null}
-{"fn": "link_error", "args": ["abc"], "ok": null}
-{"fn": "link_error", "args": ["a..b./x/**/*.json"], "ok": null}
-{"fn": "link_error", "args": ["trailing."], "ok": null}
-{"fn": "link_error", "args": ["İstanbula"], "ok": null}
-{"fn": "link_error", "args": ["emoji 👍🏽 mix"], "ok": null}
-{"fn": "link_error", "args": ["a.b.ca😀b😀c"], "ok": null}
-{"fn": "link_error", "args": ["ünïcödé"], "ok": null}
-{"fn": "link_error", "args": ["a😀b😀c"], "ok": null}
-{"fn": "link_error", "args": ["abcİstanbul"], "ok": null}
-{"fn": "link_error", "args": ["emoji 👍🏽 mix:"], "ok": null}
-{"fn": "link_error", "args": ["日本語のテキストkey_name-1"], "ok": null}
-{"fn": "link_error", "args": ["trailing.﻿bom"], "ok": null}
-{"fn": "link_error", "args": ["src/a/b.tsa.b.c"], "ok": null}
-{"fn": "link_error", "args": ["a😀b😀cab"], "ok": null}
-{"fn": "link_error", "args": ["straßestraße"], "ok": null}
-{"fn": "link_error", "args": ["tab\tseparatedhello world"], "ok": null}
-{"fn": "link_error", "args": ["İstanbulemoji 👍🏽 mix"], "ok": null}
-{"fn": "link_error", "args": ["straße{name} has {count} items"], "ok": null}
-{"fn": "link_error", "args": ["tab\tseparateda.b.c"], "ok": null}
-{"fn": "link_error", "args": ["a..bhello world"], "ok": null}
-{"fn": "link_error", "args": ["é./x/**/*.json"], "ok": null}
-{"fn": "link_error", "args": ["﻿bom"], "ok": null}
-{"fn": "link_error", "args": ["a"], "ok": null}
-{"fn": "link_error", "args": ["a:b:cline1\nline2"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
-{"fn": "link_error", "args": ["abchello world"], "ok": null}
-{"fn": "link_error", "args": ["a😀b😀ca😀b😀c"], "ok": null}
-{"fn": "link_error", "args": ["Hello Worldline1\nline2"], "ok": null}
-{"fn": "link_error", "args": ["a.b.csrc/a/b.ts"], "ok": null}
-{"fn": "link_error", "args": ["ünïcödé﻿bom"], "ok": null}
-{"fn": "link_error", "args": ["line1\nline2emoji 👍🏽 mix"], "ok": null}
-{"fn": "link_error", "args": ["hello worldhello"], "ok": null}
-{"fn": "link_error", "args": ["a:"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
-{"fn": "link_error", "args": ["HELLOa.b.c"], "ok": null}
-{"fn": "link_error", "args": ["a.b.cHello World"], "ok": null}
-{"fn": "link_error", "args": ["a.b.ca"], "ok": null}
-{"fn": "link_error", "args": ["Hello World"], "ok": null}
-{"fn": "link_error", "args": ["ünïcödétab\tseparated"], "ok": null}
-{"fn": "link_error", "args": ["a..ba"], "ok": null}
-{"fn": "link_error", "args": ["{name} has {count} itemsa:b:c"], "ok": null}
-{"fn": "link_error", "args": ["a:b:c{name} has {count} items"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
-{"fn": "link_error", "args": ["helloline1\nline2"], "ok": null}
-{"fn": "link_error", "args": ["a..ba..b"], "ok": null}
-{"fn": "link_error", "args": ["é日本語のテキスト"], "ok": null}
-{"fn": "link_error", "args": ["ünïcödéhello world"], "ok": null}
-{"fn": "link_error", "args": ["ns:key.pathline1\nline2"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
-{"fn": "link_error", "args": ["abcemoji 👍🏽 mix"], "ok": null}
-{"fn": "link_error", "args": ["﻿bomé"], "ok": null}
-{"fn": "link_error", "args": ["straßeΣΊΣΥΦΟΣ"], "ok": null}
-{"fn": "link_error", "args": ["line1\nline2./x/**/*.json"], "ok": null}
-{"fn": "link_error", "args": ["  padded    padded  "], "ok": null}
-{"fn": "link_error", "args": ["ékey_name-1"], "ok": null}
-{"fn": "link_error", "args": ["./x/**/*.jsonemoji 👍🏽 mix"], "ok": null}
-{"fn": "link_error", "args": ["İstanbul😀"], "ok": null}
-{"fn": "link_error", "args": ["trailing.a..b"], "ok": null}
-{"fn": "link_error", "args": ["line1\nline2a😀b😀c"], "ok": null}
-{"fn": "link_error", "args": ["a:b:cabc"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
-{"fn": "link_error", "args": ["日本語のテキストa.b.c"], "ok": null}
-{"fn": "link_error", "args": ["tab\tseparatedé"], "ok": null}
-{"fn": "link_error", "args": [".leadingemoji 👍🏽 mix"], "ok": null}
-{"fn": "link_error", "args": ["a.b.cab"], "ok": null}
-{"fn": "link_error", "args": ["😀😀"], "ok": null}
-{"fn": "link_error", "args": ["emoji 👍🏽 mix日本語のテキスト"], "ok": null}
-{"fn": "link_error", "args": ["éünïcödé"], "ok": null}
-{"fn": "link_error", "args": ["  padded  abc"], "ok": null}
-{"fn": "link_error", "args": ["abkey_name-1"], "ok": null}
-{"fn": "link_error", "args": ["key_name-1😀"], "ok": null}
-{"fn": "link_error", "args": ["abİstanbul"], "ok": null}
-{"fn": "link_error", "args": ["key_name-1İstanbul"], "ok": null}
-{"fn": "link_error", "args": ["日本語のテキストab"], "ok": null}
-{"fn": "link_error", "args": ["ns:key.pathİstanbul"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
-{"fn": "link_error", "args": ["é.leading"], "ok": null}
-{"fn": "link_error", "args": ["HELLOHELLO"], "ok": null}
-{"fn": "link_error", "args": ["ab😀"], "ok": null}
-{"fn": "link_error", "args": ["a..b﻿bom"], "ok": null}
-{"fn": "link_error", "args": ["日本語のテキストsrc/a/b.ts"], "ok": null}
-{"fn": "link_error", "args": ["aa.b.c"], "ok": null}
-{"fn": "link_error", "args": ["a😀b😀c  padded  "], "ok": null}
-{"fn": "link_error", "args": ["./x/**/*.json:"], "ok": null}
-{"fn": "link_error", "args": ["emoji 👍🏽 mix﻿bom"], "ok": null}
-{"fn": "link_error", "args": ["ΣΊΣΥΦΟΣa.b.c"], "ok": null}
-{"fn": "link_error", "args": [".leadinga..b"], "ok": null}
-{"fn": "link_error", "args": ["ns:key.pathtrailing."], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
-{"fn": "link_error", "args": [".leadinga😀b😀c"], "ok": null}
-{"fn": "link_error", "args": ["a😀b😀cstraße"], "ok": null}
-{"fn": "link_error", "args": ["helloab"], "ok": null}
-{"fn": "link_error", "args": ["abHello World"], "ok": null}
-{"fn": "link_error", "args": [".leading{name} has {count} items"], "ok": null}
-{"fn": "link_error", "args": ["trailing..leading"], "ok": null}
-{"fn": "link_error", "args": ["hellostraße"], "ok": null}
-{"fn": "link_error", "args": ["hellotab\tseparated"], "ok": null}
-{"fn": "link_error", "args": ["İstanbulstraße"], "ok": null}
-{"fn": "link_error", "args": ["ns:key.patha..b"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
-{"fn": "link_error", "args": ["aba.b.c"], "ok": null}
-{"fn": "link_error", "args": ["trailing.a😀b😀c"], "ok": null}
-{"fn": "link_error", "args": ["Hello WorldHELLO"], "ok": null}
-{"fn": "link_error", "args": ["ahello world"], "ok": null}
-{"fn": "link_error", "args": ["src/a/b.tshello world"], "ok": null}
-{"fn": "link_error", "args": ["İstanbulsrc/a/b.ts"], "ok": null}
-{"fn": "link_error", "args": ["hello worlda:b:c"], "ok": null}
-{"fn": "link_error", "args": ["ns:key.path😀"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
-{"fn": "link_error", "args": ["﻿bomünïcödé"], "ok": null}
-{"fn": "link_error", "args": ["hellosrc/a/b.ts"], "ok": null}
-{"fn": "link_error", "args": ["{name} has {count} itemsünïcödé"], "ok": null}
-{"fn": "link_error", "args": ["İstanbul日本語のテキスト"], "ok": null}
-{"fn": "link_error", "args": ["tab\tseparated{name} has {count} items"], "ok": null}
-{"fn": "link_error", "args": ["aΣΊΣΥΦΟΣ"], "ok": null}
-{"fn": "link_error", "args": ["😀ΣΊΣΥΦΟΣ"], "ok": null}
-{"fn": "link_error", "args": ["{name} has {count} itemsa.b.c"], "ok": null}
-{"fn": "link_error", "args": ["ns:key.pathé"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
-{"fn": "link_error", "args": ["İstanbulline1\nline2"], "ok": null}
-{"fn": "link_error", "args": ["ab./x/**/*.json"], "ok": null}
-{"fn": "link_error", "args": ["ünïcödéab"], "ok": null}
-{"fn": "link_error", "args": ["éhello world"], "ok": null}
-{"fn": "link_error", "args": ["hello  padded  "], "ok": null}
-{"fn": "link_error", "args": ["straßeİstanbul"], "ok": null}
-{"fn": "link_error", "args": [".leadingΣΊΣΥΦΟΣ"], "ok": null}
-{"fn": "link_error", "args": ["a.b.cΣΊΣΥΦΟΣ"], "ok": null}
-{"fn": "link_error", "args": ["hello worldünïcödé"], "ok": null}
-{"fn": "link_error", "args": ["ΣΊΣΥΦΟΣünïcödé"], "ok": null}
-{"fn": "link_error", "args": ["héllo wörld"], "ok": null}
-{"fn": "link_error", "args": ["👍🏽 thumbs"], "ok": null}
-{"fn": "link_error", "args": ["日本語"], "ok": null}
-{"fn": "link_error", "args": ["ılık ırmak"], "ok": null}
-{"fn": "link_error", "args": ["👨‍👩‍👧 family"], "ok": null}
-{"fn": "link_error", "args": ["a b"], "ok": null}
-{"fn": "link_error", "args": ["a😀b"], "ok": null}
-{"fn": "link_error", "args": ["a²b x½ y①"], "ok": null}
-{"fn": "link_error", "args": ["aⅠb Ⅻ"], "ok": null}
-{"fn": "link_error", "args": ["a𐐀b 𝐀bc"], "ok": null}
-{"fn": "link_error", "args": ["कि ٣٤"], "ok": null}
 {"fn": "is_tld", "args": ["a"], "ok": false}
 {"fn": "is_tld", "args": ["emoji 👍🏽 mix"], "ok": false}
 {"fn": "is_tld", "args": [""], "ok": false}
@@ -380,96 +58,6 @@
 {"fn": "is_tld", "args": ["İstanbula"], "ok": false}
 {"fn": "is_tld", "args": ["HELLOab"], "ok": false}
 {"fn": "is_tld", "args": ["abünïcödé"], "ok": false}
-{"fn": "is_tld", "args": ["ns:key.patha"], "ok": false}
-{"fn": "is_tld", "args": ["abtab\tseparated"], "ok": false}
-{"fn": "is_tld", "args": [".leading.leading"], "ok": false}
-{"fn": "is_tld", "args": ["a:b:cline1\nline2"], "ok": false}
-{"fn": "is_tld", "args": [":hello world"], "ok": false}
-{"fn": "is_tld", "args": ["ünïcödéns:key.path"], "ok": false}
-{"fn": "is_tld", "args": ["éHello World"], "ok": false}
-{"fn": "is_tld", "args": ["ΣΊΣΥΦΟΣ{name} has {count} items"], "ok": false}
-{"fn": "is_tld", "args": ["line1\nline2hello"], "ok": false}
-{"fn": "is_tld", "args": ["  padded  😀"], "ok": false}
-{"fn": "is_tld", "args": ["ab﻿bom"], "ok": false}
-{"fn": "is_tld", "args": ["key_name-1﻿bom"], "ok": false}
-{"fn": "is_tld", "args": ["a.b.cHello World"], "ok": false}
-{"fn": "is_tld", "args": ["a.b.c﻿bom"], "ok": false}
-{"fn": "is_tld", "args": ["ünïcödéa.b.c"], "ok": false}
-{"fn": "is_tld", "args": ["  padded  a😀b😀c"], "ok": false}
-{"fn": "is_tld", "args": ["key_name-1./x/**/*.json"], "ok": false}
-{"fn": "is_tld", "args": ["a:b:cab"], "ok": false}
-{"fn": "is_tld", "args": ["tab\tseparatedHELLO"], "ok": false}
-{"fn": "is_tld", "args": ["İstanbultab\tseparated"], "ok": false}
-{"fn": "is_tld", "args": ["atrailing."], "ok": false}
-{"fn": "is_tld", "args": ["src/a/b.tsünïcödé"], "ok": false}
-{"fn": "is_tld", "args": ["src/a/b.tsab"], "ok": false}
-{"fn": "is_tld", "args": ["./x/**/*.jsonline1\nline2"], "ok": false}
-{"fn": "is_tld", "args": ["a😀b😀ctab\tseparated"], "ok": false}
-{"fn": "is_tld", "args": ["éa"], "ok": false}
-{"fn": "is_tld", "args": ["a.b.cΣΊΣΥΦΟΣ"], "ok": false}
-{"fn": "is_tld", "args": ["éemoji 👍🏽 mix"], "ok": false}
-{"fn": "is_tld", "args": ["trailing.a:b:c"], "ok": false}
-{"fn": "is_tld", "args": ["a:b:ca"], "ok": false}
-{"fn": "is_tld", "args": ["hello worlda:b:c"], "ok": false}
-{"fn": "is_tld", "args": ["a:b:cé"], "ok": false}
-{"fn": "is_tld", "args": ["hello worldHELLO"], "ok": false}
-{"fn": "is_tld", "args": ["ns:key.path./x/**/*.json"], "ok": false}
-{"fn": "is_tld", "args": ["日本語のテキストemoji 👍🏽 mix"], "ok": false}
-{"fn": "is_tld", "args": ["日本語のテキストhello"], "ok": false}
-{"fn": "is_tld", "args": ["src/a/b.ts.leading"], "ok": false}
-{"fn": "is_tld", "args": ["HELLOline1\nline2"], "ok": false}
-{"fn": "is_tld", "args": ["./x/**/*.jsontab\tseparated"], "ok": false}
-{"fn": "is_tld", "args": ["a:b:cHELLO"], "ok": false}
-{"fn": "is_tld", "args": ["trailing.straße"], "ok": false}
-{"fn": "is_tld", "args": ["trailing.:"], "ok": false}
-{"fn": "is_tld", "args": ["aa.b.c"], "ok": false}
-{"fn": "is_tld", "args": ["emoji 👍🏽 mixhello"], "ok": false}
-{"fn": "is_tld", "args": ["hello  padded  "], "ok": false}
-{"fn": "is_tld", "args": ["line1\nline2ΣΊΣΥΦΟΣ"], "ok": false}
-{"fn": "is_tld", "args": ["日本語のテキストab"], "ok": false}
-{"fn": "is_tld", "args": ["ns:key.pathİstanbul"], "ok": false}
-{"fn": "is_tld", "args": ["key_name-1a.b.c"], "ok": false}
-{"fn": "is_tld", "args": ["straße{name} has {count} items"], "ok": false}
-{"fn": "is_tld", "args": ["﻿bom./x/**/*.json"], "ok": false}
-{"fn": "is_tld", "args": ["key_name-1a"], "ok": false}
-{"fn": "is_tld", "args": ["abcünïcödé"], "ok": false}
-{"fn": "is_tld", "args": [".leadingtrailing."], "ok": false}
-{"fn": "is_tld", "args": ["日本語のテキストHELLO"], "ok": false}
-{"fn": "is_tld", "args": ["key_name-1abc"], "ok": false}
-{"fn": "is_tld", "args": ["ünïcödétrailing."], "ok": false}
-{"fn": "is_tld", "args": ["a.b.ca.b.c"], "ok": false}
-{"fn": "is_tld", "args": ["ünïcödé  padded  "], "ok": false}
-{"fn": "is_tld", "args": ["a.b.ctrailing."], "ok": false}
-{"fn": "is_tld", "args": [".leading日本語のテキスト"], "ok": false}
-{"fn": "is_tld", "args": ["straße😀"], "ok": false}
-{"fn": "is_tld", "args": ["a.b.c日本語のテキスト"], "ok": false}
-{"fn": "is_tld", "args": ["a😀b😀ca😀b😀c"], "ok": false}
-{"fn": "is_tld", "args": ["./x/**/*.jsonhello world"], "ok": false}
-{"fn": "is_tld", "args": ["éa.b.c"], "ok": false}
-{"fn": "is_tld", "args": ["./x/**/*.jsona.b.c"], "ok": false}
-{"fn": "is_tld", "args": ["Hello WorldHELLO"], "ok": false}
-{"fn": "is_tld", "args": ["a.b.c./x/**/*.json"], "ok": false}
-{"fn": "is_tld", "args": ["abctrailing."], "ok": false}
-{"fn": "is_tld", "args": [":tab\tseparated"], "ok": false}
-{"fn": "is_tld", "args": [":./x/**/*.json"], "ok": false}
-{"fn": "is_tld", "args": ["a..bHello World"], "ok": false}
-{"fn": "is_tld", "args": ["İstanbul.leading"], "ok": false}
-{"fn": "is_tld", "args": ["helloé"], "ok": false}
-{"fn": "is_tld", "args": ["a日本語のテキスト"], "ok": false}
-{"fn": "is_tld", "args": ["./x/**/*.jsona"], "ok": false}
-{"fn": "is_tld", "args": ["abcHello World"], "ok": false}
-{"fn": "is_tld", "args": ["straßea:b:c"], "ok": false}
-{"fn": "is_tld", "args": ["Hello WorldΣΊΣΥΦΟΣ"], "ok": false}
-{"fn": "is_tld", "args": ["emoji 👍🏽 mix.leading"], "ok": false}
-{"fn": "is_tld", "args": ["straßehello world"], "ok": false}
-{"fn": "is_tld", "args": ["{name} has {count} items.leading"], "ok": false}
-{"fn": "is_tld", "args": ["ns:key.pathemoji 👍🏽 mix"], "ok": false}
-{"fn": "is_tld", "args": ["ünïcödé:"], "ok": false}
-{"fn": "is_tld", "args": ["a:b:c  padded  "], "ok": false}
-{"fn": "is_tld", "args": [":straße"], "ok": false}
-{"fn": "is_tld", "args": ["﻿boma:b:c"], "ok": false}
-{"fn": "is_tld", "args": ["abc./x/**/*.json"], "ok": false}
-{"fn": "is_tld", "args": ["日本語のテキストa:b:c"], "ok": false}
 {"fn": "is_tld", "args": ["héllo wörld"], "ok": false}
 {"fn": "is_tld", "args": ["👍🏽 thumbs"], "ok": false}
 {"fn": "is_tld", "args": ["日本語"], "ok": false}
@@ -481,6 +69,172 @@
 {"fn": "is_tld", "args": ["aⅠb Ⅻ"], "ok": false}
 {"fn": "is_tld", "args": ["a𐐀b 𝐀bc"], "ok": false}
 {"fn": "is_tld", "args": ["कि ٣٤"], "ok": false}
+{"fn": "instant_link", "args": ["line1\nline2"], "ok": null}
+{"fn": "instant_link", "args": ["HELLO😀"], "ok": null}
+{"fn": "instant_link", "args": ["a"], "ok": null}
+{"fn": "instant_link", "args": ["abc"], "ok": null}
+{"fn": "instant_link", "args": ["hello"], "ok": null}
+{"fn": "instant_link", "args": ["Hello World"], "ok": null}
+{"fn": "instant_link", "args": [""], "ok": null}
+{"fn": "instant_link", "args": ["ΣΊΣΥΦΟΣİstanbul"], "ok": null}
+{"fn": "instant_link", "args": ["src/a/b.ts"], "ok": null}
+{"fn": "instant_link", "args": ["tab\tseparated"], "ok": null}
+{"fn": "instant_link", "args": ["ΣΊΣΥΦΟΣ"], "ok": null}
+{"fn": "instant_link", "args": ["a..b"], "ok": null}
+{"fn": "instant_link", "args": ["emoji 👍🏽 mix"], "ok": null}
+{"fn": "instant_link", "args": [":"], "ok": null}
+{"fn": "instant_link", "args": ["key_name-1"], "ok": null}
+{"fn": "instant_link", "args": ["line1\nline2HELLO"], "ok": null}
+{"fn": "instant_link", "args": ["  padded  "], "ok": null}
+{"fn": "instant_link", "args": ["{name} has {count} items"], "ok": null}
+{"fn": "instant_link", "args": ["İstanbul"], "ok": null}
+{"fn": "instant_link", "args": ["﻿bom"], "ok": null}
+{"fn": "instant_link", "args": ["trailing."], "ok": null}
+{"fn": "instant_link", "args": ["a😀b😀c"], "ok": null}
+{"fn": "instant_link", "args": ["ünïcödé"], "ok": null}
+{"fn": "instant_link", "args": [".leading"], "ok": null}
+{"fn": "instant_link", "args": ["﻿bom😀"], "ok": null}
+{"fn": "instant_link", "args": ["hello world"], "ok": null}
+{"fn": "instant_link", "args": ["ab"], "ok": null}
+{"fn": "instant_link", "args": ["./x/**/*.json"], "ok": null}
+{"fn": "instant_link", "args": ["key_name-1trailing."], "ok": null}
+{"fn": "instant_link", "args": ["İstanbul./x/**/*.json"], "ok": null}
+{"fn": "instant_link", "args": ["﻿bomsrc/a/b.ts"], "ok": null}
+{"fn": "instant_link", "args": ["hello world😀"], "ok": null}
+{"fn": "instant_link", "args": ["İstanbul{name} has {count} items"], "ok": null}
+{"fn": "instant_link", "args": ["日本語のテキスト﻿bom"], "ok": null}
+{"fn": "instant_link", "args": ["😀"], "ok": null}
+{"fn": "instant_link", "args": ["ns:key.path"], "ok": "ns:key.path"}
+{"fn": "instant_link", "args": ["HELLO"], "ok": null}
+{"fn": "instant_link", "args": ["éa.b.c"], "ok": null}
+{"fn": "instant_link", "args": ["src/a/b.tstrailing."], "ok": null}
+{"fn": "instant_link", "args": ["日本語のテキスト"], "ok": null}
+{"fn": "instant_link", "args": ["éHello World"], "ok": null}
+{"fn": "instant_link", "args": ["a..ba:b:c"], "ok": "a..ba:b:c"}
+{"fn": "instant_link", "args": ["key_name-1日本語のテキスト"], "ok": null}
+{"fn": "instant_link", "args": ["a:b:c"], "ok": "a:b:c"}
+{"fn": "instant_link", "args": ["straße"], "ok": null}
+{"fn": "instant_link", "args": ["é"], "ok": null}
+{"fn": "instant_link", "args": ["a..bns:key.path"], "ok": "a..bns:key.path"}
+{"fn": "instant_link", "args": ["😀hello world"], "ok": null}
+{"fn": "instant_link", "args": ["Hello Worldline1\nline2"], "ok": null}
+{"fn": "instant_link", "args": ["tab\tseparated:"], "ok": null}
+{"fn": "instant_link", "args": ["ns:key.pathtrailing."], "ok": "ns:key.pathtrailing."}
+{"fn": "instant_link", "args": ["abemoji 👍🏽 mix"], "ok": null}
+{"fn": "instant_link", "args": ["ΣΊΣΥΦΟΣünïcödé"], "ok": null}
+{"fn": "instant_link", "args": ["a😀b😀ctrailing."], "ok": null}
+{"fn": "instant_link", "args": ["ab{name} has {count} items"], "ok": null}
+{"fn": "instant_link", "args": ["ns:key.path﻿bom"], "ok": "ns:key.path﻿bom"}
+{"fn": "instant_link", "args": ["﻿bomhello"], "ok": null}
+{"fn": "instant_link", "args": [":{name} has {count} items"], "ok": null}
+{"fn": "instant_link", "args": ["ünïcödéHELLO"], "ok": null}
+{"fn": "instant_link", "args": ["tab\tseparated  padded  "], "ok": null}
+{"fn": "instant_link", "args": ["héllo wörld"], "ok": null}
+{"fn": "instant_link", "args": ["👍🏽 thumbs"], "ok": null}
+{"fn": "instant_link", "args": ["日本語"], "ok": null}
+{"fn": "instant_link", "args": ["ılık ırmak"], "ok": null}
+{"fn": "instant_link", "args": ["👨‍👩‍👧 family"], "ok": null}
+{"fn": "instant_link", "args": ["a b"], "ok": null}
+{"fn": "instant_link", "args": ["a😀b"], "ok": null}
+{"fn": "instant_link", "args": ["a²b x½ y①"], "ok": null}
+{"fn": "instant_link", "args": ["aⅠb Ⅻ"], "ok": null}
+{"fn": "instant_link", "args": ["a𐐀b 𝐀bc"], "ok": null}
+{"fn": "instant_link", "args": ["कि ٣٤"], "ok": null}
+{"fn": "instant_link", "args": ["Iı İi"], "ok": null}
+{"fn": "instant_link", "args": ["K K k"], "ok": null}
+{"fn": "instant_link", "args": ["ſ s S"], "ok": null}
+{"fn": "instant_link", "args": ["x‍y 👨‍👩‍👧"], "ok": null}
+{"fn": "instant_link", "args": ["a b c　d"], "ok": null}
+{"fn": "instant_link", "args": ["١٢٣ ٤٥"], "ok": null}
+{"fn": "instant_link", "args": ["𝟘𝟙 ²³"], "ok": null}
+{"fn": "instant_link", "args": ["snake_case foo-bar o'neil"], "ok": null}
+{"fn": "instant_link", "args": ["ǅungla Ǆ"], "ok": null}
+{"fn": "instant_link", "args": ["one\r\ntwo threefour"], "ok": null}
+{"fn": "instant_link", "args": ["café café"], "ok": null}
+{"fn": "instant_link", "args": ["ΣΑΣ σας ς"], "ok": null}
+{"fn": "link_error", "args": ["hello world"], "ok": null}
+{"fn": "link_error", "args": ["hello"], "ok": null}
+{"fn": "link_error", "args": ["ab"], "ok": null}
+{"fn": "link_error", "args": ["line1\nline2"], "ok": null}
+{"fn": "link_error", "args": ["İstanbul"], "ok": null}
+{"fn": "link_error", "args": ["a..b"], "ok": null}
+{"fn": "link_error", "args": ["a:b:c"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "link_error", "args": ["ns:key.path"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "link_error", "args": ["ünïcödéHELLO"], "ok": null}
+{"fn": "link_error", "args": [""], "ok": null}
+{"fn": "link_error", "args": ["a.b.ctab\tseparated"], "ok": null}
+{"fn": "link_error", "args": [":"], "ok": null}
+{"fn": "link_error", "args": ["é"], "ok": null}
+{"fn": "link_error", "args": ["trailing.emoji 👍🏽 mix"], "ok": null}
+{"fn": "link_error", "args": [".leading"], "ok": null}
+{"fn": "link_error", "args": ["{name} has {count} items"], "ok": null}
+{"fn": "link_error", "args": ["日本語のテキスト"], "ok": null}
+{"fn": "link_error", "args": ["a.b.c"], "ok": null}
+{"fn": "link_error", "args": ["emoji 👍🏽 mixline1\nline2"], "ok": null}
+{"fn": "link_error", "args": ["key_name-1src/a/b.ts"], "ok": null}
+{"fn": "link_error", "args": ["tab\tseparated"], "ok": null}
+{"fn": "link_error", "args": ["straße"], "ok": null}
+{"fn": "link_error", "args": ["ΣΊΣΥΦΟΣ"], "ok": null}
+{"fn": "link_error", "args": ["key_name-1"], "ok": null}
+{"fn": "link_error", "args": ["ns:key.path﻿bom"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "link_error", "args": ["😀"], "ok": null}
+{"fn": "link_error", "args": ["HELLO"], "ok": null}
+{"fn": "link_error", "args": ["hello worlda😀b😀c"], "ok": null}
+{"fn": "link_error", "args": ["src/a/b.ts"], "ok": null}
+{"fn": "link_error", "args": ["./x/**/*.json"], "ok": null}
+{"fn": "link_error", "args": ["  padded  "], "ok": null}
+{"fn": "link_error", "args": ["abc"], "ok": null}
+{"fn": "link_error", "args": ["a..b./x/**/*.json"], "ok": null}
+{"fn": "link_error", "args": ["trailing."], "ok": null}
+{"fn": "link_error", "args": ["İstanbula"], "ok": null}
+{"fn": "link_error", "args": ["emoji 👍🏽 mix"], "ok": null}
+{"fn": "link_error", "args": ["a.b.ca😀b😀c"], "ok": null}
+{"fn": "link_error", "args": ["ünïcödé"], "ok": null}
+{"fn": "link_error", "args": ["a😀b😀c"], "ok": null}
+{"fn": "link_error", "args": ["abcİstanbul"], "ok": null}
+{"fn": "link_error", "args": ["emoji 👍🏽 mix:"], "ok": null}
+{"fn": "link_error", "args": ["日本語のテキストkey_name-1"], "ok": null}
+{"fn": "link_error", "args": ["trailing.﻿bom"], "ok": null}
+{"fn": "link_error", "args": ["src/a/b.tsa.b.c"], "ok": null}
+{"fn": "link_error", "args": ["a😀b😀cab"], "ok": null}
+{"fn": "link_error", "args": ["straßestraße"], "ok": null}
+{"fn": "link_error", "args": ["tab\tseparatedhello world"], "ok": null}
+{"fn": "link_error", "args": ["İstanbulemoji 👍🏽 mix"], "ok": null}
+{"fn": "link_error", "args": ["straße{name} has {count} items"], "ok": null}
+{"fn": "link_error", "args": ["tab\tseparateda.b.c"], "ok": null}
+{"fn": "link_error", "args": ["a..bhello world"], "ok": null}
+{"fn": "link_error", "args": ["é./x/**/*.json"], "ok": null}
+{"fn": "link_error", "args": ["﻿bom"], "ok": null}
+{"fn": "link_error", "args": ["a"], "ok": null}
+{"fn": "link_error", "args": ["a:b:cline1\nline2"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "link_error", "args": ["abchello world"], "ok": null}
+{"fn": "link_error", "args": ["a😀b😀ca😀b😀c"], "ok": null}
+{"fn": "link_error", "args": ["Hello Worldline1\nline2"], "ok": null}
+{"fn": "link_error", "args": ["a.b.csrc/a/b.ts"], "ok": null}
+{"fn": "link_error", "args": ["ünïcödé﻿bom"], "ok": null}
+{"fn": "link_error", "args": ["héllo wörld"], "ok": null}
+{"fn": "link_error", "args": ["👍🏽 thumbs"], "ok": null}
+{"fn": "link_error", "args": ["日本語"], "ok": null}
+{"fn": "link_error", "args": ["ılık ırmak"], "ok": null}
+{"fn": "link_error", "args": ["👨‍👩‍👧 family"], "ok": null}
+{"fn": "link_error", "args": ["a b"], "ok": null}
+{"fn": "link_error", "args": ["a😀b"], "ok": null}
+{"fn": "link_error", "args": ["a²b x½ y①"], "ok": null}
+{"fn": "link_error", "args": ["aⅠb Ⅻ"], "ok": null}
+{"fn": "link_error", "args": ["a𐐀b 𝐀bc"], "ok": null}
+{"fn": "link_error", "args": ["कि ٣٤"], "ok": null}
+{"fn": "link_error", "args": ["Iı İi"], "ok": null}
+{"fn": "link_error", "args": ["K K k"], "ok": null}
+{"fn": "link_error", "args": ["ſ s S"], "ok": null}
+{"fn": "link_error", "args": ["x‍y 👨‍👩‍👧"], "ok": null}
+{"fn": "link_error", "args": ["a b c　d"], "ok": null}
+{"fn": "link_error", "args": ["١٢٣ ٤٥"], "ok": null}
+{"fn": "link_error", "args": ["𝟘𝟙 ²³"], "ok": null}
+{"fn": "link_error", "args": ["snake_case foo-bar o'neil"], "ok": null}
+{"fn": "link_error", "args": ["ǅungla Ǆ"], "ok": null}
+{"fn": "link_error", "args": ["one\r\ntwo threefour"], "ok": null}
+{"fn": "link_error", "args": ["café café"], "ok": null}
+{"fn": "link_error", "args": ["ΣΑΣ σας ς"], "ok": null}
 {"fn": "is_tld", "args": ["aaa"], "ok": true}
 {"fn": "is_tld", "args": ["AAA"], "ok": true}
 {"fn": "is_tld", "args": ["aarp"], "ok": true}
@@ -3532,10 +3286,49 @@
 {"fn": "instant_link", "args": ["http://example.com."], "ok": "http://example.com."}
 {"fn": "instant_link", "args": ["custom:unknown"], "ok": "custom:unknown"}
 {"fn": "link_error", "args": ["custom:unknown"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
-{"fn": "instant_link", "args": ["Safari"], "ok": null}
-{"fn": "instant_link", "args": ["~/Projects"], "ok": null}
-{"fn": "link_error", "args": ["Safari"], "ok": null}
-{"fn": "link_error", "args": ["Nonexistent"], "ok": null}
-{"fn": "link_error", "args": ["Notes"], "ok": null}
-{"fn": "instant_link", "args": ["YouTube"], "ok": null}
-{"fn": "link_error", "args": ["YouTube"], "ok": null}
+{"fn": "instant_link", "args": ["file:///Applications/Calculator.app"], "ok": "file:///Applications/Calculator.app"}
+{"fn": "link_error", "args": ["file:///Applications/Calculator.app"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["FILE:///etc/passwd"], "ok": "FILE:///etc/passwd"}
+{"fn": "link_error", "args": ["FILE:///etc/passwd"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["javascript:alert(1)"], "ok": "javascript:alert(1)"}
+{"fn": "link_error", "args": ["javascript:alert(1)"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["JavaScript:alert(document.cookie)"], "ok": "JavaScript:alert(document.cookie)"}
+{"fn": "link_error", "args": ["JavaScript:alert(document.cookie)"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["data:text/html,<script>alert(1)</script>"], "ok": "data:text/html,<script>alert(1)</script>"}
+{"fn": "link_error", "args": ["data:text/html,<script>alert(1)</script>"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["data:application/x-sh;base64,ZWNobyBoaQ=="], "ok": "data:application/x-sh;base64,ZWNobyBoaQ=="}
+{"fn": "link_error", "args": ["data:application/x-sh;base64,ZWNobyBoaQ=="], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["vbscript:msgbox(1)"], "ok": "vbscript:msgbox(1)"}
+{"fn": "link_error", "args": ["vbscript:msgbox(1)"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["ftp://example.org/file"], "ok": "ftp://example.org/file"}
+{"fn": "link_error", "args": ["ftp://example.org/file"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["ssh://user@example.org"], "ok": "ssh://user@example.org"}
+{"fn": "link_error", "args": ["ssh://user@example.org"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["smb://server/share"], "ok": "smb://server/share"}
+{"fn": "link_error", "args": ["smb://server/share"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["afp://server/share"], "ok": "afp://server/share"}
+{"fn": "link_error", "args": ["afp://server/share"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["vnc://example.org"], "ok": "vnc://example.org"}
+{"fn": "link_error", "args": ["vnc://example.org"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["tel:+15555550100"], "ok": "tel:+15555550100"}
+{"fn": "link_error", "args": ["tel:+15555550100"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["facetime:someone@example.org"], "ok": "facetime:someone@example.org"}
+{"fn": "link_error", "args": ["facetime:someone@example.org"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["x-apple.systempreferences:com.apple.preference.security"], "ok": "x-apple.systempreferences:com.apple.preference.security"}
+{"fn": "link_error", "args": ["x-apple.systempreferences:com.apple.preference.security"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["itms-apps://apps.apple.com/app/id1"], "ok": "itms-apps://apps.apple.com/app/id1"}
+{"fn": "link_error", "args": ["itms-apps://apps.apple.com/app/id1"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["vscode://file/tmp/run.sh"], "ok": "vscode://file/tmp/run.sh"}
+{"fn": "link_error", "args": ["vscode://file/tmp/run.sh"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["slack://open"], "ok": "slack://open"}
+{"fn": "link_error", "args": ["slack://open"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["zoommtg://zoom.us/join"], "ok": "zoommtg://zoom.us/join"}
+{"fn": "link_error", "args": ["zoommtg://zoom.us/join"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["shortcuts://run-shortcut?name=Anything"], "ok": "shortcuts://run-shortcut?name=Anything"}
+{"fn": "link_error", "args": ["shortcuts://run-shortcut?name=Anything"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["applescript://com.apple.scripteditor?action=new&script=do%20shell%20script"], "ok": "applescript://com.apple.scripteditor?action=new&script=do%20shell%20script"}
+{"fn": "link_error", "args": ["applescript://com.apple.scripteditor?action=new&script=do%20shell%20script"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["terminal:ls"], "ok": "terminal:ls"}
+{"fn": "link_error", "args": ["terminal:ls"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}
+{"fn": "instant_link", "args": ["custom-app:run"], "ok": "custom-app:run"}
+{"fn": "link_error", "args": ["custom-app:run"], "ok": "open_scheme_refused: use an HTTP or HTTPS link or a mailto draft"}

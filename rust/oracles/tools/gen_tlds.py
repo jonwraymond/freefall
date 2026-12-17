@@ -1,4 +1,4 @@
-"""Write `rust/links-rs/src/port/tlds.rs` from `freefall.tlds.TLDS`.
+"""Write `rust/freefall-links/src/tlds.rs` from `freefall.tlds.TLDS`.
 
     .venv/bin/python rust/oracles/tools/gen_tlds.py
 
@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT))
 
 from freefall import tlds  # noqa: E402
 
-OUT = ROOT / "rust" / "links-rs" / "src" / "port" / "tlds.rs"
+OUT = ROOT / "rust" / "freefall-links" / "src" / "tlds.rs"
 
 HEADER = '''//! The IANA root-zone top-level domains of `freefall.tlds`, kept as that
 //! module keeps them: one space-separated string. Generated from the Python

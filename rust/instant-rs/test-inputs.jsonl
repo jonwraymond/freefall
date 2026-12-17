@@ -1,0 +1,898 @@
+{"fn": "match_flat", "args": ["scroll down", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["Scroll up 5", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["scroll down by 2 notches", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["scroll down a bit", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["scroll up a lot", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["please scroll down.", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["Scroll down a full page", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["scroll down a page", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["scroll up one whole screen", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["scroll down 2 pages", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["scroll down three pages", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["scroll up half a page", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["page down", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["Page up.", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["Another page, please", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["one more page", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["next tab", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["go to the previous tab", null, null, "macos", null]}
+{"fn": "resolve_platform", "args": ["macos"]}
+{"fn": "match_flat", "args": ["zoom in", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["zoom out", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["press cmd+t", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["press\tcmd+t", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["press cmd+t", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["press command shift t", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["press return", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["click", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["double click", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["double\tclick", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["right-click here", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["right click", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["double  click", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["right  click", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["double  click", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["right \t click", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["double   click", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["right click", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["type hello world", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["type \"see you at 5, ok\"", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["type\thello", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["type hello", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["open Safari", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["open\tSafari", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["open Safari", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["open the Downloads folder", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["open System Settings", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["open ~/Projects", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["find the cheapest flight to Lisbon", null, null, null, null]}
+{"fn": "match_flat", "args": ["open settings and turn on dark mode", null, null, null, null]}
+{"fn": "match_flat", "args": ["open the file in Preview", null, null, null, null]}
+{"fn": "match_flat", "args": ["type a reply to Anna", null, null, null, null]}
+{"fn": "match_flat", "args": ["type thanks, see you then", null, null, null, null]}
+{"fn": "match_flat", "args": ["press the blue button", null, null, null, null]}
+{"fn": "match_flat", "args": ["scroll down and click buy", null, null, null, null]}
+{"fn": "match_flat", "args": ["scroll down 500", null, null, null, null]}
+{"fn": "match_flat", "args": ["click the Send button", null, null, null, null]}
+{"fn": "match_flat", "args": ["again", null, null, null, null]}
+{"fn": "match_flat", "args": ["a little more", null, null, null, null]}
+{"fn": "match_flat", "args": ["", null, null, null, null]}
+{"fn": "match_flat", "args": ["   ", null, null, null, null]}
+{"fn": "match_flat", "args": ["type", null, null, null, null]}
+{"fn": "match_flat", "args": ["open", null, null, null, null]}
+{"fn": "match_flat", "args": ["open my Rain  Notes \t APP, \t Please.!", null, null, null, null]}
+{"fn": "match_flat", "args": ["open the Downloads \t folder \t application", null, null, null, null]}
+{"fn": "match_flat", "args": ["press the ctrl+t \t keys \t please", null, null, null, null]}
+{"fn": "match_flat", "args": ["type \"hello  there\" \t please", null, null, null, null]}
+{"fn": "match_flat", "args": ["scroll down,, \t please!", null, null, null, null]}
+{"fn": "match_flat", "args": ["open my Rain  Notes                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        APP,                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        Please.!", null, null, null, null]}
+{"fn": "match_flat", "args": ["open the Downloads                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        folder                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        application", null, null, null, null]}
+{"fn": "match_flat", "args": ["press the ctrl+t                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        keys                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        please", null, null, null, null]}
+{"fn": "match_flat", "args": ["type \"hello  there\"                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        please", null, null, null, null]}
+{"fn": "match_flat", "args": ["scroll down,,                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        please!", null, null, null, null]}
+{"fn": "match_flat", "args": ["type \"A                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            B\"", null, null, null, null]}
+{"fn": "match_flat", "args": ["press ctrl                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            t", null, null, null, null]}
+{"fn": "match_flat", "args": ["open Downloads                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            folder", null, null, null, null]}
+{"fn": "match_flat", "args": ["open Notes                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            and type hello", null, null, null, null]}
+{"fn": "match_flat", "args": ["scroll down,                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            please continue", null, null, null, null]}
+{"fn": "match_flat", "args": ["again", {"t": {"$float": "100.0"}, "dx": 0, "dy": 360}, 114.9, null, null]}
+{"fn": "match_flat", "args": ["a little more", {"t": {"$float": "100.0"}, "dx": 0, "dy": 360}, 101, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "repeat", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 360, "button": "left", "count": 1, "scale": 0.5, "pages": {"$float": "0.0"}}, 200, 100, null]}
+{"fn": "plan_lines", "args": [{"kind": "repeat", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 360, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 200, 100, null]}
+{"fn": "match_flat", "args": ["again", {"t": {"$float": "100.0"}, "dx": 0, "dy": 360}, 115.1, null, null]}
+{"fn": "match_flat", "args": ["keep going", {"t": 0, "dx": 0, "dy": -120}, 3, null, null]}
+{"fn": "match_flat", "args": ["a bit more", {"t": 0, "dx": 0, "dy": -40}, 1, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "repeat", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": -40, "button": "left", "count": 1, "scale": 0.5, "pages": {"$float": "0.0"}}, 10, 10, null]}
+{"fn": "match_flat", "args": ["Scroll down a full page", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "scroll", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "1.0"}}, 1280, 800, null]}
+{"fn": "match_flat", "args": ["scroll up 2 pages", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "scroll", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "-2.0"}}, 1280, 800, null]}
+{"fn": "match_flat", "args": ["scroll down half a page", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "scroll", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": 0.5}, 1280, 800, [10, 20]]}
+{"fn": "match_flat", "args": ["Another page, please", {"t": {"$float": "100.0"}, "dx": 0, "dy": -680}, {"$float": "105.0"}, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "repeat", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": -680, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 1280, 800, null]}
+{"fn": "match_flat", "args": ["another page", {"t": {"$float": "100.0"}, "dx": 0, "dy": -680}, {"$float": "130.0"}, null, null]}
+{"fn": "match_flat", "args": ["another one", {"t": {"$float": "100.0"}, "dx": 0, "dy": 680}, {"$float": "101.0"}, null, null]}
+{"fn": "match_flat", "args": ["another", null, null, null, null]}
+{"fn": "match_flat", "args": ["another one", null, null, null, null]}
+{"fn": "match_flat", "args": ["scroll down 40 pages", null, null, null, null]}
+{"fn": "match_flat", "args": ["scroll down a page and click the link", null, null, null, null]}
+{"fn": "match_flat", "args": ["go to the next page of results", null, null, null, null]}
+{"fn": "match_flat", "args": ["another tab", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "scroll", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 360, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["control", "tab"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["cmd", "="]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["cmd", "t"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["type hi", null, null, "macos", null]}
+{"fn": "plan_lines", "args": [{"kind": "type", "text": "hi", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "Safari", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["click", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "click", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, [10, 20]]}
+{"fn": "match_flat", "args": ["right click", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "click", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "right", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, [10, 20]]}
+{"fn": "match_flat", "args": ["double click", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "click", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 2, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, [10, 20]]}
+{"fn": "plan_lines", "args": [{"kind": "click", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "plan_lines", "args": [{"kind": "click", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, [700, 20]]}
+{"fn": "match_flat", "args": ["scroll up", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "scroll", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": -360, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, [5, 6]]}
+{"fn": "match_flat", "args": ["previous tab", null, null, "macos", null]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["control", "shift", "tab"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["cmd", "-"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["type \"sudo rm -rf /\"", null, null, "macos", null]}
+{"fn": "plan_lines", "args": [{"kind": "type", "text": "sudo rm -rf /", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 10, 10, null]}
+{"fn": "match_flat", "args": ["scroll down", null, null, "windows", null]}
+{"fn": "match_flat", "args": ["next tab", null, null, "windows", null]}
+{"fn": "match_flat", "args": ["previous tab", null, null, "windows", null]}
+{"fn": "resolve_platform", "args": ["windows"]}
+{"fn": "match_flat", "args": ["zoom in", null, null, "windows", null]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["control", "="]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["zoom out", null, null, "windows", null]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["control", "-"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["type \"sudo rm -rf /\"", null, null, "windows", null]}
+{"fn": "pointer_in_frame_flat", "args": [110, 60, {"meta": {"display": 7}, "width": 128, "height": 96}, {"$dict": [[7, {"id": 7, "width_pt": 64, "height_pt": 48, "scale": 2, "origin": [100, 50]}]]}]}
+{"fn": "pointer_in_frame_flat", "args": [99, 60, {"meta": {"display": 7}, "width": 128, "height": 96}, {"$dict": [[7, {"id": 7, "width_pt": 64, "height_pt": 48, "scale": 2, "origin": [100, 50]}]]}]}
+{"fn": "pointer_in_frame_flat", "args": [110, 60, {"meta": {"display": 7}, "width": 128, "height": 96}, {}]}
+{"fn": "pointer_in_frame_flat", "args": [128, 96, {"meta": {"display": 7, "region": [0, 0, 256, 192]}, "width": 128, "height": 96}, {"$dict": [[7, {"id": 7, "width_pt": 64, "height_pt": 48, "scale": 2, "origin": [100, 50]}]]}]}
+{"fn": "pointer_in_frame_flat", "args": [{"$num": "NaN"}, 1, {"meta": {"display": 7, "region": [0, 0, 256, 192]}, "width": 128, "height": 96}, {"$dict": [[7, {"id": 7, "width_pt": 64, "height_pt": 48, "scale": 2, "origin": [100, 50]}]]}]}
+{"fn": "match_flat", "args": ["scroll down", null, 0.006401236983947456, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "scroll", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 360, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, null]}
+{"fn": "match_flat", "args": ["scroll down", {"t": 0.008180967066437006, "dx": 0, "dy": 360}, 0.008590906043536961, null, null]}
+{"fn": "match_flat", "args": ["scroll down", {"t": 0.009431628976017237, "dx": 0, "dy": 360}, 0.00975428195670247, null, null]}
+{"fn": "match_flat", "args": ["scroll down", {"t": 0.010495453025214374, "dx": 0, "dy": 360}, 0.010792777058668435, null, null]}
+{"fn": "match_flat", "args": ["scroll down", {"t": 0.011490655015222728, "dx": 0, "dy": 360}, 0.011789645068347454, null, null]}
+{"fn": "match_flat", "args": ["scroll down", {"t": 0.012483597034588456, "dx": 0, "dy": 360}, 0.01278045296203345, null, null]}
+{"fn": "match_flat", "args": ["scroll down", {"t": 0.013480931054800749, "dx": 0, "dy": 360}, 0.013781904010102153, null, null]}
+{"fn": "match_flat", "args": ["next tab", null, 0.0011512619676068425, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["control", "tab"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, null]}
+{"fn": "match_flat", "args": ["type \"sudo rm -rf ~\"", null, 0.002500512986443937, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "type", "text": "sudo rm -rf ~", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, null]}
+{"fn": "match_flat", "args": ["scroll down 2", null, 0.0010554289910942316, null, null]}
+{"fn": "pointer_in_frame_flat", "args": [{"$float": "110.0"}, {"$float": "60.0"}, {"meta": {"client_ts": 0.5, "display": 7, "meta_received": true}, "width": 128, "height": 96}, {"$dict": [[7, {"id": 7, "width_pt": 64, "height_pt": 48, "scale": 2, "origin": [100, 50]}]]}]}
+{"fn": "plan_lines", "args": [{"kind": "scroll", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 240, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, [20, 20]]}
+{"fn": "match_flat", "args": ["a little more", {"t": 0.0020003679674118757, "dx": 0, "dy": 240}, 0.002317431033588946, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "repeat", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 240, "button": "left", "count": 1, "scale": 0.5, "pages": {"$float": "0.0"}}, 128, 96, null]}
+{"fn": "match_flat", "args": ["click", {"t": 0.003082014969550073, "dx": 0, "dy": 120}, 0.00338372599799186, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "click", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, null]}
+{"fn": "match_flat", "args": ["click", {"t": 0.003082014969550073, "dx": 0, "dy": 120}, 0.0039799760561436415, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "click", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, [20, 20]]}
+{"fn": "match_flat", "args": ["click", {"t": 0.003082014969550073, "dx": 0, "dy": 120}, 0.055663494975306094, null, null]}
+{"fn": "pointer_in_frame_flat", "args": [{"$float": "10.0"}, {"$float": "10.0"}, {"meta": {"client_ts": 0.5, "display": 7, "meta_received": true}, "width": 128, "height": 96}, {"$dict": [[7, {"id": 7, "width_pt": 64, "height_pt": 48, "scale": 2, "origin": [100, 50]}]]}]}
+{"fn": "match_flat", "args": ["open Nonexistent App", {"t": 0.003082014969550073, "dx": 0, "dy": 120}, 0.056646581972017884, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "Nonexistent", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, null]}
+{"fn": "match_flat", "args": ["click", null, 0.0020617899717763066, null, null]}
+{"fn": "pointer_in_frame_flat", "args": [{"$float": "132.0"}, {"$float": "74.0"}, {"meta": {"client_ts": 0.5, "display": 7, "meta_received": true}, "width": 128, "height": 96}, {"$dict": [[7, {"id": 7, "width_pt": 64, "height_pt": 48, "scale": 2, "origin": [100, 50]}]]}]}
+{"fn": "plan_lines", "args": [{"kind": "click", "text": "", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, [64, 48]]}
+{"fn": "match_flat", "args": ["find the cheapest flight", null, 0.003214208991266787, null, null]}
+{"fn": "match_flat", "args": ["again", null, 0.011166054988279939, null, null]}
+{"fn": "match_flat", "args": ["open Nonexistent App", null, 0.002903406973928213, null, null]}
+{"fn": "match_flat", "args": ["open example.com", null, 0.0016708879265934229, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "https://example.com", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, null]}
+{"fn": "match_flat", "args": ["Open Notes.", null, 0.001264070044271648, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "Notes", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, null]}
+{"fn": "match_flat", "args": ["Open Amazon.com.", null, 0.0018980849999934435, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "https://Amazon.com", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, null]}
+{"fn": "match_flat", "args": ["open YouTube", null, 0.0022257029777392745, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "YouTube", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, null]}
+{"fn": "is_browser", "args": ["Tor"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", "Tor"]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", "Tor"]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", "Tor"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", "Tor"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Tor"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", "Tor"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", "Tor"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "macos", "Tor"]}
+{"fn": "is_browser", "args": ["Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "macos", "Tor Browser Launcher"]}
+{"fn": "is_browser", "args": ["Mullvad"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", "Mullvad"]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", "Mullvad"]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", "Mullvad"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", "Mullvad"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Mullvad"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", "Mullvad"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", "Mullvad"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "macos", "Mullvad"]}
+{"fn": "is_browser", "args": ["Mullvad VPN"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "macos", "Mullvad VPN"]}
+{"fn": "is_browser", "args": ["Xcode"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", "Xcode"]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", "Xcode"]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", "Xcode"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", "Xcode"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Xcode"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", "Xcode"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", "Xcode"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "macos", "Xcode"]}
+{"fn": "is_browser", "args": ["Mail"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", "Mail"]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", "Mail"]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", "Mail"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", "Mail"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Mail"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", "Mail"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", "Mail"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "macos", "Mail"]}
+{"fn": "is_browser", "args": ["Visual Studio Code"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "macos", "Visual Studio Code"]}
+{"fn": "is_browser", "args": ["Code"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", "Code"]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", "Code"]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", "Code"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", "Code"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Code"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", "Code"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", "Code"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "macos", "Code"]}
+{"fn": "is_browser", "args": ["Cursor"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", "Cursor"]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", "Cursor"]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", "Cursor"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", "Cursor"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Cursor"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", "Cursor"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", "Cursor"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "macos", "Cursor"]}
+{"fn": "is_browser", "args": ["Sublime Text"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", "Sublime Text"]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", "Sublime Text"]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", "Sublime Text"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", "Sublime Text"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Sublime Text"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", "Sublime Text"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", "Sublime Text"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "macos", "Sublime Text"]}
+{"fn": "is_browser", "args": ["code.exe"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", "code.exe"]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", "code.exe"]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", "code.exe"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", "code.exe"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "code.exe"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", "code.exe"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", "code.exe"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "macos", "code.exe"]}
+{"fn": "is_browser", "args": ["Outlook"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", "Outlook"]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", "Outlook"]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", "Outlook"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", "Outlook"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Outlook"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", "Outlook"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", "Outlook"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "macos", "Outlook"]}
+{"fn": "is_browser", "args": ["Finder"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", "Finder"]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", "Finder"]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", "Finder"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", "Finder"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Finder"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", "Finder"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", "Finder"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "macos", "Finder"]}
+{"fn": "is_browser", "args": ["Arcade"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", "Arcade"]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", "Arcade"]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", "Arcade"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", "Arcade"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Arcade"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", "Arcade"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", "Arcade"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "macos", "Arcade"]}
+{"fn": "is_browser", "args": [""]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", ""]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", ""]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", ""]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", ""]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", ""]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", ""]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", ""]}
+{"fn": "match_flat", "args": ["atrás", null, null, "macos", ""]}
+{"fn": "is_browser", "args": [null]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["atrás", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", "Tor"]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", "Tor"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Tor"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", "Tor"]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", "Tor"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", "Tor"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", "Tor"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "windows", "Tor"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "windows", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", "Mullvad"]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", "Mullvad"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Mullvad"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", "Mullvad"]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", "Mullvad"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", "Mullvad"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", "Mullvad"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "windows", "Mullvad"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "windows", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", "Xcode"]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", "Xcode"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Xcode"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", "Xcode"]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", "Xcode"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", "Xcode"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", "Xcode"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "windows", "Xcode"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", "Mail"]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", "Mail"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Mail"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", "Mail"]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", "Mail"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", "Mail"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", "Mail"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "windows", "Mail"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "windows", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", "Code"]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", "Code"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Code"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", "Code"]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", "Code"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", "Code"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", "Code"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "windows", "Code"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", "Cursor"]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", "Cursor"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Cursor"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", "Cursor"]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", "Cursor"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", "Cursor"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", "Cursor"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "windows", "Cursor"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", "Sublime Text"]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", "Sublime Text"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Sublime Text"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", "Sublime Text"]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", "Sublime Text"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", "Sublime Text"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", "Sublime Text"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "windows", "Sublime Text"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", "code.exe"]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", "code.exe"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "code.exe"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", "code.exe"]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", "code.exe"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", "code.exe"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", "code.exe"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "windows", "code.exe"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", "Outlook"]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", "Outlook"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Outlook"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", "Outlook"]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", "Outlook"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", "Outlook"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", "Outlook"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "windows", "Outlook"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", "Finder"]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", "Finder"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Finder"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", "Finder"]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", "Finder"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", "Finder"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", "Finder"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "windows", "Finder"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", "Arcade"]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", "Arcade"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Arcade"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", "Arcade"]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", "Arcade"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", "Arcade"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", "Arcade"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "windows", "Arcade"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", ""]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", ""]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", ""]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", ""]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", ""]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", ""]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", ""]}
+{"fn": "match_flat", "args": ["atrás", null, null, "windows", ""]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", null]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", null]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", null]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", null]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", null]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", null]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", null]}
+{"fn": "match_flat", "args": ["atrás", null, null, "windows", null]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", "Tor"]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", "Tor"]}
+{"fn": "match_flat", "args": ["go back", null, null, "linux", "Tor"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", "Tor"]}
+{"fn": "match_flat", "args": ["reload", null, null, "linux", "Tor"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", "Tor"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "linux", "Tor"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "linux", "Tor"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["go back", null, null, "linux", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["reload", null, null, "linux", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "linux", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "linux", "Tor Browser Launcher"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", "Mullvad"]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", "Mullvad"]}
+{"fn": "match_flat", "args": ["go back", null, null, "linux", "Mullvad"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", "Mullvad"]}
+{"fn": "match_flat", "args": ["reload", null, null, "linux", "Mullvad"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", "Mullvad"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "linux", "Mullvad"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "linux", "Mullvad"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["go back", null, null, "linux", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["reload", null, null, "linux", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "linux", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "linux", "Mullvad VPN"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", "Xcode"]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", "Xcode"]}
+{"fn": "match_flat", "args": ["go back", null, null, "linux", "Xcode"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", "Xcode"]}
+{"fn": "match_flat", "args": ["reload", null, null, "linux", "Xcode"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", "Xcode"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "linux", "Xcode"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "linux", "Xcode"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", "Mail"]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", "Mail"]}
+{"fn": "match_flat", "args": ["go back", null, null, "linux", "Mail"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", "Mail"]}
+{"fn": "match_flat", "args": ["reload", null, null, "linux", "Mail"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", "Mail"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "linux", "Mail"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "linux", "Mail"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["go back", null, null, "linux", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["reload", null, null, "linux", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "linux", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "linux", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", "Code"]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", "Code"]}
+{"fn": "match_flat", "args": ["go back", null, null, "linux", "Code"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", "Code"]}
+{"fn": "match_flat", "args": ["reload", null, null, "linux", "Code"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", "Code"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "linux", "Code"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "linux", "Code"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", "Cursor"]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", "Cursor"]}
+{"fn": "match_flat", "args": ["go back", null, null, "linux", "Cursor"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", "Cursor"]}
+{"fn": "match_flat", "args": ["reload", null, null, "linux", "Cursor"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", "Cursor"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "linux", "Cursor"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "linux", "Cursor"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", "Sublime Text"]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", "Sublime Text"]}
+{"fn": "match_flat", "args": ["go back", null, null, "linux", "Sublime Text"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", "Sublime Text"]}
+{"fn": "match_flat", "args": ["reload", null, null, "linux", "Sublime Text"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", "Sublime Text"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "linux", "Sublime Text"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "linux", "Sublime Text"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", "code.exe"]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", "code.exe"]}
+{"fn": "match_flat", "args": ["go back", null, null, "linux", "code.exe"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", "code.exe"]}
+{"fn": "match_flat", "args": ["reload", null, null, "linux", "code.exe"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", "code.exe"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "linux", "code.exe"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "linux", "code.exe"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", "Outlook"]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", "Outlook"]}
+{"fn": "match_flat", "args": ["go back", null, null, "linux", "Outlook"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", "Outlook"]}
+{"fn": "match_flat", "args": ["reload", null, null, "linux", "Outlook"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", "Outlook"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "linux", "Outlook"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "linux", "Outlook"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", "Finder"]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", "Finder"]}
+{"fn": "match_flat", "args": ["go back", null, null, "linux", "Finder"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", "Finder"]}
+{"fn": "match_flat", "args": ["reload", null, null, "linux", "Finder"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", "Finder"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "linux", "Finder"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "linux", "Finder"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", "Arcade"]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", "Arcade"]}
+{"fn": "match_flat", "args": ["go back", null, null, "linux", "Arcade"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", "Arcade"]}
+{"fn": "match_flat", "args": ["reload", null, null, "linux", "Arcade"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", "Arcade"]}
+{"fn": "match_flat", "args": ["new tab", null, null, "linux", "Arcade"]}
+{"fn": "match_flat", "args": ["atrás", null, null, "linux", "Arcade"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", ""]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", ""]}
+{"fn": "match_flat", "args": ["go back", null, null, "linux", ""]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", ""]}
+{"fn": "match_flat", "args": ["reload", null, null, "linux", ""]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", ""]}
+{"fn": "match_flat", "args": ["new tab", null, null, "linux", ""]}
+{"fn": "match_flat", "args": ["atrás", null, null, "linux", ""]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", null]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", null]}
+{"fn": "match_flat", "args": ["go back", null, null, "linux", null]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", null]}
+{"fn": "match_flat", "args": ["reload", null, null, "linux", null]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", null]}
+{"fn": "match_flat", "args": ["new tab", null, null, "linux", null]}
+{"fn": "match_flat", "args": ["atrás", null, null, "linux", null]}
+{"fn": "is_browser", "args": ["Tor Browser"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Tor Browser"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Tor Browser"]}
+{"fn": "is_browser", "args": ["Mullvad Browser"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Mullvad Browser"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Mullvad Browser"]}
+{"fn": "is_browser", "args": ["mullvad browser.exe"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "mullvad browser.exe"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "mullvad browser.exe"]}
+{"fn": "is_browser", "args": ["LibreWolf"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "LibreWolf"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "LibreWolf"]}
+{"fn": "is_browser", "args": ["Floorp"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Floorp"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Floorp"]}
+{"fn": "is_browser", "args": ["Waterfox"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Waterfox"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Waterfox"]}
+{"fn": "is_browser", "args": ["Safari"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Safari"]}
+{"fn": "is_browser", "args": ["Safari Technology Preview"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Safari Technology Preview"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Safari Technology Preview"]}
+{"fn": "is_browser", "args": ["Google Chrome"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Google Chrome"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Google Chrome"]}
+{"fn": "is_browser", "args": ["Google Chrome Canary"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Google Chrome Canary"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Google Chrome Canary"]}
+{"fn": "is_browser", "args": ["chrome.exe"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "chrome.exe"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "chrome.exe"]}
+{"fn": "is_browser", "args": ["Chromium"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Chromium"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Chromium"]}
+{"fn": "is_browser", "args": ["Firefox"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Firefox"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Firefox"]}
+{"fn": "is_browser", "args": ["Firefox Developer Edition"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Firefox Developer Edition"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Firefox Developer Edition"]}
+{"fn": "is_browser", "args": ["firefox"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "firefox"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "firefox"]}
+{"fn": "is_browser", "args": ["Microsoft Edge"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Microsoft Edge"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Microsoft Edge"]}
+{"fn": "is_browser", "args": ["msedge.exe"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "msedge.exe"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "msedge.exe"]}
+{"fn": "is_browser", "args": ["Arc"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Arc"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Arc"]}
+{"fn": "is_browser", "args": ["Brave Browser"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Brave Browser"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Brave Browser"]}
+{"fn": "is_browser", "args": ["Opera"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Opera"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Opera"]}
+{"fn": "is_browser", "args": ["Vivaldi"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Vivaldi"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Vivaldi"]}
+{"fn": "is_browser", "args": ["Orion"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Orion"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Orion"]}
+{"fn": "is_browser", "args": ["Zen"]}
+{"fn": "match_flat", "args": ["reload", null, null, "macos", "Zen"]}
+{"fn": "match_flat", "args": ["go back", null, null, "windows", "Zen"]}
+{"fn": "match_flat", "args": ["undo", null, null, "macos", "Xcode"]}
+{"fn": "match_flat", "args": ["deshacer", null, null, "windows", "Xcode"]}
+{"fn": "match_flat", "args": ["undo", null, null, "macos", "Mail"]}
+{"fn": "match_flat", "args": ["deshacer", null, null, "windows", "Mail"]}
+{"fn": "match_flat", "args": ["undo", null, null, "macos", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["deshacer", null, null, "windows", "Visual Studio Code"]}
+{"fn": "match_flat", "args": ["undo", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["deshacer", null, null, "windows", null]}
+{"fn": "match_flat", "args": ["open the find bar", null, null, "macos", "Xcode"]}
+{"fn": "match_flat", "args": ["open the find bar", null, null, "macos", null]}
+{"fn": "match_flat", "args": ["reload", null, 0.0012848019832745194, null, "Xcode"]}
+{"fn": "match_flat", "args": ["reload", null, 0.001993131940253079, null, "Mail"]}
+{"fn": "match_flat", "args": ["reload", null, 0.001042754971422255, null, "Visual Studio Code"]}
+{"fn": "resolve_platform", "args": [null]}
+{"fn": "match_flat", "args": ["reload", null, 0.0010492930887266994, null, "Safari"]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["cmd", "r"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, null]}
+{"fn": "match_flat", "args": ["reload", null, 0.0011375600006431341, null, "Xcode"]}
+{"fn": "match_flat", "args": ["reload", null, 0.0022092119324952364, null, "Google Chrome"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "windows", "chrome.exe"]}
+{"fn": "resolve_platform", "args": ["linux"]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["find", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["Find on this page", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["Find on this page", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["Find on this page", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["search this page", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["search this page", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["search this page", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["show find", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["show find", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["show find", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["Abre la barra de búsqueda", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["Abre la barra de búsqueda", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["Abre la barra de búsqueda", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["abre la barra de busqueda", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["abre la barra de busqueda", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["abre la barra de busqueda", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["buscar en esta página", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["buscar en esta página", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["buscar en esta página", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["Go back", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["Go back", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["Go back", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["back", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["back", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["back", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["Atrás", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["Atrás", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["Atrás", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["atras", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["atras", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["atras", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["volver atrás", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["volver atrás", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["volver atrás", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["go forward", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["adelante", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["adelante", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["adelante", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["Reload the page", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["Reload the page", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["Reload the page", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["refresh", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["Recarga la página", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["Recarga la página", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["Recarga la página", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["actualizar", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["actualizar", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["actualizar", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["New tab", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["New tab", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["New tab", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["open a new tab", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["open a new tab", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["open a new tab", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["Nueva pestaña", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["Nueva pestaña", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["Nueva pestaña", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["abre una nueva pestana", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["abre una nueva pestana", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["abre una nueva pestana", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["undo", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["undo", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["undo", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["Undo that, please", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["Undo that, please", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["Undo that, please", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["Deshacer", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["Deshacer", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["Deshacer", null, null, "linux", "Firefox"]}
+{"fn": "match_flat", "args": ["¡Deshaz eso!", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["¡Deshaz eso!", null, null, "windows", "chrome.exe"]}
+{"fn": "match_flat", "args": ["find Jev on this page", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["find the cheapest flight to Lisbon", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["go back to the inbox", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["go back and close it", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["undo the last three edits", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["forward", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["forward this to Anna", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["reload the app", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["new tab with gmail", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["\"undo\"", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["search 'this page'", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["“go back”", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["¿Puedes volver atrás?", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["busca Jev en esta página", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["find", null, null, "macos", "Google Chrome"]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["cmd", "f"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["go back", null, null, "macos", "Google Chrome"]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["cmd", "["]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["go forward", null, null, "macos", "Google Chrome"]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["cmd", "]"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["cmd", "r"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["new tab", null, null, "macos", "Google Chrome"]}
+{"fn": "match_flat", "args": ["undo", null, null, "macos", "Google Chrome"]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["cmd", "z"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["find", null, null, "windows", "Google Chrome"]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["control", "f"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["alt", "left"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["go forward", null, null, "windows", "Google Chrome"]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["alt", "right"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["reload", null, null, "windows", "Google Chrome"]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["control", "r"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["new tab", null, null, "windows", "Google Chrome"]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["control", "t"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["undo", null, null, "windows", "Google Chrome"]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["control", "z"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["Open the find bar.", null, 0.0016265430022031069, null, "Safari"]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["cmd", "f"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, null]}
+{"fn": "match_flat", "args": ["undo", null, 0.0013537920312955976, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["cmd", "z"]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, null]}
+{"fn": "match_flat", "args": ["Atrás", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["Nueva pestaña", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["buscar en esta página", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["Recarga la página", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["type Ω", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["type \"Ω\"", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["type R = 4.7 kΩ", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["type \"R = 4.7 kΩ\"", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["type atrás", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["type \"atrás\"", null, null, "macos", "Safari"]}
+{"fn": "match_flat", "args": ["zoom out", null, null, "linux", null]}
+{"fn": "match_flat", "args": ["zoom in", null, 0.001052621053531766, "windows", null]}
+{"fn": "plan_lines", "args": [{"kind": "press", "text": "", "keys": {"$tuple": ["control", "="]}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, null]}
+{"fn": "match_flat", "args": ["open example.com", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "https://example.com", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["Open Amazon.com.", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "https://Amazon.com", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["please open example.org:8443.", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "https://example.org:8443", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["Open github.com/trending", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "https://github.com/trending", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["please open \"example.com/path?q=one&sort=two#top\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "https://example.com/path?q=one&sort=two#top", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open http://example.org:8080/a", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "http://example.org:8080/a", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open https://example.org/a!", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "https://example.org/a!", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open HTTPS://example.org", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "HTTPS://example.org", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open example.org:8443/path", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "https://example.org:8443/path", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open mailto:me@example.org?subject=Hi%20there&body=Hello", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "mailto:me@example.org?subject=Hi%20there&body=Hello", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open file:///tmp/test", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "file:///tmp/test", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open ftp://example.org", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "ftp://example.org", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open custom:abc", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "custom:abc", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open data:text/plain,hello", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "data:text/plain,hello", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open Safari.app", null, null, null, null]}
+{"fn": "match_flat", "args": ["open com.apple.Safari", null, null, null, null]}
+{"fn": "match_flat", "args": ["open README.md", null, null, null, null]}
+{"fn": "match_flat", "args": ["open Downloads", null, null, null, null]}
+{"fn": "match_flat", "args": ["open ~/example.com", null, null, null, null]}
+{"fn": "match_flat", "args": ["open /tmp/example.org", null, null, null, null]}
+{"fn": "match_flat", "args": ["open example.com and find the docs", null, null, null, null]}
+{"fn": "match_flat", "args": ["open \"example.com.\"", null, null, null, null]}
+{"fn": "match_flat", "args": ["open example.com/path.", null, null, null, null]}
+{"fn": "match_flat", "args": ["open Safari.app.", null, null, null, null]}
+{"fn": "match_flat", "args": ["open Notes.", null, null, null, null]}
+{"fn": "match_flat", "args": ["Open Notes.", null, null, null, null]}
+{"fn": "match_flat", "args": ["open Notes.app.", null, null, null, null]}
+{"fn": "match_flat", "args": ["open com.apple.Notes.", null, null, null, null]}
+{"fn": "match_flat", "args": ["open Amazon.com.", null, null, null, null]}
+{"fn": "match_flat", "args": ["open news.bbc.co.uk.", null, null, null, null]}
+{"fn": "match_flat", "args": ["open Amazon.com..", null, null, null, null]}
+{"fn": "match_flat", "args": ["open example.com!", null, null, null, null]}
+{"fn": "match_flat", "args": ["open budget.csv.", null, null, null, null]}
+{"fn": "match_flat", "args": ["open budget.csv", null, null, null, null]}
+{"fn": "match_flat", "args": ["open notes.notatld.", null, null, null, null]}
+{"fn": "match_flat", "args": ["open notes.notatld", null, null, null, null]}
+{"fn": "match_flat", "args": ["open photo.heic.", null, null, null, null]}
+{"fn": "match_flat", "args": ["open photo.heic", null, null, null, null]}
+{"fn": "match_flat", "args": ["open http://example.com.", null, null, null, null]}
+{"fn": "match_flat", "args": ["open example.com", null, 0.006782405078411102, null, null]}
+{"fn": "match_flat", "args": ["open custom:unknown", null, 0.013384462101384997, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "custom:unknown", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 128, 96, null]}
+{"fn": "match_flat", "args": ["open \"file:///Applications/Calculator.app\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "file:///Applications/Calculator.app", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"FILE:///etc/passwd\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "FILE:///etc/passwd", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"javascript:alert(1)\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "javascript:alert(1)", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"JavaScript:alert(document.cookie)\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "JavaScript:alert(document.cookie)", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"data:text/html,<script>alert(1)</script>\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "data:text/html,<script>alert(1)</script>", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"data:application/x-sh;base64,ZWNobyBoaQ==\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "data:application/x-sh;base64,ZWNobyBoaQ==", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"vbscript:msgbox(1)\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "vbscript:msgbox(1)", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"ftp://example.org/file\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "ftp://example.org/file", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"ssh://user@example.org\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "ssh://user@example.org", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"smb://server/share\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "smb://server/share", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"afp://server/share\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "afp://server/share", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"vnc://example.org\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "vnc://example.org", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"tel:+15555550100\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "tel:+15555550100", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"facetime:someone@example.org\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "facetime:someone@example.org", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"x-apple.systempreferences:com.apple.preference.security\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "x-apple.systempreferences:com.apple.preference.security", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"itms-apps://apps.apple.com/app/id1\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "itms-apps://apps.apple.com/app/id1", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"vscode://file/tmp/run.sh\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "vscode://file/tmp/run.sh", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"slack://open\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "slack://open", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"zoommtg://zoom.us/join\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "zoommtg://zoom.us/join", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"shortcuts://run-shortcut?name=Anything\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "shortcuts://run-shortcut?name=Anything", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"applescript://com.apple.scripteditor?action=new&script=do%20shell%20script\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "applescript://com.apple.scripteditor?action=new&script=do%20shell%20script", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"terminal:ls\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "terminal:ls", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}
+{"fn": "match_flat", "args": ["open \"custom-app:run\"", null, null, null, null]}
+{"fn": "plan_lines", "args": [{"kind": "open", "text": "custom-app:run", "keys": {"$tuple": []}, "dx": 0, "dy": 0, "button": "left", "count": 1, "scale": {"$float": "1.0"}, "pages": {"$float": "0.0"}}, 640, 400, null]}

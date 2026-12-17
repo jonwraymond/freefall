@@ -4,7 +4,10 @@
 //! (`rust/oracles/tools/pytext_gen_fixture.py` writes the fixture).
 
 use freefall_pytext::unicodedata::{is_mn, nfc, nfd, nfkc};
-use freefall_pytext::{casefold, holds, is_alnum, is_alpha, is_digit, is_lower, is_upper};
+use freefall_pytext::{
+    casefold, digit_value, holds, int_of_digits, is_alnum, is_alpha, is_digit, is_lower,
+    is_printable, is_upper,
+};
 use serde_json::Value;
 use std::collections::{BTreeMap, BTreeSet};
 
@@ -148,4 +151,39 @@ fn mn_table_is_pythons() {
         .map(|c| c as u32)
         .collect();
     assert_eq!(got, want);
+}
+
+#[test]
+fn printable_table_is_pythons() {
+    let f = fixture();
+    // The table holds the surrogates too (Cs); a Rust `char` never does.
+    let want: BTreeSet<u32> = ranges(&f, "nonprintable")
+        .iter()
+        .flat_map(|(a, b)| *a..=*b)
+        .filter(|cp| !matches!(cp, 0xD800..=0xDFFF))
+        .collect();
+    let got: BTreeSet<u32> = code_points()
+        .filter(|&c| !is_printable(c))
+        .map(|c| c as u32)
+        .collect();
+    assert_eq!(got, want);
+}
+
+#[test]
+fn digit_values_are_pythons() {
+    let f = fixture();
+    let table: Vec<(u32, u8)> = f["digit_values"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|r| (r[0].as_u64().unwrap() as u32, r[1].as_u64().unwrap() as u8))
+        .collect();
+    let got: Vec<(u32, u8)> = code_points()
+        .filter_map(|c| digit_value(c).map(|d| (c as u32, d)))
+        .collect();
+    assert_eq!(got, table);
+    assert_eq!(int_of_digits("٣"), Some(3));
+    assert_eq!(int_of_digits("１２"), Some(12));
+    assert_eq!(int_of_digits(""), None);
+    assert_eq!(int_of_digits("12a"), None);
 }

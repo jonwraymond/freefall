@@ -32,7 +32,7 @@ def load(name: str, path: pathlib.Path):
 
 
 def test_generated_tld_table_is_exactly_the_python_set() -> None:
-    source = (ROOT / "rust" / "links-rs" / "src" / "port" / "tlds.rs").read_text(encoding="utf-8")
+    source = (ROOT / "rust" / "freefall-links" / "src" / "tlds.rs").read_text(encoding="utf-8")
     match = re.search(r'pub const TLDS: &str = "(.*?)";', source, re.S)
     assert match, "the generated table is missing its TLDS string"
     names = match.group(1).split()
@@ -43,10 +43,10 @@ def test_generated_tld_table_is_exactly_the_python_set() -> None:
 def test_gen_tlds_script_writes_what_is_committed(tmp_path: pathlib.Path) -> None:
     """Re-running the generator must reproduce the committed file byte for byte."""
     script = ROOT / "rust" / "oracles" / "tools" / "gen_tlds.py"
-    committed = (ROOT / "rust" / "links-rs" / "src" / "port" / "tlds.rs").read_text(encoding="utf-8")
+    committed = (ROOT / "rust" / "freefall-links" / "src" / "tlds.rs").read_text(encoding="utf-8")
     run = subprocess_run([sys.executable, str(script)], check=True, capture_output=True, text=True)
     assert "1284 TLDs" in run.stdout or f"{len(TLDS)} TLDs" in run.stdout
-    regenerated = (ROOT / "rust" / "links-rs" / "src" / "port" / "tlds.rs").read_text(encoding="utf-8")
+    regenerated = (ROOT / "rust" / "freefall-links" / "src" / "tlds.rs").read_text(encoding="utf-8")
     assert regenerated == committed
 
 
@@ -56,11 +56,25 @@ def subprocess_run(*args, **kwargs):
     return subprocess.run(*args, **kwargs)
 
 
-def test_links_oracle_is_a_thin_wrapper_over_the_real_functions() -> None:
-    oracle = load("links_oracle", ROOT / "rust" / "oracles" / "links" / "links.py")
+def test_links_oracle_is_the_live_modules() -> None:
+    """`open_links_source.py` and `tlds_source.py` are the live modules, verbatim
+    but for one import; the facade exposes the TLD table as a function."""
+    import importlib
+
+    from freefall import open_links  # noqa: E402
+
+    live_links = (ROOT / "src/freefall/open_links.py").read_text()
+    assert (ROOT / "rust/oracles/links/open_links_source.py").read_text() == live_links.replace(
+        "from .tlds import TLDS\n", "from .tlds_source import TLDS\n"
+    )
+    assert (ROOT / "rust/oracles/links/tlds_source.py").read_bytes() == (ROOT / "src/freefall/tlds.py").read_bytes()
+    sys.path.insert(0, str(ROOT / "rust/oracles"))
+    oracle = importlib.import_module("links.links")
+    source = importlib.import_module("links.open_links_source")
+    assert oracle.instant_link is source.instant_link and oracle.link_error is source.link_error
     for name in ("example.com", "Notes.app", "mailto:a@b?subject=hi", "ftp://x", "https://example.org/a b"):
-        assert oracle.instant_link(name) == open_links.instant_link(name)
-        assert oracle.link_error(name) == open_links.link_error(name)
+        assert source.instant_link(name) == open_links.instant_link(name)
+        assert source.link_error(name) == open_links.link_error(name)
     assert oracle.is_tld("com") and oracle.is_tld("SHOP") and not oracle.is_tld("example")
     for label in ("com", "org", "shop", "museum", "travel"):
         assert oracle.is_tld(label) is True
@@ -74,6 +88,8 @@ def test_links_oracle_is_a_thin_wrapper_over_the_real_functions() -> None:
     [
         "rust/links-rs/rust-anything.json",
         "rust/links-rs/cases.jsonl",
+        "rust/freefall-links/src/lib.rs",
+        "rust/freefall-links/src/tlds.rs",
         "rust/links-rs/src/port.rs",
         "rust/pyurl/src/lib.rs",
         "rust/pyurl/tests/fixtures/urllib_cases.json",
@@ -215,3 +231,62 @@ def test_decide_local_hook_agrees_with_the_live_module() -> None:
     for a, r in zip(out, real):
         assert (a["probability"], a["choice"], a["probabilities"], a["score"]) == (r.probability, r.choice, r.probabilities, r.score)
     assert facade.decider_name() == LocalDecider.name == "local"
+
+def test_instant_oracle_is_the_live_module() -> None:
+    """`instant_source.py` and `platforms_source.py` are the live modules, verbatim
+    but for five relative imports made absolute; the facade exposes flat data in
+    and out."""
+    import dataclasses
+    import importlib
+
+    from freefall import instant
+
+    live = (ROOT / "src/freefall/instant.py").read_text()
+    copy = (ROOT / "rust/oracles/instant/instant_source.py").read_text()
+    expected = live
+    for module in ("act.keys", "platforms", "commands", "open_links"):
+        expected = expected.replace(f"from .{module} import", f"from freefall.{module} import")
+    assert copy == expected, "instant_source.py must be instant.py with its relative imports made absolute"
+    assert (ROOT / "rust/oracles/instant/platforms_source.py").read_text() == (ROOT / "src/freefall/platforms.py").read_text()
+    sys.path.insert(0, str(ROOT / "rust/oracles"))
+    oracle = importlib.import_module("instant.instant")
+    for phrase in ("scroll down", "next tab", "zoom in", "press cmd+t", "click", "type hello", "open Safari", "again"):
+        got = oracle.match_flat(phrase)
+        want = instant.match(phrase, last_scroll=None, now=100.0, platform="macos", app="Safari")
+        assert got == (None if want is None else dataclasses.asdict(want)), phrase
+    intent = instant.Intent("scroll", dy=360)
+    assert oracle.plan_lines(dataclasses.asdict(intent), 640, 400) == instant.plan(intent, 640, 400)
+
+
+def test_the_links_port_is_a_plain_library_the_other_ports_share() -> None:
+    """Two rust-anything crates both define a `_native` PyO3 module, so the links
+    port lives in `rust/freefall-links` and `links-rs` re-exports it."""
+    port = (ROOT / "rust/links-rs/src/port.rs").read_text()
+    assert "pub use freefall_links::*;" in port and "fn " not in port.replace("//! ", "")
+    lib = (ROOT / "rust/freefall-links/src/lib.rs").read_text()
+    assert "pub fn instant_link" in lib and "pub fn link_error" in lib
+    assert "pyo3" not in lib and "pymodule" not in lib
+    assert "pyo3" not in (ROOT / "rust/freefall-links/Cargo.toml").read_text()
+    assert 'freefall-links = { path = "../freefall-links" }' in (ROOT / "rust/links-rs/Cargo.toml").read_text()
+    assert 'freefall-links = { path = "../freefall-links" }' in (ROOT / "rust/instant-rs/Cargo.toml").read_text()
+
+
+def test_instant_patterns_rs_is_what_the_module_compiles() -> None:
+    """`rust/instant-rs/src/port/patterns.rs` carries the grammar's regex sources,
+    browser names, shortcut names and constants as the live module has them."""
+    from freefall import commands
+    from freefall import instant as live
+
+    out = ROOT / "rust/instant-rs/src/port/patterns.rs"
+    before = out.read_text()
+    subprocess_run([sys.executable, str(ROOT / "rust/oracles/tools/instant_gen_patterns.py")], check=True, capture_output=True)
+    regenerated = out.read_text()
+    assert before == regenerated
+    for name in ("TASKY", "ARTICLE", "OPEN_NAME", "POLITE", "PLEASE_SUFFIX", "SCROLL", "PAGE_SCROLL", "PAGE_KEY", "ANOTHER_PAGE", "TAB", "ZOOM", "CLICK", "SHORTCUT", "REPEAT", "BROWSER_FAMILY"):
+        assert f"pub const {name}: &str = " in regenerated, name
+    # pycompat translates no named groups: the shortcut phrases are plain groups in name order.
+    assert "(?P<" not in regenerated
+    assert 'pub const SHORTCUT_NAMES: [&str; 6] = ["find", "back", "forward", "reload", "new_tab", "undo"];' in regenerated
+    assert f"pub const MAX_TYPE_CHARS: i64 = {commands.MAX_TYPE_CHARS};" in regenerated
+    assert f"pub const MAX_LINK_CHARS: i64 = {commands.MAX_OPEN_CHARS};" in regenerated
+    assert f"pub const REPEAT_WINDOW_S: f64 = {live.REPEAT_WINDOW_S};" in regenerated

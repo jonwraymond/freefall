@@ -11,7 +11,7 @@ test suite produces.
 """
 
 import freefall.instant as _instant
-import links as _oracle  # rust/oracles/links/links.py
+from links import open_links_source as _oracle  # rust/oracles/links/open_links_source.py (the live module, verbatim)
 
 
 def pytest_configure(config):
