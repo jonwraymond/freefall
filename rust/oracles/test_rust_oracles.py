@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import importlib.util
 import pathlib
+import os
 import re
 import sys
 
@@ -290,3 +291,105 @@ def test_instant_patterns_rs_is_what_the_module_compiles() -> None:
     assert f"pub const MAX_TYPE_CHARS: i64 = {commands.MAX_TYPE_CHARS};" in regenerated
     assert f"pub const MAX_LINK_CHARS: i64 = {commands.MAX_OPEN_CHARS};" in regenerated
     assert f"pub const REPEAT_WINDOW_S: f64 = {live.REPEAT_WINDOW_S};" in regenerated
+
+
+def test_egress_oracle_is_the_live_module() -> None:
+    """`egress_source.py` is the live module, verbatim but for three relative
+    imports made absolute; the flat surface agrees with it on a live Config."""
+    import dataclasses
+    import importlib
+    import os
+    from unittest import mock
+
+    from freefall import config
+    from freefall.safety import egress as live
+
+    copy = (ROOT / "rust/oracles/egress/egress_source.py").read_text()
+    expected = (ROOT / "src/freefall/safety/egress.py").read_text()
+    for rel, absolute in (
+        ("from ..config import", "from freefall.config import"),
+        ("from ..audio import local_speech", "from freefall.audio import local_speech"),
+        ("from ..audio.stt import LOCAL_VENDOR", "from freefall.audio.stt import LOCAL_VENDOR"),
+    ):
+        expected = expected.replace(rel, absolute)
+    assert copy == expected
+    sys.path.insert(0, str(ROOT / "rust/oracles"))
+    sys.path.insert(0, str(ROOT / "rust/oracles/tools"))
+    oracle = importlib.import_module("egress.egress")
+    live_state = importlib.import_module("egress_oracle_hook")._state  # a live Config -> the flat state
+
+    # Cfg.base_url is Config.base_url with the environment read passed in, under both settings.
+    for cleartext in (False, True):
+        with mock.patch.dict(os.environ, {"FREEFALL_ALLOW_CLEARTEXT_BASE_URL": "1" if cleartext else ""}):
+            for urls in (
+                {},
+                {"ollama": "http://10.0.0.5:11434/v1"},
+                {"ollama": "http://u:p@127.0.0.1:11434/v1"},
+                {"ollama": "ftp://127.0.0.1:11434"},
+                {"ollama": "http://127.0.0.1:abc/"},
+                {"ollama": "http://[::1", "x": "http://127.0.0.1:8000/v1/"},
+            ):
+                live_cfg = config.Config(base_urls={**config.Config().base_urls, **urls})
+                flat_cfg = oracle._cfg(live_state(live_cfg))
+                for vendor in ("ollama", "x", "openai", "nemotron", None, ""):
+                    if not isinstance(vendor, str):
+                        continue
+                    try:
+                        want = live_cfg.base_url(vendor)
+                    except ValueError as exc:
+                        with pytest.raises(ValueError, match="^" + repr(str(exc)).strip("'\"")):
+                            flat_cfg.base_url(vendor)
+                        continue
+                    assert flat_cfg.base_url(vendor) == want, (vendor, urls)
+
+    # The flat functions agree with the live ones on the same Config.
+    cfg = config.Config(provider="ollama:m", base_urls={"openai-compatible": "http://10.0.0.5:8000/v1"})
+    state = live_state(cfg)
+    for kind in ("provider", "decider", "live provider"):
+        for spec in ("ollama:llama3", "local", "openai:gpt-5", "structured:ollama:m", "openai-compatible:x", "nemotron"):
+            assert oracle.is_local_flat(kind, spec, state) is live.is_local(kind, spec, cfg), (kind, spec)
+        assert oracle.configured_flat(kind, state) == list(live.configured(kind, cfg))
+    assert oracle.stt_is_local_flat("openai-compatible:whisper-1", state) is live.stt_is_local("openai-compatible:whisper-1", cfg)
+    mutated = dataclasses.replace(cfg)
+    assert oracle.keep_local_flat(live_state(mutated))["notes"] == live.keep_local(cfg)
+    for spec, allowed in (("openai:gpt-5", "openai"), ("openai:gpt-5", "*"), ("openai:gpt-5", "openai:gpt-4")):
+        assert oracle.same_spec(spec, allowed) is live._same(spec, allowed)
+    for host in ("localhost", "[::1]", "::ffff:127.0.0.1", "10.0.0.5", None, ""):
+        assert oracle.is_loopback(host) is config._is_loopback(host)
+    for spec in (" openai : gpt-5 ", "x", "", "a:b:c"):
+        assert oracle.split_spec(spec) == list(config.split_spec(spec))
+
+
+def test_egress_hook_agrees_with_the_live_module() -> None:
+    """Upstream's egress tests run green through `egress_oracle_hook`, which replays
+    every live call through the flat oracle and asserts the results agree."""
+    result = subprocess_run(
+        [sys.executable, "-m", "pytest", "tests/test_egress_allowlist.py", "tests/test_local_planner_keeps_jobs_local_1220.py", "tests/test_gemini_decider.py",
+         "-p", "egress_oracle_hook", "-q", "-p", "no:cacheprovider"],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        env={**os.environ, "PYTHONPATH": f"{ROOT / 'rust/oracles'}:{ROOT / 'rust/oracles/tools'}"},
+    )
+    assert result.returncode == 0, result.stdout[-2000:] + result.stderr[-2000:]
+
+
+def test_egress_tables_rs_is_what_the_modules_have() -> None:
+    """`rust/egress-rs/src/port/tables.rs` carries Config()'s defaults, its base-URL
+    table (in the table's own order) and the egress sets as the live modules have them."""
+    out = ROOT / "rust/egress-rs/src/port/tables.rs"
+    before = out.read_text()
+    subprocess_run([sys.executable, str(ROOT / "rust/oracles/tools/egress_gen_tables.py")], check=True, capture_output=True)
+    assert before == out.read_text()
+    from freefall import config
+    from freefall.audio import local_speech
+    from freefall.safety import egress
+
+    d = config.Config()
+    for name, value in (("DEFAULT_PROVIDER", d.provider), ("DEFAULT_DECIDER", d.decider), ("DEFAULT_STT", d.stt), ("DEFAULT_LIVE_PROVIDER", d.live_provider)):
+        assert f'pub const {name}: &str = "{value}";' in before
+    for vendor, url in d.base_urls.items():
+        assert f'("{vendor}", "{url}"),' in before, vendor
+    for name, value in (("OFFLINE_DECIDERS", egress.OFFLINE_DECIDERS), ("SELF_HOSTED", egress.SELF_HOSTED), ("OFFLINE_STT", egress.OFFLINE_STT)):
+        assert f"pub const {name}: [&str; {len(value)}]" in before
+    assert f"pub const LOCAL_SPEECH_MODELS: [&str; {len(local_speech.MODELS)}]" in before

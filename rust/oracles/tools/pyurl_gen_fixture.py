@@ -116,14 +116,26 @@ def split_case(url: str) -> dict:
     return case
 
 
+# Addresses config._is_loopback decides on (rust/egress-rs): every loopback form
+# Python knows, the mapped IPv4 range both ways, and nearby non-loopback addresses.
+LOOPBACK_IPS = [
+    "127.0.0.1", "127.1.2.3", "127.255.255.254", "126.255.255.255", "128.0.0.0", "0.0.0.0", "10.0.0.5", "192.168.1.1",
+    "::1", "::", "0:0:0:0:0:0:0:1", "0:0:0:0:0:0:1:0", "::2", "fe80::1", "::ffff:127.0.0.1", "::ffff:127.1.2.3",
+    "::ffff:10.0.0.1", "::ffff:0.0.0.0", "0:0:0:0:0:ffff:7f00:1", "::ffff:0:127.0.0.1", "64:ff9b::1.2.3.4",
+]
+
+
 def main() -> None:
     ip_cases = []
-    for a in IPS:
+    for a in IPS + LOOPBACK_IPS:
         try:
-            kind = "IPv6Address" if isinstance(ipaddress.ip_address(a), ipaddress.IPv6Address) else "IPv4Address"
-            ip_cases.append({"in": a, "kind": kind})
+            ip = ipaddress.ip_address(a)
         except ValueError as e:
             ip_cases.append({"in": a, "kind": None, "error": str(e)})
+            continue
+        # what config._is_loopback reads: is_loopback, and an IPv6 address's ipv4_mapped
+        mapped = getattr(ip, "ipv4_mapped", None)
+        ip_cases.append({"in": a, "kind": "IPv6Address" if ip.version == 6 else "IPv4Address", "loopback": ip.is_loopback, "mapped": str(mapped) if mapped is not None else None})
     cases = {
         "python": sys.version.split()[0],
         "urlsplit": [split_case(u) for u in URLS],

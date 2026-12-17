@@ -1,0 +1,302 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/freefall",
+  "unit": "rust/oracles/egress/",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "egress-rs",
+  "exports": [
+    {
+      "name": "is_local_flat",
+      "file": "rust/oracles/egress/egress.py",
+      "line": 114,
+      "params": [
+        {
+          "name": "kind",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "spec",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "cfg",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "stt_is_local_flat",
+      "file": "rust/oracles/egress/egress.py",
+      "line": 119,
+      "params": [
+        {
+          "name": "spec",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "cfg",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "keep_local_flat",
+      "file": "rust/oracles/egress/egress.py",
+      "line": 124,
+      "params": [
+        {
+          "name": "cfg",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "keep_unnamed_local_flat",
+      "file": "rust/oracles/egress/egress.py",
+      "line": 131,
+      "params": [
+        {
+          "name": "cfg",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "why",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "voice_hint",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "\"--stt parakeet:v3\""
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "configured_flat",
+      "file": "rust/oracles/egress/egress.py",
+      "line": 138,
+      "params": [
+        {
+          "name": "kind",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "cfg",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "check_flat",
+      "file": "rust/oracles/egress/egress.py",
+      "line": 143,
+      "params": [
+        {
+          "name": "kind",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "spec",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "cfg",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "same_spec",
+      "file": "rust/oracles/egress/egress.py",
+      "line": 148,
+      "params": [
+        {
+          "name": "spec",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "allowed",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "split_spec",
+      "file": "rust/oracles/egress/egress.py",
+      "line": 153,
+      "params": [
+        {
+          "name": "spec",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "is_loopback",
+      "file": "rust/oracles/egress/egress.py",
+      "line": 158,
+      "params": [
+        {
+          "name": "host",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "check_base_url_flat",
+      "file": "rust/oracles/egress/egress.py",
+      "line": 163,
+      "params": [
+        {
+          "name": "vendor",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "url",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "cleartext_ok",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "Cfg",
+      "file": "rust/oracles/egress/egress.py",
+      "line": 37,
+      "reason": "class: public attribute `allowed_deciders`, public attribute `allowed_providers`, public attribute `base_urls`, public attribute `cleartext_ok`, public attribute `decider`, public attribute `live_provider`, public attribute `named`, public attribute `provider`, public attribute `stt`"
+    },
+    {
+      "name": "is_local",
+      "file": "rust/oracles/egress/egress_source.py",
+      "line": 49,
+      "reason": "takes the live config.Config; is_local_flat is the data-only export"
+    },
+    {
+      "name": "stt_is_local",
+      "file": "rust/oracles/egress/egress_source.py",
+      "line": 68,
+      "reason": "takes the live config.Config; stt_is_local_flat is the data-only export"
+    },
+    {
+      "name": "keep_local",
+      "file": "rust/oracles/egress/egress_source.py",
+      "line": 80,
+      "reason": "takes and mutates the live config.Config; keep_local_flat is the data-only export"
+    },
+    {
+      "name": "keep_unnamed_local",
+      "file": "rust/oracles/egress/egress_source.py",
+      "line": 98,
+      "reason": "takes and mutates the live config.Config; keep_unnamed_local_flat is the data-only export"
+    },
+    {
+      "name": "configured",
+      "file": "rust/oracles/egress/egress_source.py",
+      "line": 133,
+      "reason": "takes the live config.Config; configured_flat is the data-only export"
+    },
+    {
+      "name": "check",
+      "file": "rust/oracles/egress/egress_source.py",
+      "line": 142,
+      "reason": "takes the live config.Config; check_flat is the data-only export"
+    }
+  ]
+}

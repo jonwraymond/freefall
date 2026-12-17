@@ -315,6 +315,27 @@ pub fn ip_address(address: &str) -> Result<IpKind, String> {
     ))
 }
 
+/// `IPv4Address.is_loopback`: the first octet is 127. None when `address` is
+/// not an IPv4 address (Python's `ip_address` would raise or read an IPv6 one).
+pub fn ipv4_is_loopback(address: &str) -> Option<bool> {
+    parse_ipv4(address).map(|ip| ip >> 24 == 127)
+}
+
+/// `IPv6Address.is_loopback` and `IPv6Address.ipv4_mapped`: the mapped IPv4
+/// address (the last 32 bits when the address is `::ffff:a.b.c.d`, as the IPv4
+/// integer) and the loopback answer Python 3.12 gives — a mapped address is a
+/// loopback address when its IPv4 address is, otherwise only `::1` is. None
+/// when `address` is not an IPv6 address.
+pub fn ipv6_loopback_and_mapped(address: &str) -> Option<(bool, Option<u32>)> {
+    let ip = parse_ipv6(address).ok()?;
+    let mapped = (ip >> 32 == 0xffff).then_some((ip & 0xffff_ffff) as u32);
+    let loopback = match mapped {
+        Some(v4) => v4 >> 24 == 127,
+        None => ip == 1,
+    };
+    Some((loopback, mapped))
+}
+
 /// `IPv4Address._ip_int_from_string` (after the `/` check in `__init__`).
 fn parse_ipv4(s: &str) -> Option<u32> {
     if s.contains('/') {
@@ -396,8 +417,13 @@ fn ip_int_from_string_v6(ip_str: &str) -> Result<u128, String> {
     }
     // Disregarding the endpoints, find '::' with nothing in between.
     let mut skip_index: Option<usize> = None;
-    for i in 1..parts.len() - 1 {
-        if parts[i].is_empty() {
+    for (i, part) in parts
+        .iter()
+        .enumerate()
+        .skip(1)
+        .take(parts.len().saturating_sub(2))
+    {
+        if part.is_empty() {
             if skip_index.is_some() {
                 return Err(format!("At most one '::' permitted in '{ip_str}'"));
             }

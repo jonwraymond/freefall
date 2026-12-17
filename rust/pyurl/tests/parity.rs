@@ -3,7 +3,9 @@
 //! (`rust/oracles/tools/pyurl_gen_fixture.py`). The split, host, port, every refusal
 //! and every decoding must be the same.
 
-use freefall_pyurl::{IpKind, ip_address, unquote, urlsplit};
+use freefall_pyurl::{
+    IpKind, ip_address, ipv4_is_loopback, ipv6_loopback_and_mapped, unquote, urlsplit,
+};
 use serde_json::Value;
 
 fn fixture() -> Value {
@@ -125,4 +127,37 @@ fn ip_address_matches_python() {
         checked > 80,
         "the fixture shrank: {checked} ip_address cases"
     );
+}
+
+#[test]
+fn ip_loopback_and_mapped_match_python() {
+    let f = fixture();
+    let mut checked = 0;
+    for c in f["ip_address"].as_array().unwrap() {
+        let a = c["in"].as_str().unwrap();
+        let Some(loopy) = c.get("loopback") else {
+            continue;
+        };
+        let mapped = c["mapped"].as_str().map(str::to_string);
+        match c["kind"].as_str().unwrap() {
+            "IPv4Address" => {
+                assert_eq!(ipv4_is_loopback(a), Some(loopy.as_bool().unwrap()), "{a:?}");
+                assert_eq!(ipv6_loopback_and_mapped(a), None, "{a:?} is not IPv6");
+            }
+            "IPv6Address" => {
+                let (loopback, got_mapped) = ipv6_loopback_and_mapped(a).unwrap();
+                assert_eq!(loopback, loopy.as_bool().unwrap(), "{a:?}");
+                // the fixture carries the mapped address as Python prints it (dotted)
+                let want = mapped.as_deref().map(|m| {
+                    let o: Vec<u32> = m.split('.').map(|x| x.parse().unwrap()).collect();
+                    (o[0] << 24) | (o[1] << 16) | (o[2] << 8) | o[3]
+                });
+                assert_eq!(got_mapped, want, "{a:?}");
+                assert_eq!(ipv4_is_loopback(a), None, "{a:?} is not IPv4");
+            }
+            _ => {}
+        }
+        checked += 1;
+    }
+    assert!(checked >= 20, "fixture carries {checked} loopback cases");
 }

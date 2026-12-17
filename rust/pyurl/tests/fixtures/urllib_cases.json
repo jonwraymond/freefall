@@ -2852,7 +2852,9 @@
   },
   {
    "in": "1.2.3.4",
-   "kind": "IPv4Address"
+   "kind": "IPv4Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "01.2.3.4",
@@ -2871,11 +2873,15 @@
   },
   {
    "in": "0.0.0.0",
-   "kind": "IPv4Address"
+   "kind": "IPv4Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "255.255.255.255",
-   "kind": "IPv4Address"
+   "kind": "IPv4Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "256.1.1.1",
@@ -2979,23 +2985,33 @@
   },
   {
    "in": "::",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "::1",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": true,
+   "mapped": null
   },
   {
    "in": "1::",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "1::1",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "::ffff:1.2.3.4",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": "1.2.3.4"
   },
   {
    "in": "::ffff:01.2.3.4",
@@ -3014,7 +3030,9 @@
   },
   {
    "in": "1:2:3:4:5:6:7:8",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "1:2:3:4:5:6:7",
@@ -3083,15 +3101,21 @@
   },
   {
    "in": "FFFF::",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "ffff::",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "::FFFF",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "ABCDEF::",
@@ -3100,7 +3124,9 @@
   },
   {
    "in": "1:2:3:4:5:6:1.2.3.4",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "1:2:3:4:5:6:1.2.3",
@@ -3114,11 +3140,15 @@
   },
   {
    "in": "1:2:3:4:5::1.2.3.4",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "::1.2.3.4",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "::01.2.3.4",
@@ -3132,7 +3162,9 @@
   },
   {
    "in": "fe80::1%eth0",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "fe80::1%",
@@ -3221,23 +3253,33 @@
   },
   {
    "in": "::ffff:0.0.0.0",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": "0.0.0.0"
   },
   {
    "in": "::ffff:255.255.255.255",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": "255.255.255.255"
   },
   {
    "in": "0:0:0:0:0:0:0:0",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "00:00:00:00:00:00:00:00",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "0000:0000:0000:0000:0000:0000:0000:0000",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "00000::",
@@ -3346,7 +3388,9 @@
   },
   {
    "in": "fe80::%eth",
-   "kind": "IPv6Address"
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
   },
   {
    "in": "1:2:3:4:5:6:7:1.2.3.4%z",
@@ -3357,6 +3401,132 @@
    "in": "1.2.3.4%eth0",
    "kind": null,
    "error": "'1.2.3.4%eth0' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "127.0.0.1",
+   "kind": "IPv4Address",
+   "loopback": true,
+   "mapped": null
+  },
+  {
+   "in": "127.1.2.3",
+   "kind": "IPv4Address",
+   "loopback": true,
+   "mapped": null
+  },
+  {
+   "in": "127.255.255.254",
+   "kind": "IPv4Address",
+   "loopback": true,
+   "mapped": null
+  },
+  {
+   "in": "126.255.255.255",
+   "kind": "IPv4Address",
+   "loopback": false,
+   "mapped": null
+  },
+  {
+   "in": "128.0.0.0",
+   "kind": "IPv4Address",
+   "loopback": false,
+   "mapped": null
+  },
+  {
+   "in": "0.0.0.0",
+   "kind": "IPv4Address",
+   "loopback": false,
+   "mapped": null
+  },
+  {
+   "in": "10.0.0.5",
+   "kind": "IPv4Address",
+   "loopback": false,
+   "mapped": null
+  },
+  {
+   "in": "192.168.1.1",
+   "kind": "IPv4Address",
+   "loopback": false,
+   "mapped": null
+  },
+  {
+   "in": "::1",
+   "kind": "IPv6Address",
+   "loopback": true,
+   "mapped": null
+  },
+  {
+   "in": "::",
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
+  },
+  {
+   "in": "0:0:0:0:0:0:0:1",
+   "kind": "IPv6Address",
+   "loopback": true,
+   "mapped": null
+  },
+  {
+   "in": "0:0:0:0:0:0:1:0",
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
+  },
+  {
+   "in": "::2",
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
+  },
+  {
+   "in": "fe80::1",
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
+  },
+  {
+   "in": "::ffff:127.0.0.1",
+   "kind": "IPv6Address",
+   "loopback": true,
+   "mapped": "127.0.0.1"
+  },
+  {
+   "in": "::ffff:127.1.2.3",
+   "kind": "IPv6Address",
+   "loopback": true,
+   "mapped": "127.1.2.3"
+  },
+  {
+   "in": "::ffff:10.0.0.1",
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": "10.0.0.1"
+  },
+  {
+   "in": "::ffff:0.0.0.0",
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": "0.0.0.0"
+  },
+  {
+   "in": "0:0:0:0:0:ffff:7f00:1",
+   "kind": "IPv6Address",
+   "loopback": true,
+   "mapped": "127.0.0.1"
+  },
+  {
+   "in": "::ffff:0:127.0.0.1",
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
+  },
+  {
+   "in": "64:ff9b::1.2.3.4",
+   "kind": "IPv6Address",
+   "loopback": false,
+   "mapped": null
   }
  ]
 }
