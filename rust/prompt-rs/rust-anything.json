@@ -1,0 +1,247 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/freefall",
+  "unit": "rust/oracles/prompt/",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "prompt-rs",
+  "exports": [
+    {
+      "name": "plain_note_flat",
+      "file": "rust/oracles/prompt/prompt.py",
+      "line": 47,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "system_prompt_flat",
+      "file": "rust/oracles/prompt/prompt.py",
+      "line": 52,
+      "params": [
+        {
+          "name": "space",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "pointer",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "elements",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "guide",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "platform",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "language",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "app_client",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "draw",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "draw_visible",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "local",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "build_context_flat",
+      "file": "rust/oracles/prompt/prompt.py",
+      "line": 79,
+      "params": [
+        {
+          "name": "task",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "frame",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "turn",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "max_turns",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "held",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "confirmed",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "feedback",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "tasks_summary",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "notes",
+          "ts_type": "string[] | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "transcript",
+          "ts_type": "string[] | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "cursor_px",
+          "ts_type": "int[] | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "hints",
+          "ts_type": "string[] | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "dry_run",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "space",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "elements",
+          "ts_type": "string[] | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "elements_truncated",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "guide",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "app_notes",
+          "ts_type": "unknown[] | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "local",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "plain_note",
+      "file": "rust/oracles/prompt/prompt_source.py",
+      "line": 20,
+      "reason": "kept on request"
+    },
+    {
+      "name": "system_prompt",
+      "file": "rust/oracles/prompt/prompt_source.py",
+      "line": 252,
+      "reason": "kept on request"
+    },
+    {
+      "name": "build_context",
+      "file": "rust/oracles/prompt/prompt_source.py",
+      "line": 302,
+      "reason": "kept on request"
+    }
+  ]
+}

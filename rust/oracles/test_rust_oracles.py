@@ -393,3 +393,82 @@ def test_egress_tables_rs_is_what_the_modules_have() -> None:
     for name, value in (("OFFLINE_DECIDERS", egress.OFFLINE_DECIDERS), ("SELF_HOSTED", egress.SELF_HOSTED), ("OFFLINE_STT", egress.OFFLINE_STT)):
         assert f"pub const {name}: [&str; {len(value)}]" in before
     assert f"pub const LOCAL_SPEECH_MODELS: [&str; {len(local_speech.MODELS)}]" in before
+
+
+def test_prompt_oracle_is_the_live_module() -> None:
+    """`prompt_source.py` is `src/freefall/brain/prompt.py` with its four relative imports
+    made absolute; the flat surface agrees with it for either own OS, which reaches both of
+    the live module's reads (its bound `local_platform` and `resolve_platform(None)`)."""
+    import importlib
+    from types import SimpleNamespace
+    from unittest import mock
+
+    from freefall import platforms
+    from freefall.brain import prompt as live
+
+    copy = (ROOT / "rust/oracles/prompt/prompt_source.py").read_text()
+    expected = (ROOT / "src/freefall/brain/prompt.py").read_text()
+    for rel, absolute in (
+        ("from ..commands import", "from freefall.commands import"),
+        ("from ..platforms import", "from freefall.platforms import"),
+        ("from ..types import Frame", "from freefall.types import Frame"),
+        ("from ..audio.stt import language_name", "from freefall.audio.stt import language_name"),
+    ):
+        expected = expected.replace(rel, absolute)
+    assert copy == expected
+    sys.path.insert(0, str(ROOT / "rust/oracles"))
+    oracle = importlib.import_module("prompt.prompt")
+    fields = {"display_id": 1, "width_pt": 1440.0, "height_pt": 900.0}
+    frame = SimpleNamespace(width=1920, height=1080, t=1.5, display=SimpleNamespace(**fields))
+    flat_frame = {"width": 1920, "height": 1080, "t": 1.5, "display": fields}
+    for local in ("macos", "windows"):
+        with mock.patch.object(live, "local_platform", lambda: local), mock.patch.object(platforms, "local_platform", lambda: local):
+            context = dict(task="t", frame=frame, turn=1, max_turns=3, held="cmd", confirmed=["click 1 2"], feedback=[], notes=["n"], space="norm1000", cursor_px=(10, 10))
+            assert oracle.build_context_flat("t", flat_frame, 1, 3, "cmd", ["click 1 2"], [], "", ["n"], None, [10, 10], None, False, "norm1000", None, False, False, None, local) == live.build_context(**context)
+            for guide in (False, True):
+                for platform in (None, "macos", "windows", "linux"):
+                    assert oracle.system_prompt_flat("pixels", True, True, guide, platform, "pt-BR", True, True, True, local) == live.system_prompt("pixels", pointer=True, elements=True, guide=guide, platform=platform, language="pt-BR", app_client=True, draw=True, draw_visible=True)
+    assert "(1440x900 px)" in oracle.build_context_flat("t", flat_frame, 1, 3, "", [], [], "", None, None, None, None, False, "pixels", None, False, False, None, "windows").split("\n")[1]
+    assert "(1440x900 pt)" in oracle.build_context_flat("t", flat_frame, 1, 3, "", [], [], "", None, None, None, None, False, "pixels", None, False, False, None, "macos").split("\n")[1]
+    # An unknown own OS fails where the live module fails, on each path.
+    with pytest.raises(ValueError, match="unknown platform 'ab'$"):
+        oracle.system_prompt_flat("pixels", False, False, False, None, "", False, True, False, "ab")
+    with pytest.raises(KeyError, match="'ab'$"):
+        oracle.system_prompt_flat("pixels", False, False, True, None, "", False, True, False, "ab")
+    with pytest.raises(ValueError, match="unknown language 'e1': use an ISO 639-1 code"):
+        oracle.system_prompt_flat("pixels", False, False, False, "linux", "e1", False, True, False, "macos")
+    for marker in ("```", "<|im_start|>", "[/INST]", "---", "<system>", "<< SYS >>", "~~~"):
+        plain = oracle.plain_note_flat(f"a {marker} b")
+        assert marker not in plain and plain.startswith("a ") and plain.endswith(" b"), (marker, plain)
+    # Heading and quote markers only count at the start of the note (`^` without re.M).
+    assert oracle.plain_note_flat("# Title\n> quoted") == "Title > quoted"
+    assert oracle.plain_note_flat("a # Title b") == "a # Title b"
+
+
+def test_prompt_hook_agrees_with_the_live_module() -> None:
+    """Upstream's prompt, guide, app-notes, coordinate and Windows-policy tests run green through `prompt_oracle_hook`, which replays every live call through the flat oracle."""
+    result = subprocess_run(
+        [sys.executable, "-m", "pytest", "tests/test_guide.py", "tests/test_app_notes.py", "tests/test_coordinates.py", "tests/test_windows_policy.py",
+         "-p", "prompt_oracle_hook", "-q", "-p", "no:cacheprovider"],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        env={**os.environ, "PYTHONPATH": f"{ROOT / 'rust/oracles'}:{ROOT / 'rust/oracles/tools'}"},
+    )
+    assert result.returncode == 0, result.stdout[-2000:] + result.stderr[-2000:]
+
+
+def test_prompt_tables_rs_is_what_the_module_has() -> None:
+    """`rust/prompt-rs/src/port/tables.rs` is a fresh render of the live module's constants."""
+    out = ROOT / "rust/prompt-rs/src/port/tables.rs"
+    before = out.read_text()
+    subprocess_run([sys.executable, str(ROOT / "rust/oracles/tools/prompt_gen_tables.py")], check=True, capture_output=True)
+    assert before == out.read_text()
+    from freefall.audio import stt
+    from freefall.brain import prompt as live
+
+    for platform, prompt in live._PROMPTS.items():
+        assert f'pub const PROMPT_{platform.upper()}: &str = "{prompt[:40]}' in before, platform
+    for name in ("GUIDE_PROMPT", "GUIDE_PROMPT_V1", "DRAW_VISIBLE_NOTE", "OPEN_COMMAND_LINE", "MAC_OPEN_LINES", "MAC_SPOTLIGHT_LINE", "GRID_NOTE", "POINT_PROMPT", "ELEMENT_PROMPT"):
+        assert f"pub const {name}: &str = " in before, name
+    assert f"pub const LANGUAGES: [(&str, &str); {len(stt.LANGUAGES)}]" in before
