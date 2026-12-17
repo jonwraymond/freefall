@@ -9,7 +9,7 @@
     {
       "name": "redact_with",
       "file": "rust/oracles/redact/redact.py",
-      "line": 52,
+      "line": 57,
       "params": [
         {
           "name": "text",
@@ -33,7 +33,7 @@
     {
       "name": "redact_provider_text_with",
       "file": "rust/oracles/redact/redact.py",
-      "line": 58,
+      "line": 63,
       "params": [
         {
           "name": "text",
@@ -57,7 +57,7 @@
     {
       "name": "error_text_flat",
       "file": "rust/oracles/redact/redact.py",
-      "line": 64,
+      "line": 69,
       "params": [
         {
           "name": "name",
@@ -92,27 +92,9 @@
       "uses_instanceof": false
     },
     {
-      "name": "scrub_long_tokens",
-      "file": "rust/oracles/redact/redact.py",
-      "line": 75,
-      "params": [
-        {
-          "name": "text",
-          "ts_type": "string",
-          "optional": false,
-          "rest": false
-        }
-      ],
-      "returns": "string",
-      "is_async": false,
-      "is_generator": false,
-      "type_params": [],
-      "uses_instanceof": false
-    },
-    {
       "name": "scrub_url_token",
       "file": "rust/oracles/redact/redact.py",
-      "line": 80,
+      "line": 81,
       "params": [
         {
           "name": "token",
@@ -130,7 +112,7 @@
     {
       "name": "url_end",
       "file": "rust/oracles/redact/redact.py",
-      "line": 87,
+      "line": 91,
       "params": [
         {
           "name": "url",
@@ -148,7 +130,7 @@
     {
       "name": "url_origin",
       "file": "rust/oracles/redact/redact.py",
-      "line": 92,
+      "line": 96,
       "params": [
         {
           "name": "text",
@@ -166,7 +148,7 @@
     {
       "name": "looks_random",
       "file": "rust/oracles/redact/redact.py",
-      "line": 97,
+      "line": 101,
       "params": [
         {
           "name": "piece",
@@ -184,7 +166,7 @@
     {
       "name": "looks_base64",
       "file": "rust/oracles/redact/redact.py",
-      "line": 102,
+      "line": 106,
       "params": [
         {
           "name": "run",
@@ -198,8 +180,63 @@
       "is_generator": false,
       "type_params": [],
       "uses_instanceof": false
+    },
+    {
+      "name": "scrub_long_tokens",
+      "file": "rust/oracles/redact/redact_source.py",
+      "line": 242,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
     }
   ],
   "classes": [],
-  "js_only": []
+  "js_only": [
+    {
+      "name": "remember_env",
+      "file": "rust/oracles/redact/redact_source.py",
+      "line": 113,
+      "reason": "reads os.environ"
+    },
+    {
+      "name": "configured_secrets",
+      "file": "rust/oracles/redact/redact_source.py",
+      "line": 127,
+      "reason": "reads os.environ; values are redact_with's argument"
+    },
+    {
+      "name": "proxy_passwords",
+      "file": "rust/oracles/redact/redact_source.py",
+      "line": 133,
+      "reason": "reads the system proxies; values are redact_with's argument"
+    },
+    {
+      "name": "redact",
+      "file": "rust/oracles/redact/redact_source.py",
+      "line": 155,
+      "reason": "reads the environment; redact_with is the data-only form"
+    },
+    {
+      "name": "redact_provider_text",
+      "file": "rust/oracles/redact/redact_source.py",
+      "line": 255,
+      "reason": "reads the environment; redact_provider_text_with is the data-only form"
+    },
+    {
+      "name": "error_text",
+      "file": "rust/oracles/redact/redact_source.py",
+      "line": 322,
+      "reason": "reads the environment; error_text_flat is the data-only form"
+    }
+  ]
 }

@@ -18,7 +18,12 @@ from __future__ import annotations
 
 from types import SimpleNamespace
 
-from freefall import redact as _r
+# The module itself, verbatim (test_rust_oracles.py asserts it against
+# src/freefall/redact.py), so every pattern and helper here is the real code.
+from . import redact_source as _r
+
+# `scrub_long_tokens` is exported straight from the module next to this file.
+from .redact_source import scrub_long_tokens  # noqa: F401
 
 __all__ = [
     "error_text_flat",
@@ -26,7 +31,6 @@ __all__ = [
     "looks_random",
     "redact_provider_text_with",
     "redact_with",
-    "scrub_long_tokens",
     "scrub_url_token",
     "url_end",
     "url_origin",
@@ -72,10 +76,6 @@ def error_text_flat(name: str, detail: str, host: str | None, limit: int = 300) 
     with _Secrets([]):
         return _r.error_text(exc, limit)
 
-
-def scrub_long_tokens(text: str) -> str:
-    """`redact.scrub_long_tokens(text)`."""
-    return _r.scrub_long_tokens(text)
 
 
 def scrub_url_token(token: str) -> str:

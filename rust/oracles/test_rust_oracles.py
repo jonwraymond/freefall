@@ -134,3 +134,32 @@ def test_stream_guard_guard_round_trips_the_real_class() -> None:
 )
 def test_port_artifacts_are_present_more(path: str) -> None:
     assert (ROOT / path).is_file(), path
+
+
+# ---- redact --------------------------------------------------------------------
+
+
+def test_redact_oracle_module_is_the_live_module() -> None:
+    """`rust/oracles/redact/redact_source.py` is `src/freefall/redact.py`, byte for byte."""
+    oracle = (ROOT / "rust/oracles/redact/redact_source.py").read_bytes()
+    assert oracle == (ROOT / "src/freefall/redact.py").read_bytes()
+
+
+def test_redact_facade_is_the_live_module_with_the_values_passed_in() -> None:
+    import importlib
+
+    sys.path.insert(0, str(ROOT / "rust/oracles"))
+    facade = importlib.import_module("redact.redact")
+    from freefall import redact as live  # noqa: E402
+
+    text = "Authorization: Bearer sk-abcdefghijklmnopqrstuvwx ok https://u:p@h/x?t=1"
+    assert facade.redact_with(text, []) == live.redact(text)
+    assert facade.redact_with(text, ["abcdefghijklmnop"]) == live.redact(text, ["abcdefghijklmnop"])
+    assert facade.scrub_long_tokens is facade._r.scrub_long_tokens
+    assert facade._r.scrub_long_tokens(text) == live.scrub_long_tokens(text)
+    import types
+
+    exc = type("ValueError", (Exception,), {})("bad key sk-abcdefghijklmnopqrstuvwx")
+    exc.request = types.SimpleNamespace(url=types.SimpleNamespace(host="h"))
+    assert facade.error_text_flat("ValueError", str(exc), "h", 300) == live.error_text(exc, 300)
+    assert facade.error_text_flat("ValueError", str(exc), None, 20) == live.error_text(exc, 20)
