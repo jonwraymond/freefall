@@ -472,3 +472,60 @@ def test_prompt_tables_rs_is_what_the_module_has() -> None:
     for name in ("GUIDE_PROMPT", "GUIDE_PROMPT_V1", "DRAW_VISIBLE_NOTE", "OPEN_COMMAND_LINE", "MAC_OPEN_LINES", "MAC_SPOTLIGHT_LINE", "GRID_NOTE", "POINT_PROMPT", "ELEMENT_PROMPT"):
         assert f"pub const {name}: &str = " in before, name
     assert f"pub const LANGUAGES: [(&str, &str); {len(stt.LANGUAGES)}]" in before
+
+
+def test_catalog_oracle_is_the_live_module() -> None:
+    """`catalog_source.py` is `src/freefall/catalog.py` with its one relative import made
+    absolute; the flat surface agrees with the live module, its quirks included."""
+    import dataclasses
+    import importlib
+
+    from freefall import catalog as live
+
+    copy = (ROOT / "rust/oracles/catalog/catalog_source.py").read_text()
+    expected = (ROOT / "src/freefall/catalog.py").read_text().replace("from .config import Config", "from freefall.config import Config")
+    assert copy == expected
+    sys.path.insert(0, str(ROOT / "rust/oracles"))
+    oracle = importlib.import_module("catalog.catalog")
+    openrouter = {"data": [{"id": "b", "name": "B", "architecture": {"input_modalities": ["image"], "output_modalities": ["text"]}, "supported_parameters": ["tools"], "context_length": "4096"}, {"id": "a"}, {"id": ""}, "junk", {"id": "c", "context_length": "x"}, {"id": "d", "architecture": {"output_modalities": ["image"]}}]}
+    vercel = {"data": [{"id": "b", "type": "language", "tags": ["vision", "tool-use"]}, {"id": "a", "type": "embedding"}, {"id": "c", "type": "language", "modalities": {"output": ["image"]}}, {"id": "d", "type": "language", "context_window": "x"}]}
+    for vendor, body in (("openrouter", openrouter), ("vercel", vercel)):
+        assert oracle.parse_flat(vendor, body) == [dataclasses.asdict(m) for m in live.parse(vendor, body)]
+    assert [m["id"] for m in oracle.parse_flat("openrouter", openrouter)] == ["a", "b"]
+    with pytest.raises(RuntimeError, match="^openrouter catalog: no model list in the answer$"):
+        oracle.parse_flat("openrouter", {"data": {}})
+    assert oracle.parse_flat("openai", {"data": []}) == []  # no entry, so no parser lookup
+    with pytest.raises(KeyError):
+        oracle.parse_flat("openai", {"data": [{"id": "x"}]})
+    with pytest.raises(AttributeError):
+        oracle.parser_flat("openrouter", {"id": "x", "architecture": "text"})
+    row = {"id": "x", "name": "X", "vision": True, "tools": False, "context": 0}
+    assert oracle.valid_cached_model_flat(row) is True
+    assert oracle.valid_cached_model_flat({**row, "vision": "false"}) is False
+    assert oracle.valid_cached_model_flat({**row, "context": True}) is False
+    # `vision and tools` hands back the operand it stopped on, not a bool.
+    assert oracle.drives_freefall_flat({**row, "vision": 1, "tools": 0}) == 0
+    assert oracle.drives_freefall_flat({**row, "vision": True, "tools": "yes"}) == "yes"
+    cat = live.Catalog("openrouter", [live.Model("a", "A", True, False), live.Model("b", "B", True, True)], 101.0, "cache")
+    fields = [dataclasses.asdict(m) for m in cat.models]
+    assert oracle.filtered_flat(fields, True, True) == [dataclasses.asdict(m) for m in cat.filtered(vision=True, tools=True)]
+    assert oracle.to_json_flat(cat.vendor, cat.fetched_at, cat.source, fields) == live.to_json(cat, cat.models)
+    assert oracle.catalog_date_flat(0.0) == "1970-01-01 00:00 UTC"
+    assert oracle.catalog_date_flat(-0.5) == "1969-12-31 23:59 UTC"
+    with pytest.raises(OverflowError):
+        oracle.catalog_date_flat(float("inf"))
+    with pytest.raises(ValueError):
+        oracle.catalog_date_flat(1e12)
+
+
+def test_catalog_hook_agrees_with_the_live_module() -> None:
+    """Upstream's three catalog test files run green through `catalog_oracle_hook`, which replays every live parse, cache-row check and JSON shape through the flat oracle."""
+    result = subprocess_run(
+        [sys.executable, "-m", "pytest", "tests/test_catalog_cache_rows.py", "tests/test_catalog_tested_metadata.py", "tests/test_catalog_writes.py",
+         "-p", "catalog_oracle_hook", "-q", "-p", "no:cacheprovider"],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        env={**os.environ, "PYTHONPATH": f"{ROOT / 'rust/oracles'}:{ROOT / 'rust/oracles/tools'}"},
+    )
+    assert result.returncode == 0, result.stdout[-2000:] + result.stderr[-2000:]

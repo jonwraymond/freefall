@@ -1,0 +1,241 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/freefall",
+  "unit": "rust/oracles/catalog/",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "catalog-rs",
+  "exports": [
+    {
+      "name": "parse_flat",
+      "file": "rust/oracles/catalog/catalog.py",
+      "line": 16,
+      "params": [
+        {
+          "name": "vendor",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "body",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "dict[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parser_flat",
+      "file": "rust/oracles/catalog/catalog.py",
+      "line": 21,
+      "params": [
+        {
+          "name": "vendor",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "entry",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "dict | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "valid_cached_model_flat",
+      "file": "rust/oracles/catalog/catalog.py",
+      "line": 27,
+      "params": [
+        {
+          "name": "row",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "filtered_flat",
+      "file": "rust/oracles/catalog/catalog.py",
+      "line": 32,
+      "params": [
+        {
+          "name": "models",
+          "ts_type": "unknown[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "vision",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "tools",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "dict[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "drives_freefall_flat",
+      "file": "rust/oracles/catalog/catalog.py",
+      "line": 38,
+      "params": [
+        {
+          "name": "model",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "catalog_date_flat",
+      "file": "rust/oracles/catalog/catalog.py",
+      "line": 43,
+      "params": [
+        {
+          "name": "fetched_at",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "to_json_flat",
+      "file": "rust/oracles/catalog/catalog.py",
+      "line": 48,
+      "params": [
+        {
+          "name": "vendor",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "fetched_at",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "models",
+          "ts_type": "unknown[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "parse",
+      "file": "rust/oracles/catalog/catalog_source.py",
+      "line": 108,
+      "reason": "kept on request"
+    },
+    {
+      "name": "tested_ids",
+      "file": "rust/oracles/catalog/catalog_source.py",
+      "line": 126,
+      "reason": "kept on request"
+    },
+    {
+      "name": "catalog_url",
+      "file": "rust/oracles/catalog/catalog_source.py",
+      "line": 137,
+      "reason": "kept on request"
+    },
+    {
+      "name": "fetch",
+      "file": "rust/oracles/catalog/catalog_source.py",
+      "line": 143,
+      "reason": "kept on request"
+    },
+    {
+      "name": "cache_path",
+      "file": "rust/oracles/catalog/catalog_source.py",
+      "line": 165,
+      "reason": "kept on request"
+    },
+    {
+      "name": "load",
+      "file": "rust/oracles/catalog/catalog_source.py",
+      "line": 222,
+      "reason": "kept on request"
+    },
+    {
+      "name": "to_json",
+      "file": "rust/oracles/catalog/catalog_source.py",
+      "line": 261,
+      "reason": "kept on request"
+    },
+    {
+      "name": "CatalogError",
+      "file": "rust/oracles/catalog/catalog_source.py",
+      "line": 40,
+      "reason": "class: kept on request"
+    },
+    {
+      "name": "Model",
+      "file": "rust/oracles/catalog/catalog_source.py",
+      "line": 45,
+      "reason": "class: kept on request"
+    },
+    {
+      "name": "Catalog",
+      "file": "rust/oracles/catalog/catalog_source.py",
+      "line": 58,
+      "reason": "class: kept on request"
+    }
+  ]
+}

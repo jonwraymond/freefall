@@ -1,0 +1,22 @@
+{"fn": "parse_flat", "args": ["openrouter", {"data": [{"id": "fresh"}]}]}
+{"fn": "valid_cached_model_flat", "args": [{"id": "fresh", "name": "fresh", "vision": false, "tools": false, "context": 0}]}
+{"fn": "filtered_flat", "args": [[{"id": "fresh", "name": "fresh", "vision": false, "tools": false, "context": 0, "tested": false}], true, true]}
+{"fn": "valid_cached_model_flat", "args": [{"id": "saved", "name": "Saved", "vision": true, "tools": true, "context": 4096}]}
+{"fn": "valid_cached_model_flat", "args": [{"id": ["bad"], "name": "Saved", "vision": true, "tools": true, "context": 4096}]}
+{"fn": "valid_cached_model_flat", "args": [{"id": "  ", "name": "Saved", "vision": true, "tools": true, "context": 4096}]}
+{"fn": "valid_cached_model_flat", "args": [{"id": "saved", "name": null, "vision": true, "tools": true, "context": 4096}]}
+{"fn": "valid_cached_model_flat", "args": [{"id": "saved", "name": "Saved", "vision": "false", "tools": true, "context": 4096}]}
+{"fn": "valid_cached_model_flat", "args": [{"id": "saved", "name": "Saved", "vision": true, "tools": "false", "context": 4096}]}
+{"fn": "valid_cached_model_flat", "args": [{"id": "saved", "name": "Saved", "vision": true, "tools": true, "context": true}]}
+{"fn": "valid_cached_model_flat", "args": [{"id": "saved", "name": "Saved", "vision": true, "tools": true, "context": -1}]}
+{"fn": "parse_flat", "args": ["openrouter", {"data": [{"id": "example/model"}, {"id": "123"}]}]}
+{"fn": "parse_flat", "args": ["openrouter", {"data": [{"id": "first"}]}]}
+{"fn": "parse_flat", "args": ["openrouter", {"data": [{"id": "second"}]}]}
+{"fn": "parse_flat", "args": ["openrouter", {"data": [{"id": "new"}]}]}
+{"fn": "parse_flat", "args": ["openrouter", {"data": [{"id": "saved"}]}]}
+{"fn": "valid_cached_model_flat", "args": [{"id": "saved", "name": "saved", "vision": false, "tools": false, "context": 0}]}
+{"fn": "parse_flat", "args": ["openrouter", {"data": [{"id": "available"}]}]}
+{"fn": "filtered_flat", "args": [[{"id": "available", "name": "available", "vision": false, "tools": false, "context": 0, "tested": false}], false, false]}
+{"fn": "to_json_flat", "args": ["openrouter", 1797550856.42949, "network (cache write failed)", [{"id": "available", "name": "available", "vision": false, "tools": false, "context": 0, "tested": false}]]}
+{"fn": "parse_flat", "args": ["vercel", {"data": [{"id": "available"}]}]}
+{"fn": "to_json_flat", "args": ["vercel", 1797550856.4334736, "network (cache write failed)", [{"id": "available", "name": "available", "vision": false, "tools": false, "context": 0, "tested": false}]]}
