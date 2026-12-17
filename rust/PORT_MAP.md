@@ -21,6 +21,14 @@ with the live one. Upstream test flows are recorded through pytest hooks under
 the results agree. Generators live in `rust/oracles/tools/` too (the analyzer
 counts any `def` in a unit's directory as an export).
 
+A port that another port needs is a **plain library crate**: two rust-anything
+crates both define a `_native` PyO3 module, so linking one into the other
+duplicates `PyInit__native`. The links port therefore lives in
+`rust/freefall-links` (no PyO3) and `rust/links-rs/src/port.rs` is a 5-line
+re-export; `links-rs` still replays its recorded cases through it, and
+`instant-rs` depends on the library. Its gate's size line measures the re-export;
+the port itself is 192 lines of Rust for 150 of Python.
+
 Python's own tables are generated, never approximated: TLDs, the `str`
 predicates, full case folding, the Mn category (`rust/oracles/tools/*gen*.py`).
 
@@ -28,18 +36,26 @@ predicates, full case folding, the Mn category (`rust/oracles/tools/*gen*.py`).
 
 | Crate | Source | Recorded cases (diff) | Gate size | Pushed |
 |---|---|---|---|---|
-| `rust/links-rs` | `open_links.py`, `tlds.py`, `instant.instant_link` | 3,541 (3541/3541) | 2.0x | `61d3981` |
+| `rust/links-rs` (port in `rust/freefall-links`) | `open_links.py`, `tlds.py` — what "open Safari" may open | 3,334 (3334/3334) | 0.0x on the re-export; port 1.3x | `61d3981`; library + verbatim oracle `1ad8464` |
 | `rust/redact-rs` | `redact.py` — scrubbing credentials before text is shown or logged | 25,712 (25712/25712) | 1.1x | `cc5986b`, oracle `3f299a3` |
 | `rust/stream-guard-rs` | `brain/stream_guard.py` — each streamed line runs once | 4,169 (4169/4169) | 1.6x | `e8fb394` |
 | `rust/decide-local-rs` | `decide/local.py` — the offline heuristic decider (`--decider local`) | 22,957 (22957/22957) | 1.2x | `1fb8647` |
+| `rust/instant-rs` | `instant.py` — the commands that need no model ("scroll down", "next tab", "zoom in", "press cmd+t", "open Safari", "again"), their command lines on a frame and the pointer-in-frame test; `platforms.resolve_platform` | 6,045 (6045/6045) | 1.9x | `1ad8464` |
+
+`commands.py` (581 lines) and `act/keys.py`'s `parse_combo` are **not
+duplicated**: upstream's `clients/brain/lines` already has `commands.rs` and
+`keys.rs` (`parse_combo(combo, windows_keys)`, `quote`), and `instant-rs` uses
+them by path (`freefall-lines`), with the grammar's regexes and constants
+generated from the module (`rust/oracles/tools/instant_gen_patterns.py`).
 
 Shared crates the ports stand on:
 
 - `rust/pyurl` — `urllib.parse.urlsplit`/`unquote` and `ipaddress.ip_address`
   as Python 3.12 has them (parity 230/92/107 cases from Python's own outputs).
 - `rust/pytext` — `str.isdigit/isalpha/isalnum/isupper/islower`, `str.casefold`,
-  `unicodedata.normalize` (NFC/NFD/NFKC) and `category == "Mn"`, exact over
-  every code point against Python (5 parity tests). Rust's `char` methods read
+  `unicodedata.normalize` (NFC/NFD/NFKC), `category == "Mn"`,
+  `str.isprintable`, `str.printable()` and `int()` over Unicode decimal digits,
+  exact over every code point against Python (7 parity tests). Rust's `char` methods read
   other properties under a newer Unicode; the crates that promised them
   (`unicode-general-category`, `caseless`, current `unicode-normalization`)
   fold U+1C89, U+A7CB, U+10D50… the Unicode 16 way.
@@ -73,22 +89,16 @@ Data-only surfaces (the API change `analyze` names for a class):
 
 ## Sensible, not yet ported (in the order worth doing them)
 
-1. **`instant.py` (366 code lines) with `commands.py` (581), `act/keys.py`
-   `parse_combo`, `platforms.py`** — the no-model command grammar ("scroll
-   down", "next tab", "zoom in", "press cmd+t") and the command parser the
-   planner's lines go through. All pure (0 I/O imports); upstream's
-   `clients/brain/lines` parses planner lines in Rust already, so `commands.py`
-   should be checked against it first. `instant_link`/`link_error` are ported.
-2. **`brain/prompt.py` (310)** — the system prompt assembly (pure string work,
+1. **`brain/prompt.py` (310)** — the system prompt assembly (pure string work,
    0 I/O imports).
-3. **`safety/egress.py` (120)** — the loopback-only Whisper server checks
+2. **`safety/egress.py` (120)** — the loopback-only Whisper server checks
    (pure URL validation; stands on `freefall_pyurl`).
-4. **`tasks/routines.py` (≈300)** — the task list state machine.
-5. **`decide/base.py`** question builders (`Question` dataclass constructors) and
+3. **`tasks/routines.py` (≈300)** — the task list state machine.
+4. **`decide/base.py`** question builders (`Question` dataclass constructors) and
    the remaining `decide/` pure helpers; the remote deciders are HTTP.
-6. **`safety/`** rules beyond the gate upstream ports (confirm-before-send
+5. **`safety/`** rules beyond the gate upstream ports (confirm-before-send
    predicates that are pure).
-7. `app_notes.py`'s validation and `catalog.py`'s list parsing as data-only
+6. `app_notes.py`'s validation and `catalog.py`'s list parsing as data-only
    units, if the brain's Rust consumers want them.
 
 ## Corrections the replays forced (for whoever continues)
@@ -102,3 +112,19 @@ Data-only surfaces (the API change `analyze` names for a class):
 - `x or default` gives the default for `0` and `""`, not only `None`.
 - A verbatim copy's `isinstance(obj, Class)` is against the copy's class: rebuild
   live objects from their fields before feeding a copied module.
+- pycompat's translator refuses named groups (`(?P<name>…)`): generate plain
+  groups in the same order and map the matched group's index to the name
+  (`m.lastgroup` in `instant-rs`).
+- A Rust `Err` message starts with `Type: ` — the binding splits at `": "` to
+  choose the exception class, so an unprefixed message becomes a `ValueError`
+  and fails the type match. The bridge can raise only built-in classes: a custom
+  exception is surfaced by its built-in base with the same message
+  (`InstantError`, a `ValueError`, leaves `plan_lines` as `ValueError`).
+- Python tuples cross the bridge as `{"$tuple": [...]}` both ways: unwrap on
+  input (`Intent.keys` in `plan_lines`), emit on output (`match_flat`); dicts
+  with non-string keys arrive as `{"$dict": [[key, value], …]}`.
+- Mirror the facade's read order: `pointer_in_frame_flat` reads
+  `frame["meta"]`, `["width"]`, `["height"]` before the function's own
+  `isinstance` checks on the point, so a missing key raises first.
+- `f"{dy}"` prints `360.0` for a float and `360` for an int: print the Intent's
+  own value unless the port computed it (the pages → notch case).
