@@ -1,0 +1,21 @@
+[package]
+name = "freefall-pyurl"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+publish = false
+description = "urllib.parse.urlsplit, urllib.parse.unquote and ipaddress.ip_address as Python 3.12 reads them, for the Rust ports of the freefall brain"
+
+[dependencies]
+freefall-pycompat = { path = "../../clients/brain/pycompat" }
+unicode-normalization = "0.1"
+
+[dev-dependencies]
+serde_json = "1"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[lints.rust]
+unused_lifetimes = "warn"
+trivial_numeric_casts = "warn"

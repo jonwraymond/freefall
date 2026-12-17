@@ -1,0 +1,3362 @@
+{
+ "python": "3.12.14",
+ "urlsplit": [
+  {
+   "url": "",
+   "split": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "http://example.org",
+   "split": [
+    "http",
+    "example.org",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "https://example.org:8080/a/b?c=d#e",
+   "split": [
+    "https",
+    "example.org:8080",
+    "/a/b",
+    "c=d",
+    "e"
+   ],
+   "hostname": "example.org",
+   "port": 8080
+  },
+  {
+   "url": "http://x:1",
+   "split": [
+    "http",
+    "x:1",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": 1
+  },
+  {
+   "url": "http://x:0/",
+   "split": [
+    "http",
+    "x:0",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": 0
+  },
+  {
+   "url": "http://x:65535",
+   "split": [
+    "http",
+    "x:65535",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": 65535
+  },
+  {
+   "url": "http://x:65536/",
+   "split": [
+    "http",
+    "x:65536",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port_error": "Port out of range 0-65535"
+  },
+  {
+   "url": "http://x:99999/",
+   "split": [
+    "http",
+    "x:99999",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port_error": "Port out of range 0-65535"
+  },
+  {
+   "url": "http://x:abc/",
+   "split": [
+    "http",
+    "x:abc",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port_error": "Port could not be cast to integer value as 'abc'"
+  },
+  {
+   "url": "http://x:1.0/",
+   "split": [
+    "http",
+    "x:1.0",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port_error": "Port could not be cast to integer value as '1.0'"
+  },
+  {
+   "url": "http://x: 1/",
+   "split": [
+    "http",
+    "x: 1",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port_error": "Port could not be cast to integer value as ' 1'"
+  },
+  {
+   "url": "http://x:1 /",
+   "split": [
+    "http",
+    "x:1 ",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port_error": "Port could not be cast to integer value as '1 '"
+  },
+  {
+   "url": "http://x /",
+   "split": [
+    "http",
+    "x ",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x ",
+   "port": null
+  },
+  {
+   "url": "http://x/",
+   "split": [
+    "http",
+    "x",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "http://x",
+   "split": [
+    "http",
+    "x",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "http://",
+   "split": [
+    "http",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "http:",
+   "split": [
+    "http",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "http:/",
+   "split": [
+    "http",
+    "",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "HTTP://EXAMPLE.ORG/Path",
+   "split": [
+    "http",
+    "EXAMPLE.ORG",
+    "/Path",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "mailto:me@example.org?subject=Hi%20there&body=Hello",
+   "split": [
+    "mailto",
+    "",
+    "me@example.org",
+    "subject=Hi%20there&body=Hello",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "mailto:a@b",
+   "split": [
+    "mailto",
+    "",
+    "a@b",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "mailto:",
+   "split": [
+    "mailto",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "mailto:a@b#x",
+   "split": [
+    "mailto",
+    "",
+    "a@b",
+    "",
+    "x"
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "MAILTO:A@B.CC",
+   "split": [
+    "mailto",
+    "",
+    "A@B.CC",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "hTTps://ExAmPlE.OrG/PaTh",
+   "split": [
+    "https",
+    "ExAmPlE.OrG",
+    "/PaTh",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "file:///tmp/test",
+   "split": [
+    "file",
+    "",
+    "/tmp/test",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "ftp://example.org",
+   "split": [
+    "ftp",
+    "example.org",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "custom:abc",
+   "split": [
+    "custom",
+    "",
+    "abc",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "data:text/plain,hello",
+   "split": [
+    "data",
+    "",
+    "text/plain,hello",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "javascript:alert(1)",
+   "split": [
+    "javascript",
+    "",
+    "alert(1)",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "chrome://settings",
+   "split": [
+    "chrome",
+    "settings",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "settings",
+   "port": null
+  },
+  {
+   "url": "x-apple-reminderkit://x",
+   "split": [
+    "x-apple-reminderkit",
+    "x",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "ms-settings:",
+   "split": [
+    "ms-settings",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "ms-word:",
+   "split": [
+    "ms-word",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "about:blank",
+   "split": [
+    "about",
+    "",
+    "blank",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "1http://x",
+   "split": [
+    "",
+    "",
+    "1http://x",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "+http://x",
+   "split": [
+    "",
+    "",
+    "+http://x",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": ".http://x",
+   "split": [
+    "",
+    "",
+    ".http://x",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "tel:+1",
+   "split": [
+    "tel",
+    "",
+    "+1",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "sms:+1",
+   "split": [
+    "sms",
+    "",
+    "+1",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "https://example.org?",
+   "split": [
+    "https",
+    "example.org",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "https://example.org#",
+   "split": [
+    "https",
+    "example.org",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "https://example.org?#",
+   "split": [
+    "https",
+    "example.org",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "https://example.org#?",
+   "split": [
+    "https",
+    "example.org",
+    "",
+    "",
+    "?"
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "https://example.org/a?b#c?d",
+   "split": [
+    "https",
+    "example.org",
+    "/a",
+    "b",
+    "c?d"
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "https://example.org/a#b?c",
+   "split": [
+    "https",
+    "example.org",
+    "/a",
+    "",
+    "b?c"
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org:80:",
+   "split": [
+    "http",
+    "example.org:80:",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port_error": "Port could not be cast to integer value as '80:'"
+  },
+  {
+   "url": "http://example.org:",
+   "split": [
+    "http",
+    "example.org:",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://user@example.org",
+   "split": [
+    "http",
+    "user@example.org",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://a:b@c:1/",
+   "split": [
+    "http",
+    "a:b@c:1",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "c",
+   "port": 1
+  },
+  {
+   "url": "http://a@b@c",
+   "split": [
+    "http",
+    "a@b@c",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "c",
+   "port": null
+  },
+  {
+   "url": "http://@example.org/",
+   "split": [
+    "http",
+    "@example.org",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://:@/",
+   "split": [
+    "http",
+    ":@",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "http://:1/",
+   "split": [
+    "http",
+    ":1",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": 1
+  },
+  {
+   "url": "http://::1",
+   "split": [
+    "http",
+    "::1",
+    "",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port_error": "Port could not be cast to integer value as ':1'"
+  },
+  {
+   "url": "http://[::1]",
+   "split": [
+    "http",
+    "[::1]",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "::1",
+   "port": null
+  },
+  {
+   "url": "http://[::1]:8/",
+   "split": [
+    "http",
+    "[::1]:8",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "::1",
+   "port": 8
+  },
+  {
+   "url": "http://[::1]:8080/x",
+   "split": [
+    "http",
+    "[::1]:8080",
+    "/x",
+    "",
+    ""
+   ],
+   "hostname": "::1",
+   "port": 8080
+  },
+  {
+   "url": "http://[::1]:",
+   "split": [
+    "http",
+    "[::1]:",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "::1",
+   "port": null
+  },
+  {
+   "url": "http://[::1",
+   "error": "Invalid IPv6 URL"
+  },
+  {
+   "url": "http://::1]",
+   "error": "Invalid IPv6 URL"
+  },
+  {
+   "url": "http://[]",
+   "error": "'' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[]:1",
+   "error": "'' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[::]",
+   "split": [
+    "http",
+    "[::]",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "::",
+   "port": null
+  },
+  {
+   "url": "http://[::]:1/",
+   "split": [
+    "http",
+    "[::]:1",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "::",
+   "port": 1
+  },
+  {
+   "url": "http://[v1.x]",
+   "split": [
+    "http",
+    "[v1.x]",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "v1.x",
+   "port": null
+  },
+  {
+   "url": "http://[v1.a]",
+   "split": [
+    "http",
+    "[v1.a]",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "v1.a",
+   "port": null
+  },
+  {
+   "url": "http://[v.x]",
+   "error": "IPvFuture address is invalid"
+  },
+  {
+   "url": "http://[vx.a]",
+   "error": "IPvFuture address is invalid"
+  },
+  {
+   "url": "http://[v1]",
+   "error": "IPvFuture address is invalid"
+  },
+  {
+   "url": "http://[v1.]",
+   "error": "IPvFuture address is invalid"
+  },
+  {
+   "url": "http://[V1.A]:1",
+   "error": "'V1.A' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[1.2.3.4]/",
+   "error": "An IPv4 address cannot be in brackets"
+  },
+  {
+   "url": "http://[::ffff:1.2.3.4]/",
+   "split": [
+    "http",
+    "[::ffff:1.2.3.4]",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "::ffff:1.2.3.4",
+   "port": null
+  },
+  {
+   "url": "http://[::ffff:001.2.3.4]/",
+   "error": "'::ffff:001.2.3.4' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[fe80::1%eth0]/",
+   "split": [
+    "http",
+    "[fe80::1%eth0]",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "fe80::1%eth0",
+   "port": null
+  },
+  {
+   "url": "http://[fe80::1%25eth0]/",
+   "split": [
+    "http",
+    "[fe80::1%25eth0]",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "fe80::1%25eth0",
+   "port": null
+  },
+  {
+   "url": "http://[fe80::1%]/",
+   "error": "'fe80::1%' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[::1].",
+   "error": "Invalid IPv6 URL"
+  },
+  {
+   "url": "http://[::1]x",
+   "error": "Invalid IPv6 URL"
+  },
+  {
+   "url": "http://x[::1]",
+   "error": "Invalid IPv6 URL"
+  },
+  {
+   "url": "http://[::1]:80x",
+   "split": [
+    "http",
+    "[::1]:80x",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "::1",
+   "port_error": "Port could not be cast to integer value as '80x'"
+  },
+  {
+   "url": "http://[::1]::80",
+   "split": [
+    "http",
+    "[::1]::80",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "::1",
+   "port_error": "Port could not be cast to integer value as ':80'"
+  },
+  {
+   "url": "http://[2001:db8::1]:443/",
+   "split": [
+    "http",
+    "[2001:db8::1]:443",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "2001:db8::1",
+   "port": 443
+  },
+  {
+   "url": "http://[1:2:3:4:5:6:7:8]/",
+   "split": [
+    "http",
+    "[1:2:3:4:5:6:7:8]",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "1:2:3:4:5:6:7:8",
+   "port": null
+  },
+  {
+   "url": "http://[1:2:3:4:5:6:7:8:9]/",
+   "error": "'1:2:3:4:5:6:7:8:9' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[1:2:3:4:5:6:7]/",
+   "error": "'1:2:3:4:5:6:7' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[1::2::3]/",
+   "error": "'1::2::3' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[:1:2:3:4:5:6:7]",
+   "error": "':1:2:3:4:5:6:7' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[1:2:3:4:5:6:7:]/",
+   "error": "'1:2:3:4:5:6:7:' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[12345]/",
+   "error": "'12345' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[g]/",
+   "error": "'g' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[1:2:3:4:5:6:1.2.3.4]/",
+   "split": [
+    "http",
+    "[1:2:3:4:5:6:1.2.3.4]",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "1:2:3:4:5:6:1.2.3.4",
+   "port": null
+  },
+  {
+   "url": "http://[1:2:3:4:5:6:1.2.3]/",
+   "error": "'1:2:3:4:5:6:1.2.3' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[1:2:3:4:5:6:300.2.3.4]/",
+   "error": "'1:2:3:4:5:6:300.2.3.4' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[1:2:3:4:5::1.2.3.4]/",
+   "split": [
+    "http",
+    "[1:2:3:4:5::1.2.3.4]",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "1:2:3:4:5::1.2.3.4",
+   "port": null
+  },
+  {
+   "url": "http://[::1.2.3.4]/",
+   "split": [
+    "http",
+    "[::1.2.3.4]",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "::1.2.3.4",
+   "port": null
+  },
+  {
+   "url": "http://[::01.2.3.4]/",
+   "error": "'::01.2.3.4' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[a:b:c:d:e:f:0:0]/",
+   "split": [
+    "http",
+    "[a:b:c:d:e:f:0:0]",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "a:b:c:d:e:f:0:0",
+   "port": null
+  },
+  {
+   "url": "http://[A-B]/",
+   "error": "'A-B' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[::ffff]/",
+   "split": [
+    "http",
+    "[::ffff]",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "::ffff",
+   "port": null
+  },
+  {
+   "url": "http://[0:0:0:0:0:0:0:0]/",
+   "split": [
+    "http",
+    "[0:0:0:0:0:0:0:0]",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "0:0:0:0:0:0:0:0",
+   "port": null
+  },
+  {
+   "url": "http://[::0001]/",
+   "split": [
+    "http",
+    "[::0001]",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "::0001",
+   "port": null
+  },
+  {
+   "url": "http://[1:2:3:4:5:6:7:8:]/",
+   "error": "'1:2:3:4:5:6:7:8:' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[١:2]/",
+   "error": "'١:2' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[1:2:3:4:5:6:7:8]",
+   "split": [
+    "http",
+    "[1:2:3:4:5:6:7:8]",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "1:2:3:4:5:6:7:8",
+   "port": null
+  },
+  {
+   "url": "http://[a\nb]/",
+   "error": "'ab' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "url": "http://[v1.a\n]/",
+   "split": [
+    "http",
+    "[v1.a]",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "v1.a",
+   "port": null
+  },
+  {
+   "url": "http://[v1.a]/\n",
+   "split": [
+    "http",
+    "[v1.a]",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "v1.a",
+   "port": null
+  },
+  {
+   "url": "http://éxample.org/",
+   "split": [
+    "http",
+    "éxample.org",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "éxample.org",
+   "port": null
+  },
+  {
+   "url": "http://éxample.org:1/",
+   "split": [
+    "http",
+    "éxample.org:1",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "éxample.org",
+   "port": 1
+  },
+  {
+   "url": "http://ｅxample.org/",
+   "split": [
+    "http",
+    "ｅxample.org",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "ｅxample.org",
+   "port": null
+  },
+  {
+   "url": "http://example。org/",
+   "split": [
+    "http",
+    "example。org",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "example。org",
+   "port": null
+  },
+  {
+   "url": "http://example﹕org/",
+   "error": "netloc 'example﹕org' contains invalid characters under NFKC normalization"
+  },
+  {
+   "url": "http://x．y/",
+   "split": [
+    "http",
+    "x．y",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x．y",
+   "port": null
+  },
+  {
+   "url": "http://＠x/",
+   "error": "netloc '＠x' contains invalid characters under NFKC normalization"
+  },
+  {
+   "url": "http://x＠y/",
+   "error": "netloc 'x＠y' contains invalid characters under NFKC normalization"
+  },
+  {
+   "url": "http://x＃y/",
+   "error": "netloc 'x＃y' contains invalid characters under NFKC normalization"
+  },
+  {
+   "url": "http://x／y/",
+   "error": "netloc 'x／y' contains invalid characters under NFKC normalization"
+  },
+  {
+   "url": "http://x？y/",
+   "error": "netloc 'x？y' contains invalid characters under NFKC normalization"
+  },
+  {
+   "url": "http://℀/",
+   "error": "netloc '℀' contains invalid characters under NFKC normalization"
+  },
+  {
+   "url": "http://０/",
+   "split": [
+    "http",
+    "０",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "０",
+   "port": null
+  },
+  {
+   "url": "http://xn--x/",
+   "split": [
+    "http",
+    "xn--x",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "xn--x",
+   "port": null
+  },
+  {
+   "url": "http://XN--55QX5D/",
+   "split": [
+    "http",
+    "XN--55QX5D",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "xn--55qx5d",
+   "port": null
+  },
+  {
+   "url": "http://x\ty/",
+   "split": [
+    "http",
+    "xy",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "xy",
+   "port": null
+  },
+  {
+   "url": "http://x\ny/",
+   "split": [
+    "http",
+    "xy",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "xy",
+   "port": null
+  },
+  {
+   "url": "http://x\ry/",
+   "split": [
+    "http",
+    "xy",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "xy",
+   "port": null
+  },
+  {
+   "url": "http://\tx/\ty",
+   "split": [
+    "http",
+    "x",
+    "/y",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": " \t\n\rhttp://x/ ",
+   "split": [
+    "http",
+    "x",
+    "/ ",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "\u0000http://x/",
+   "split": [
+    "http",
+    "x",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "\u001f http://x/",
+   "split": [
+    "http",
+    "x",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": " http://x/",
+   "split": [
+    "http",
+    "x",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "http://x/ ",
+   "split": [
+    "http",
+    "x",
+    "/ ",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "http://x/\u0000",
+   "split": [
+    "http",
+    "x",
+    "/\u0000",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "http://x/\u001f",
+   "split": [
+    "http",
+    "x",
+    "/\u001f",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "http://x/",
+   "split": [
+    "http",
+    "x",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "http://x/",
+   "split": [
+    "http",
+    "x",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "http://x/ ",
+   "split": [
+    "http",
+    "x",
+    "/ ",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "http://example.org/path(a)",
+   "split": [
+    "http",
+    "example.org",
+    "/path(a)",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/p)a",
+   "split": [
+    "http",
+    "example.org",
+    "/p)a",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/a'b",
+   "split": [
+    "http",
+    "example.org",
+    "/a'b",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/a\"b",
+   "split": [
+    "http",
+    "example.org",
+    "/a\"b",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/a<b",
+   "split": [
+    "http",
+    "example.org",
+    "/a<b",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/a>b",
+   "split": [
+    "http",
+    "example.org",
+    "/a>b",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/a\\b",
+   "split": [
+    "http",
+    "example.org",
+    "/a\\b",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%",
+   "split": [
+    "http",
+    "example.org",
+    "/%",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%41",
+   "split": [
+    "http",
+    "example.org",
+    "/%41",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%ff",
+   "split": [
+    "http",
+    "example.org",
+    "/%ff",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%C3",
+   "split": [
+    "http",
+    "example.org",
+    "/%C3",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%C3%A9",
+   "split": [
+    "http",
+    "example.org",
+    "/%C3%A9",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%c3%a9",
+   "split": [
+    "http",
+    "example.org",
+    "/%c3%a9",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%2",
+   "split": [
+    "http",
+    "example.org",
+    "/%2",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%2G",
+   "split": [
+    "http",
+    "example.org",
+    "/%2G",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%g2",
+   "split": [
+    "http",
+    "example.org",
+    "/%g2",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%%",
+   "split": [
+    "http",
+    "example.org",
+    "/%%",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%%41",
+   "split": [
+    "http",
+    "example.org",
+    "/%%41",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%4",
+   "split": [
+    "http",
+    "example.org",
+    "/%4",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/a%",
+   "split": [
+    "http",
+    "example.org",
+    "/a%",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://%25/",
+   "split": [
+    "http",
+    "%25",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "%25",
+   "port": null
+  },
+  {
+   "url": "http://%2f/",
+   "split": [
+    "http",
+    "%2f",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "%2f",
+   "port": null
+  },
+  {
+   "url": "http://%2F/",
+   "split": [
+    "http",
+    "%2F",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "%2F",
+   "port": null
+  },
+  {
+   "url": "http://%41./",
+   "split": [
+    "http",
+    "%41.",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "%41.",
+   "port": null
+  },
+  {
+   "url": "http://%2541/",
+   "split": [
+    "http",
+    "%2541",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "%2541",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%ED%A0%80",
+   "split": [
+    "http",
+    "example.org",
+    "/%ED%A0%80",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%F0%80%80%80",
+   "split": [
+    "http",
+    "example.org",
+    "/%F0%80%80%80",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%F0%9F%98%80",
+   "split": [
+    "http",
+    "example.org",
+    "/%F0%9F%98%80",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/😀",
+   "split": [
+    "http",
+    "example.org",
+    "/😀",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%F0%9F",
+   "split": [
+    "http",
+    "example.org",
+    "/%F0%9F",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%E2%82",
+   "split": [
+    "http",
+    "example.org",
+    "/%E2%82",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%E2%82AC",
+   "split": [
+    "http",
+    "example.org",
+    "/%E2%82AC",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%C0%80",
+   "split": [
+    "http",
+    "example.org",
+    "/%C0%80",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%F4%90%80%80",
+   "split": [
+    "http",
+    "example.org",
+    "/%F4%90%80%80",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%F8",
+   "split": [
+    "http",
+    "example.org",
+    "/%F8",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://example.org/%FE%FF",
+   "split": [
+    "http",
+    "example.org",
+    "/%FE%FF",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://a%41b/",
+   "split": [
+    "http",
+    "a%41b",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "a%41b",
+   "port": null
+  },
+  {
+   "url": "http://%/",
+   "split": [
+    "http",
+    "%",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "%",
+   "port": null
+  },
+  {
+   "url": "http://%/x",
+   "split": [
+    "http",
+    "%",
+    "/x",
+    "",
+    ""
+   ],
+   "hostname": "%",
+   "port": null
+  },
+  {
+   "url": "http://x%/",
+   "split": [
+    "http",
+    "x%",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x%",
+   "port": null
+  },
+  {
+   "url": "http://x%y/",
+   "split": [
+    "http",
+    "x%y",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x%y",
+   "port": null
+  },
+  {
+   "url": "http://[::1]:١/",
+   "split": [
+    "http",
+    "[::1]:١",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "::1",
+   "port_error": "Port could not be cast to integer value as '١'"
+  },
+  {
+   "url": "http://x:+1/",
+   "split": [
+    "http",
+    "x:+1",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port_error": "Port could not be cast to integer value as '+1'"
+  },
+  {
+   "url": "http://x:-1/",
+   "split": [
+    "http",
+    "x:-1",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port_error": "Port could not be cast to integer value as '-1'"
+  },
+  {
+   "url": "http://x:１/",
+   "split": [
+    "http",
+    "x:１",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port_error": "Port could not be cast to integer value as '１'"
+  },
+  {
+   "url": "http://x:1a/",
+   "split": [
+    "http",
+    "x:1a",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port_error": "Port could not be cast to integer value as '1a'"
+  },
+  {
+   "url": "http://x:a1/",
+   "split": [
+    "http",
+    "x:a1",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port_error": "Port could not be cast to integer value as 'a1'"
+  },
+  {
+   "url": "http://X.Y.Z.",
+   "split": [
+    "http",
+    "X.Y.Z.",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "x.y.z.",
+   "port": null
+  },
+  {
+   "url": "http://x..y",
+   "split": [
+    "http",
+    "x..y",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "x..y",
+   "port": null
+  },
+  {
+   "url": "http://.x",
+   "split": [
+    "http",
+    ".x",
+    "",
+    "",
+    ""
+   ],
+   "hostname": ".x",
+   "port": null
+  },
+  {
+   "url": "http://x.",
+   "split": [
+    "http",
+    "x.",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "x.",
+   "port": null
+  },
+  {
+   "url": "http://..",
+   "split": [
+    "http",
+    "..",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "..",
+   "port": null
+  },
+  {
+   "url": "http://...",
+   "split": [
+    "http",
+    "...",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "...",
+   "port": null
+  },
+  {
+   "url": "http://x:/",
+   "split": [
+    "http",
+    "x:",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "http://x://",
+   "split": [
+    "http",
+    "x:",
+    "//",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "http:////x",
+   "split": [
+    "http",
+    "",
+    "//x",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "http:///x",
+   "split": [
+    "http",
+    "",
+    "/x",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "http://x//y",
+   "split": [
+    "http",
+    "x",
+    "//y",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "http://x/?/",
+   "split": [
+    "http",
+    "x",
+    "/",
+    "/",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "http://x/#/",
+   "split": [
+    "http",
+    "x",
+    "/",
+    "",
+    "/"
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "http://x/?#",
+   "split": [
+    "http",
+    "x",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "http://example.org.",
+   "split": [
+    "http",
+    "example.org.",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "example.org.",
+   "port": null
+  },
+  {
+   "url": "http://EXAMPLE.ORG/",
+   "split": [
+    "http",
+    "EXAMPLE.ORG",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://ExAmPlE.OrG/",
+   "split": [
+    "http",
+    "ExAmPlE.OrG",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "example.org",
+   "port": null
+  },
+  {
+   "url": "http://ıx/",
+   "split": [
+    "http",
+    "ıx",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "ıx",
+   "port": null
+  },
+  {
+   "url": "http://İx/",
+   "split": [
+    "http",
+    "İx",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "i̇x",
+   "port": null
+  },
+  {
+   "url": "http://ΣΊΣΥΦΟΣ/",
+   "split": [
+    "http",
+    "ΣΊΣΥΦΟΣ",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "σίσυφος",
+   "port": null
+  },
+  {
+   "url": "http://σίσυφος/",
+   "split": [
+    "http",
+    "σίσυφος",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "σίσυφος",
+   "port": null
+  },
+  {
+   "url": "http://ſx/",
+   "split": [
+    "http",
+    "ſx",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "ſx",
+   "port": null
+  },
+  {
+   "url": "http://K/",
+   "split": [
+    "http",
+    "K",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "k",
+   "port": null
+  },
+  {
+   "url": "http://x:00080/",
+   "split": [
+    "http",
+    "x:00080",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": 80
+  },
+  {
+   "url": "http://x:000000000000000000000000000000000000000000000000000000000000000000000080/",
+   "split": [
+    "http",
+    "x:000000000000000000000000000000000000000000000000000000000000000000000080",
+    "/",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": 80
+  },
+  {
+   "url": "a:b:c",
+   "split": [
+    "a",
+    "",
+    "b:c",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "a:b/c",
+   "split": [
+    "a",
+    "",
+    "b/c",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "a:/b",
+   "split": [
+    "a",
+    "",
+    "/b",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "a://b",
+   "split": [
+    "a",
+    "b",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "b",
+   "port": null
+  },
+  {
+   "url": "a:b?c#d",
+   "split": [
+    "a",
+    "",
+    "b",
+    "c",
+    "d"
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": ":x",
+   "split": [
+    "",
+    "",
+    ":x",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "a:",
+   "split": [
+    "a",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": ":",
+   "split": [
+    "",
+    "",
+    ":",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "::",
+   "split": [
+    "",
+    "",
+    "::",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "a::",
+   "split": [
+    "a",
+    "",
+    ":",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "a:b::",
+   "split": [
+    "a",
+    "",
+    "b::",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "a+b-c.d://x",
+   "split": [
+    "a+b-c.d",
+    "x",
+    "",
+    "",
+    ""
+   ],
+   "hostname": "x",
+   "port": null
+  },
+  {
+   "url": "a@b://x",
+   "split": [
+    "",
+    "",
+    "a@b://x",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "a b://x",
+   "split": [
+    "",
+    "",
+    "a b://x",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "a'b://x",
+   "split": [
+    "",
+    "",
+    "a'b://x",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "é://x",
+   "split": [
+    "",
+    "",
+    "é://x",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "1a://x",
+   "split": [
+    "",
+    "",
+    "1a://x",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "-a://x",
+   "split": [
+    "",
+    "",
+    "-a://x",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "+a://x",
+   "split": [
+    "",
+    "",
+    "+a://x",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  },
+  {
+   "url": "a\\b://x",
+   "split": [
+    "",
+    "",
+    "a\\b://x",
+    "",
+    ""
+   ],
+   "hostname": null,
+   "port": null
+  }
+ ],
+ "unquote": [
+  {
+   "in": "",
+   "out": ""
+  },
+  {
+   "in": "abc",
+   "out": "abc"
+  },
+  {
+   "in": "%",
+   "out": "%"
+  },
+  {
+   "in": "%%",
+   "out": "%%"
+  },
+  {
+   "in": "a%",
+   "out": "a%"
+  },
+  {
+   "in": "%a",
+   "out": "%a"
+  },
+  {
+   "in": "%4",
+   "out": "%4"
+  },
+  {
+   "in": "%41",
+   "out": "A"
+  },
+  {
+   "in": "%41%42",
+   "out": "AB"
+  },
+  {
+   "in": "%ff",
+   "out": "�"
+  },
+  {
+   "in": "%FF",
+   "out": "�"
+  },
+  {
+   "in": "%c3%a9",
+   "out": "é"
+  },
+  {
+   "in": "%C3%A9",
+   "out": "é"
+  },
+  {
+   "in": "%C3",
+   "out": "�"
+  },
+  {
+   "in": "%c3%a",
+   "out": "�%a"
+  },
+  {
+   "in": "%C3%A9x",
+   "out": "éx"
+  },
+  {
+   "in": "é",
+   "out": "é"
+  },
+  {
+   "in": "%é",
+   "out": "%é"
+  },
+  {
+   "in": "é%41",
+   "out": "éA"
+  },
+  {
+   "in": "%41é",
+   "out": "Aé"
+  },
+  {
+   "in": "%41é%42",
+   "out": "AéB"
+  },
+  {
+   "in": "%ED%A0%80",
+   "out": "���"
+  },
+  {
+   "in": "%F0%80%80%80",
+   "out": "����"
+  },
+  {
+   "in": "%F0%9F%98%80",
+   "out": "😀"
+  },
+  {
+   "in": "%F0%9F",
+   "out": "�"
+  },
+  {
+   "in": "%E2%82",
+   "out": "�"
+  },
+  {
+   "in": "%E2%82AC",
+   "out": "�AC"
+  },
+  {
+   "in": "%C0%80",
+   "out": "��"
+  },
+  {
+   "in": "%F4%90%80%80",
+   "out": "����"
+  },
+  {
+   "in": "%F8",
+   "out": "�"
+  },
+  {
+   "in": "%FE%FF",
+   "out": "��"
+  },
+  {
+   "in": "%80",
+   "out": "�"
+  },
+  {
+   "in": "%bf",
+   "out": "�"
+  },
+  {
+   "in": "%c2",
+   "out": "�"
+  },
+  {
+   "in": "%c2%41",
+   "out": "�A"
+  },
+  {
+   "in": "%e0%80%80",
+   "out": "���"
+  },
+  {
+   "in": "%e0%80",
+   "out": "��"
+  },
+  {
+   "in": "%f0%82%82%ac",
+   "out": "����"
+  },
+  {
+   "in": "%f0%82%82",
+   "out": "���"
+  },
+  {
+   "in": "%f0%9f",
+   "out": "�"
+  },
+  {
+   "in": "%f4%8f%bf%bf",
+   "out": "􏿿"
+  },
+  {
+   "in": "%f4%90%80%80",
+   "out": "����"
+  },
+  {
+   "in": "%fb%bf%bf%bf",
+   "out": "����"
+  },
+  {
+   "in": "%fc%84%80%80%80",
+   "out": "�����"
+  },
+  {
+   "in": "%fd",
+   "out": "�"
+  },
+  {
+   "in": "%fe",
+   "out": "�"
+  },
+  {
+   "in": "%ff",
+   "out": "�"
+  },
+  {
+   "in": "%fe%ff%ff",
+   "out": "���"
+  },
+  {
+   "in": "%00",
+   "out": "\u0000"
+  },
+  {
+   "in": "%0a",
+   "out": "\n"
+  },
+  {
+   "in": "%09",
+   "out": "\t"
+  },
+  {
+   "in": "%25",
+   "out": "%"
+  },
+  {
+   "in": "%2525",
+   "out": "%25"
+  },
+  {
+   "in": "%2f",
+   "out": "/"
+  },
+  {
+   "in": "%2F",
+   "out": "/"
+  },
+  {
+   "in": "%2Fx",
+   "out": "/x"
+  },
+  {
+   "in": "a%2Fb",
+   "out": "a/b"
+  },
+  {
+   "in": "%3F",
+   "out": "?"
+  },
+  {
+   "in": "%23",
+   "out": "#"
+  },
+  {
+   "in": "%20",
+   "out": " "
+  },
+  {
+   "in": "%7E",
+   "out": "~"
+  },
+  {
+   "in": "%7e",
+   "out": "~"
+  },
+  {
+   "in": "%gg",
+   "out": "%gg"
+  },
+  {
+   "in": "%0g",
+   "out": "%0g"
+  },
+  {
+   "in": "%g0",
+   "out": "%g0"
+  },
+  {
+   "in": "%0",
+   "out": "%0"
+  },
+  {
+   "in": "%00%00",
+   "out": "\u0000\u0000"
+  },
+  {
+   "in": "%c3%28",
+   "out": "�("
+  },
+  {
+   "in": "%a0%80",
+   "out": "��"
+  },
+  {
+   "in": "%e1%80",
+   "out": "�"
+  },
+  {
+   "in": "%f0%28%8c%28",
+   "out": "�(�("
+  },
+  {
+   "in": "%f0%90%8c%28",
+   "out": "�("
+  },
+  {
+   "in": "%c0%af",
+   "out": "��"
+  },
+  {
+   "in": "%e0%80%af",
+   "out": "���"
+  },
+  {
+   "in": "%f0%80%80%af",
+   "out": "����"
+  },
+  {
+   "in": "%f8%80%80%80%af",
+   "out": "�����"
+  },
+  {
+   "in": "%fc%80%80%80%80%af",
+   "out": "������"
+  },
+  {
+   "in": "%ed%a0%80%ed%b0%80",
+   "out": "������"
+  },
+  {
+   "in": "%ef%bf%be",
+   "out": "￾"
+  },
+  {
+   "in": "%ef%bf%bf",
+   "out": "￿"
+  },
+  {
+   "in": "%f7%bf%bf%bf",
+   "out": "����"
+  },
+  {
+   "in": "%f0%9f%98",
+   "out": "�"
+  },
+  {
+   "in": "%f0%9f",
+   "out": "�"
+  },
+  {
+   "in": "%f0",
+   "out": "�"
+  },
+  {
+   "in": "%f0%9f%98%80x",
+   "out": "😀x"
+  },
+  {
+   "in": "x%f0%9f%98%80",
+   "out": "x😀"
+  },
+  {
+   "in": "é%f0%9f%98%80",
+   "out": "é😀"
+  },
+  {
+   "in": "%f0%9f%98%80é",
+   "out": "😀é"
+  },
+  {
+   "in": "%ff%fe%fd",
+   "out": "���"
+  },
+  {
+   "in": "%c3%a9%c3",
+   "out": "é�"
+  },
+  {
+   "in": "%c3%c3%a9",
+   "out": "�é"
+  },
+  {
+   "in": "a%41%42b%c3%a9c",
+   "out": "aABbéc"
+  }
+ ],
+ "ip_address": [
+  {
+   "in": "",
+   "kind": null,
+   "error": "'' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1.2.3.4",
+   "kind": "IPv4Address"
+  },
+  {
+   "in": "01.2.3.4",
+   "kind": null,
+   "error": "'01.2.3.4' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1.02.3.4",
+   "kind": null,
+   "error": "'1.02.3.4' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1.2.3.04",
+   "kind": null,
+   "error": "'1.2.3.04' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "0.0.0.0",
+   "kind": "IPv4Address"
+  },
+  {
+   "in": "255.255.255.255",
+   "kind": "IPv4Address"
+  },
+  {
+   "in": "256.1.1.1",
+   "kind": null,
+   "error": "'256.1.1.1' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1.2.3",
+   "kind": null,
+   "error": "'1.2.3' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1.2.3.4.5",
+   "kind": null,
+   "error": "'1.2.3.4.5' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1.2.3.",
+   "kind": null,
+   "error": "'1.2.3.' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": ".1.2.3.4",
+   "kind": null,
+   "error": "'.1.2.3.4' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1..2.3",
+   "kind": null,
+   "error": "'1..2.3' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1.2.3.4/24",
+   "kind": null,
+   "error": "'1.2.3.4/24' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1.2.3.4%x",
+   "kind": null,
+   "error": "'1.2.3.4%x' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "a.b.c.d",
+   "kind": null,
+   "error": "'a.b.c.d' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1.2.3.4.",
+   "kind": null,
+   "error": "'1.2.3.4.' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1.2.3.４",
+   "kind": null,
+   "error": "'1.2.3.４' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "١.2.3.4",
+   "kind": null,
+   "error": "'١.2.3.4' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1.2.3.-1",
+   "kind": null,
+   "error": "'1.2.3.-1' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "+1.2.3.4",
+   "kind": null,
+   "error": "'+1.2.3.4' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1.2.3.4 ",
+   "kind": null,
+   "error": "'1.2.3.4 ' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": " 1.2.3.4",
+   "kind": null,
+   "error": "' 1.2.3.4' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1.2.3.4\n",
+   "kind": null,
+   "error": "'1.2.3.4\\n' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "999.1.1.1",
+   "kind": null,
+   "error": "'999.1.1.1' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1000.1.1.1",
+   "kind": null,
+   "error": "'1000.1.1.1' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "0001.1.1.1",
+   "kind": null,
+   "error": "'0001.1.1.1' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "::",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "::1",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "1::",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "1::1",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "::ffff:1.2.3.4",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "::ffff:01.2.3.4",
+   "kind": null,
+   "error": "'::ffff:01.2.3.4' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "::ffff:1.2.3",
+   "kind": null,
+   "error": "'::ffff:1.2.3' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "::ffff:256.2.3.4",
+   "kind": null,
+   "error": "'::ffff:256.2.3.4' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:2:3:4:5:6:7:8",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "1:2:3:4:5:6:7",
+   "kind": null,
+   "error": "'1:2:3:4:5:6:7' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:2:3:4:5:6:7:8:9",
+   "kind": null,
+   "error": "'1:2:3:4:5:6:7:8:9' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:2:3:4:5:6:7:8::",
+   "kind": null,
+   "error": "'1:2:3:4:5:6:7:8::' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "::1:2:3:4:5:6:7:8",
+   "kind": null,
+   "error": "'::1:2:3:4:5:6:7:8' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1::2::3",
+   "kind": null,
+   "error": "'1::2::3' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": ":1:2:3:4:5:6:7",
+   "kind": null,
+   "error": "':1:2:3:4:5:6:7' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:2:3:4:5:6:7:",
+   "kind": null,
+   "error": "'1:2:3:4:5:6:7:' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": ":::",
+   "kind": null,
+   "error": "':::' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:::2",
+   "kind": null,
+   "error": "'1:::2' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "12345::",
+   "kind": null,
+   "error": "'12345::' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "g::",
+   "kind": null,
+   "error": "'g::' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "::g",
+   "kind": null,
+   "error": "'::g' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "G::",
+   "kind": null,
+   "error": "'G::' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "FFFF::",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "ffff::",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "::FFFF",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "ABCDEF::",
+   "kind": null,
+   "error": "'ABCDEF::' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:2:3:4:5:6:1.2.3.4",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "1:2:3:4:5:6:1.2.3",
+   "kind": null,
+   "error": "'1:2:3:4:5:6:1.2.3' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:2:3:4:5:6:300.2.3.4",
+   "kind": null,
+   "error": "'1:2:3:4:5:6:300.2.3.4' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:2:3:4:5::1.2.3.4",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "::1.2.3.4",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "::01.2.3.4",
+   "kind": null,
+   "error": "'::01.2.3.4' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:2:3:4:5:6:7:1.2.3.4",
+   "kind": null,
+   "error": "'1:2:3:4:5:6:7:1.2.3.4' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "fe80::1%eth0",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "fe80::1%",
+   "kind": null,
+   "error": "'fe80::1%' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "fe80::1%a%b",
+   "kind": null,
+   "error": "'fe80::1%a%b' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "%",
+   "kind": null,
+   "error": "'%' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "fe80%eth0",
+   "kind": null,
+   "error": "'fe80%eth0' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1.2.3.4%x",
+   "kind": null,
+   "error": "'1.2.3.4%x' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "/",
+   "kind": null,
+   "error": "'/' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "::/128",
+   "kind": null,
+   "error": "'::/128' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:2:3:4:5:6:7:",
+   "kind": null,
+   "error": "'1:2:3:4:5:6:7:' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": ":",
+   "kind": null,
+   "error": "':' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:",
+   "kind": null,
+   "error": "'1:' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": ":1",
+   "kind": null,
+   "error": "':1' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:2",
+   "kind": null,
+   "error": "'1:2' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "١::",
+   "kind": null,
+   "error": "'١::' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1::٢",
+   "kind": null,
+   "error": "'1::٢' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "::١",
+   "kind": null,
+   "error": "'::١' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:2:3:4:5:6:7:8:9:10",
+   "kind": null,
+   "error": "'1:2:3:4:5:6:7:8:9:10' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:2:3:4:5:6:7:8:9:10:11",
+   "kind": null,
+   "error": "'1:2:3:4:5:6:7:8:9:10:11' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "::ffff:0.0.0.0",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "::ffff:255.255.255.255",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "0:0:0:0:0:0:0:0",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "00:00:00:00:00:00:00:00",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "0000:0000:0000:0000:0000:0000:0000:0000",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "00000::",
+   "kind": null,
+   "error": "'00000::' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:2:3:4:5:6:7:8\n",
+   "kind": null,
+   "error": "'1:2:3:4:5:6:7:8\\n' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "\n1:2:3:4:5:6:7:8",
+   "kind": null,
+   "error": "'\\n1:2:3:4:5:6:7:8' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:2:3:4:5:6:7:8 ",
+   "kind": null,
+   "error": "'1:2:3:4:5:6:7:8 ' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:2:3:4:5:6:7:8/64",
+   "kind": null,
+   "error": "'1:2:3:4:5:6:7:8/64' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:2:3:4:5:6:7:8/128/1",
+   "kind": null,
+   "error": "'1:2:3:4:5:6:7:8/128/1' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "kind": null,
+   "error": "'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:",
+   "kind": null,
+   "error": "'1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:1:' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": ":::1:1:1:1:1:1:1:1",
+   "kind": null,
+   "error": "':::1:1:1:1:1:1:1:1' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "v1.a",
+   "kind": null,
+   "error": "'v1.a' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "v1.a\nb",
+   "kind": null,
+   "error": "'v1.a\\nb' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "vx.a",
+   "kind": null,
+   "error": "'vx.a' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "v.x",
+   "kind": null,
+   "error": "'v.x' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "v1",
+   "kind": null,
+   "error": "'v1' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "v1.",
+   "kind": null,
+   "error": "'v1.' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "V1.A",
+   "kind": null,
+   "error": "'V1.A' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "v1.a:b",
+   "kind": null,
+   "error": "'v1.a:b' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "vff.abc",
+   "kind": null,
+   "error": "'vff.abc' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "v1.@",
+   "kind": null,
+   "error": "'v1.@' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "v1.a@b",
+   "kind": null,
+   "error": "'v1.a@b' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "::1%",
+   "kind": null,
+   "error": "'::1%' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "fe80::%eth",
+   "kind": "IPv6Address"
+  },
+  {
+   "in": "1:2:3:4:5:6:7:1.2.3.4%z",
+   "kind": null,
+   "error": "'1:2:3:4:5:6:7:1.2.3.4%z' does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "in": "1.2.3.4%eth0",
+   "kind": null,
+   "error": "'1.2.3.4%eth0' does not appear to be an IPv4 or IPv6 address"
+  }
+ ]
+}
