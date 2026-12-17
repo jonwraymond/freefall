@@ -41,6 +41,7 @@ predicates, full case folding, the Mn category (`rust/oracles/tools/*gen*.py`).
 | `rust/stream-guard-rs` | `brain/stream_guard.py` — each streamed line runs once | 4,169 (4169/4169) | 1.6x | `e8fb394` |
 | `rust/decide-local-rs` | `decide/local.py` — the offline heuristic decider (`--decider local`) | 22,957 (22957/22957) | 1.2x | `1fb8647` |
 | `rust/instant-rs` | `instant.py` — the commands that need no model ("scroll down", "next tab", "zoom in", "press cmd+t", "open Safari", "again"), their command lines on a frame and the pointer-in-frame test; `platforms.resolve_platform` | 6,045 (6045/6045) | 1.9x | `1ad8464` |
+| `rust/egress-rs` | `safety/egress.py` — which providers and deciders a caller may pick: what stays on this computer (`is_local`, `stt_is_local`), `keep_local` / `keep_unnamed_local`, the allow-list `check`; plus `config.split_spec`, `config._is_loopback`, `config.check_base_url` | 3,025 (3025/3025) | 1.6x | `fc3a13e` |
 
 `commands.py` (581 lines) and `act/keys.py`'s `parse_combo` are **not
 duplicated**: upstream's `clients/brain/lines` already has `commands.rs` and
@@ -51,7 +52,9 @@ generated from the module (`rust/oracles/tools/instant_gen_patterns.py`).
 Shared crates the ports stand on:
 
 - `rust/pyurl` — `urllib.parse.urlsplit`/`unquote` and `ipaddress.ip_address`
-  as Python 3.12 has them (parity 230/92/107 cases from Python's own outputs).
+  as Python 3.12 has them, plus the loopback facts `config._is_loopback` reads
+  (`ipv4_is_loopback`, `ipv6_loopback_and_mapped`); parity 230/92/128 cases from
+  Python's own outputs (4 parity tests).
 - `rust/pytext` — `str.isdigit/isalpha/isalnum/isupper/islower`, `str.casefold`,
   `unicodedata.normalize` (NFC/NFD/NFKC), `category == "Mn"`,
   `str.isprintable`, `str.printable()` and `int()` over Unicode decimal digits,
@@ -91,14 +94,12 @@ Data-only surfaces (the API change `analyze` names for a class):
 
 1. **`brain/prompt.py` (310)** — the system prompt assembly (pure string work,
    0 I/O imports).
-2. **`safety/egress.py` (120)** — the loopback-only Whisper server checks
-   (pure URL validation; stands on `freefall_pyurl`).
-3. **`tasks/routines.py` (≈300)** — the task list state machine.
-4. **`decide/base.py`** question builders (`Question` dataclass constructors) and
+2. **`tasks/routines.py` (≈300)** — the task list state machine.
+3. **`decide/base.py`** question builders (`Question` dataclass constructors) and
    the remaining `decide/` pure helpers; the remote deciders are HTTP.
-5. **`safety/`** rules beyond the gate upstream ports (confirm-before-send
+4. **`safety/`** rules beyond the gate upstream ports (confirm-before-send
    predicates that are pure).
-6. `app_notes.py`'s validation and `catalog.py`'s list parsing as data-only
+5. `app_notes.py`'s validation and `catalog.py`'s list parsing as data-only
    units, if the brain's Rust consumers want them.
 
 ## Corrections the replays forced (for whoever continues)
@@ -128,3 +129,16 @@ Data-only surfaces (the API change `analyze` names for a class):
   `isinstance` checks on the point, so a missing key raises first.
 - `f"{dy}"` prints `360.0` for a float and `360` for an int: print the Intent's
   own value unless the port computed it (the pages → notch case).
+- The driver compares nested objects in key order: a table the state echoes
+  back (`Config().base_urls`) is generated in Python's own insertion order,
+  never sorted.
+- Python 3.12's `IPv6Address.is_loopback` answers through `ipv4_mapped`
+  (`::ffff:127.0.0.1` is loopback); the parity fixture caught the assumption
+  that only `::1` is.
+- A `Config` read is data only when every environment read is passed in:
+  `base_url` reads `FREEFALL_<VENDOR>_BASE_URL` *and*
+  `FREEFALL_ALLOW_CLEARTEXT_BASE_URL`; upstream's tests set the first, so the
+  state's `base_urls` is the effective table (`_effective_base_urls`).
+- `Config.base_url` runs `check_base_url` first: a URL with credentials, a bad
+  port or cleartext to another host raises there, and `_loopback_server` turns
+  that into "not local" — the port must raise from the same place.
