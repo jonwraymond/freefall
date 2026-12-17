@@ -1,0 +1,136 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/freefall",
+  "unit": "rust/oracles/questions/",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "questions-rs",
+  "exports": [
+    {
+      "name": "addressed_to_agent_flat",
+      "file": "rust/oracles/questions/questions.py",
+      "line": 14,
+      "params": [],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "target_flat",
+      "file": "rust/oracles/questions/questions.py",
+      "line": 19,
+      "params": [
+        {
+          "name": "options",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "step_done_flat",
+      "file": "rust/oracles/questions/questions.py",
+      "line": 24,
+      "params": [],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "risk_flat",
+      "file": "rust/oracles/questions/questions.py",
+      "line": 29,
+      "params": [
+        {
+          "name": "levels",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "needs_replan_flat",
+      "file": "rust/oracles/questions/questions.py",
+      "line": 34,
+      "params": [],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "addressed_to_agent",
+      "file": "rust/oracles/questions/base_source.py",
+      "line": 84,
+      "reason": "kept on request"
+    },
+    {
+      "name": "target",
+      "file": "rust/oracles/questions/base_source.py",
+      "line": 96,
+      "reason": "kept on request"
+    },
+    {
+      "name": "step_done",
+      "file": "rust/oracles/questions/base_source.py",
+      "line": 108,
+      "reason": "kept on request"
+    },
+    {
+      "name": "risk",
+      "file": "rust/oracles/questions/base_source.py",
+      "line": 116,
+      "reason": "kept on request"
+    },
+    {
+      "name": "needs_replan",
+      "file": "rust/oracles/questions/base_source.py",
+      "line": 132,
+      "reason": "kept on request"
+    },
+    {
+      "name": "MalformedDecision",
+      "file": "rust/oracles/questions/base_source.py",
+      "line": 36,
+      "reason": "class: kept on request"
+    },
+    {
+      "name": "Question",
+      "file": "rust/oracles/questions/base_source.py",
+      "line": 45,
+      "reason": "class: kept on request"
+    },
+    {
+      "name": "Answer",
+      "file": "rust/oracles/questions/base_source.py",
+      "line": 54,
+      "reason": "class: kept on request"
+    },
+    {
+      "name": "Decider",
+      "file": "rust/oracles/questions/base_source.py",
+      "line": 67,
+      "reason": "class: kept on request"
+    }
+  ]
+}

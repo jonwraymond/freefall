@@ -529,3 +529,39 @@ def test_catalog_hook_agrees_with_the_live_module() -> None:
         env={**os.environ, "PYTHONPATH": f"{ROOT / 'rust/oracles'}:{ROOT / 'rust/oracles/tools'}"},
     )
     assert result.returncode == 0, result.stdout[-2000:] + result.stderr[-2000:]
+
+
+def test_questions_oracle_is_the_live_module() -> None:
+    """`base_source.py` is `src/freefall/decide/base.py` with its one relative import made
+    absolute; the flat questions carry the live constructors' fields."""
+    import dataclasses
+    import importlib
+
+    from freefall.decide import base as live
+
+    copy = (ROOT / "rust/oracles/questions/base_source.py").read_text()
+    expected = (ROOT / "src/freefall/decide/base.py").read_text().replace("from ..types import Frame", "from freefall.types import Frame")
+    assert copy == expected
+    sys.path.insert(0, str(ROOT / "rust/oracles"))
+    oracle = importlib.import_module("questions.questions")
+    assert oracle.addressed_to_agent_flat() == dataclasses.asdict(live.addressed_to_agent())
+    assert oracle.step_done_flat() == dataclasses.asdict(live.step_done())
+    assert oracle.needs_replan_flat() == dataclasses.asdict(live.needs_replan())
+    for levels in (2, 5, 10, 0, -1):
+        assert oracle.risk_flat(levels) == dataclasses.asdict(live.risk(levels))
+    for options in ([], ["a"], ["Send", "Cancel", "日本語"]):
+        assert oracle.target_flat(options) == dataclasses.asdict(live.target(options))
+    assert list(oracle.target_flat(["a"])) == ["name", "kind", "instructions", "options", "levels"]
+
+
+def test_questions_hook_agrees_with_the_live_module() -> None:
+    """Upstream's local-decider and malformed-decision tests run green through `questions_oracle_hook`."""
+    result = subprocess_run(
+        [sys.executable, "-m", "pytest", "tests/test_local_decider.py", "tests/test_decide_malformed.py",
+         "-p", "questions_oracle_hook", "-q", "-p", "no:cacheprovider"],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        env={**os.environ, "PYTHONPATH": f"{ROOT / 'rust/oracles'}:{ROOT / 'rust/oracles/tools'}"},
+    )
+    assert result.returncode == 0, result.stdout[-2000:] + result.stderr[-2000:]
