@@ -42,6 +42,7 @@ predicates, full case folding, the Mn category (`rust/oracles/tools/*gen*.py`).
 | `rust/decide-local-rs` | `decide/local.py` — the offline heuristic decider (`--decider local`) | 22,957 (22957/22957) | 1.2x | `1fb8647` |
 | `rust/instant-rs` | `instant.py` — the commands that need no model ("scroll down", "next tab", "zoom in", "press cmd+t", "open Safari", "again"), their command lines on a frame and the pointer-in-frame test; `platforms.resolve_platform` | 6,045 (6045/6045) | 1.9x | `1ad8464` |
 | `rust/egress-rs` | `safety/egress.py` — which providers and deciders a caller may pick: what stays on this computer (`is_local`, `stt_is_local`), `keep_local` / `keep_unnamed_local`, the allow-list `check`; plus `config.split_spec`, `config._is_loopback`, `config.check_base_url` | 3,025 (3025/3025) | 1.6x | `fc3a13e` |
+| `rust/prompt-rs` | `brain/prompt.py` — the planner prompt assembled per OS, client and mode (`system_prompt`: the app client's `open` lines, the overlay and element sections, the pointer lane, the language hint) and the per-turn context (`build_context`: task, transcript, notes, the user's app notes, the screenshot line in pixels or on the 0-1000 grid, cursor, elements, held modifiers, confirmed commands, feedback, hints, the mode line) plus `plain_note`; the speech-to-text language table it reads | 3,133 (3133/3133) | 0.8x | `c330576` |
 
 `commands.py` (581 lines) and `act/keys.py`'s `parse_combo` are **not
 duplicated**: upstream's `clients/brain/lines` already has `commands.rs` and
@@ -92,14 +93,12 @@ Data-only surfaces (the API change `analyze` names for a class):
 
 ## Sensible, not yet ported (in the order worth doing them)
 
-1. **`brain/prompt.py` (310)** — the system prompt assembly (pure string work,
-   0 I/O imports).
-2. **`tasks/routines.py` (≈300)** — the task list state machine.
-3. **`decide/base.py`** question builders (`Question` dataclass constructors) and
+1. **`tasks/routines.py` (≈300)** — the task list state machine.
+2. **`decide/base.py`** question builders (`Question` dataclass constructors) and
    the remaining `decide/` pure helpers; the remote deciders are HTTP.
-4. **`safety/`** rules beyond the gate upstream ports (confirm-before-send
+3. **`safety/`** rules beyond the gate upstream ports (confirm-before-send
    predicates that are pure).
-5. `app_notes.py`'s validation and `catalog.py`'s list parsing as data-only
+4. `app_notes.py`'s validation and `catalog.py`'s list parsing as data-only
    units, if the brain's Rust consumers want them.
 
 ## Corrections the replays forced (for whoever continues)
@@ -142,3 +141,17 @@ Data-only surfaces (the API change `analyze` names for a class):
 - `Config.base_url` runs `check_base_url` first: a URL with credentials, a bad
   port or cleartext to another host raises there, and `_loopback_server` turns
   that into "not local" — the port must raise from the same place.
+- A module reads the brain's own OS two ways — through the name it bound at
+  import and through `resolve_platform(None)` — and the two disagree the moment
+  anything patches one of them. A data-only surface passes that OS to both, and
+  the oracle test says so: the first facade patched one read, and every
+  Windows-brain context came out in `pt`.
+- An unknown own OS fails differently per path, before the language hint runs:
+  the planner prompt resolves the name again (`ValueError`), the Guide prompt
+  looks it up in `PLATFORM_NAMES` (`KeyError`). Port the order, not the intent.
+- `_NOTE_MARKERS`'s `^[#>\s]+` anchors at the start of the note only (no
+  `re.M`): a heading mid-note is the user's own words. The marker loop is a
+  fixed point — strip, re-split, until stable.
+- Prompt text is data: every string the module carries is generated into
+  `tables.rs` from the live module (the platform templates already formatted,
+  the language table), and the oracle test re-renders the file.
