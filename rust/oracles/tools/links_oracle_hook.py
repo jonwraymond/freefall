@@ -7,7 +7,7 @@ this plugin rebinds those two names to the oracle's wrappers. The wrappers
 only call the real functions; the tracer then records the exact arguments the
 test suite produces.
 
-    PYTHONPATH=rust/oracles/links pytest -p oracle_hook tests/test_open_links.py ...
+    PYTHONPATH=rust/oracles/tools:rust/oracles/links pytest -p oracle_hook tests/test_open_links.py ...
 """
 
 import freefall.instant as _instant

@@ -8,7 +8,7 @@
 //! (`freefall_pycompat`), not a URL parser of its own.
 //!
 //! `tests/fixtures/urllib_cases.json` is written by
-//! `../oracles/pyurl/gen_fixture.py` from Python itself; `tests/parity.rs`
+//! `../oracles/tools/pyurl_gen_fixture.py` from Python itself; `tests/parity.rs`
 //! requires the same split, host, port, refusal and decoding.
 
 #![forbid(unsafe_code)]

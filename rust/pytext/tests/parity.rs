@@ -1,0 +1,85 @@
+//! Every code point, every predicate: the Rust `isdigit`, `isalpha`, `isalnum`,
+//! `isupper` and `islower` against the ranges Python reports (with `isdecimal`
+//! for the digit arithmetic)
+//! (`rust/oracles/tools/pytext_gen_fixture.py` writes the fixture).
+
+use freefall_pytext::{holds, is_alnum, is_alpha, is_digit, is_lower, is_upper};
+use serde_json::Value;
+use std::collections::BTreeSet;
+
+type Table = Vec<(u32, u32)>;
+
+fn fixture() -> Value {
+    let p = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR"))
+        .join("tests/fixtures/str_predicates.json");
+    serde_json::from_str(&std::fs::read_to_string(p).unwrap()).unwrap()
+}
+
+fn ranges(f: &Value, pred: &str) -> Table {
+    f["ranges"][pred]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|r| (r[0].as_u64().unwrap() as u32, r[1].as_u64().unwrap() as u32))
+        .collect()
+}
+
+fn code_points() -> impl Iterator<Item = char> {
+    (0u32..=0x10FFFF).filter_map(char::from_u32)
+}
+
+#[test]
+fn every_code_point_matches_python() {
+    let f = fixture();
+    let digit = ranges(&f, "isdigit");
+    let alpha = ranges(&f, "isalpha");
+    let alnum = ranges(&f, "isalnum");
+    let upper = ranges(&f, "isupper");
+    let lower = ranges(&f, "islower");
+    assert!(
+        digit.len() > 80 && alpha.len() > 600 && upper.len() > 600 && lower.len() > 600,
+        "the fixture shrank"
+    );
+    let mut mismatches = 0;
+    for c in code_points() {
+        let cp = c as u32;
+        for (pred, got, want) in [
+            ("isdigit", is_digit(c), holds(&digit, cp)),
+            ("isalpha", is_alpha(c), holds(&alpha, cp)),
+            ("isalnum", is_alnum(c), holds(&alnum, cp)),
+            ("isupper", is_upper(c), holds(&upper, cp)),
+            ("islower", is_lower(c), holds(&lower, cp)),
+        ] {
+            if got != want {
+                mismatches += 1;
+                if mismatches <= 20 {
+                    eprintln!("U+{cp:04X} {pred}: rust {got}, python {want}");
+                }
+            }
+        }
+    }
+    assert_eq!(
+        mismatches, 0,
+        "{mismatches} predicate mismatches over the code point space"
+    );
+}
+
+#[test]
+fn digit_not_decimal_table_is_pythons() {
+    let f = fixture();
+    let want: BTreeSet<u32> = f["digit_not_decimal"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|v| v.as_u64().unwrap() as u32)
+        .collect();
+    // Python: isdigit() and not isdecimal(). The decimal ranges are Python's
+    // own (`isdecimal` in the fixture), the digit test the port's.
+    let decimal = ranges(&f, "isdecimal");
+    let got: BTreeSet<u32> = code_points()
+        .filter(|&c| is_digit(c) && !holds(&decimal, c as u32))
+        .map(|c| c as u32)
+        .collect();
+    assert_eq!(want.len(), 128);
+    assert_eq!(got, want);
+}

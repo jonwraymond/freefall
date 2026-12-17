@@ -1,6 +1,6 @@
 //! The IANA root-zone top-level domains of `freefall.tlds`, kept as that
 //! module keeps them: one space-separated string. Generated from the Python
-//! table by `rust/oracles/links/gen_tlds.py`; do not edit by hand.
+//! table by `rust/oracles/tools/gen_tlds.py`; do not edit by hand.
 
 #![forbid(unsafe_code)]
 

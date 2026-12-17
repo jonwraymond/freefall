@@ -1,7 +1,7 @@
 """Write `rust/pyurl/tests/fixtures/urllib_cases.json` from Python's own `urllib.parse`
 and `ipaddress`, for the Rust port's parity test (`cargo test` in `rust/pyurl`).
 
-    .venv/bin/python rust/oracles/pyurl/gen_fixture.py
+    .venv/bin/python rust/oracles/tools/pyurl_gen_fixture.py
 
 Every case holds what Python returns for one input; the Rust test requires the same.
 """

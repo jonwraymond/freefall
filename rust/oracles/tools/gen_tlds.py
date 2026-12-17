@@ -1,6 +1,6 @@
 """Write `rust/links-rs/src/port/tlds.rs` from `freefall.tlds.TLDS`.
 
-    .venv/bin/python rust/oracles/links/gen_tlds.py
+    .venv/bin/python rust/oracles/tools/gen_tlds.py
 
 The table is kept as the Python module keeps it: one space-separated string,
 verbatim. `rust/oracles/test_rust_oracles.py` checks the string still matches
@@ -21,7 +21,7 @@ OUT = ROOT / "rust" / "links-rs" / "src" / "port" / "tlds.rs"
 
 HEADER = '''//! The IANA root-zone top-level domains of `freefall.tlds`, kept as that
 //! module keeps them: one space-separated string. Generated from the Python
-//! table by `rust/oracles/links/gen_tlds.py`; do not edit by hand.
+//! table by `rust/oracles/tools/gen_tlds.py`; do not edit by hand.
 
 #![forbid(unsafe_code)]
 

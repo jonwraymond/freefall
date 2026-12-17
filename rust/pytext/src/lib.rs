@@ -1,0 +1,44 @@
+//! Python `str` predicates that `freefall_pycompat` does not expose, exact over
+//! every code point: `isdigit`, `isalpha`, `isalnum`, `isupper` and `islower`.
+//!
+//! Rust's `char` methods read other properties (`is_alphabetic` is the
+//! Alphabetic property, with Roman numerals and marks Python does not count;
+//! `is_numeric` is every number, where Python's `isdigit` leaves out the
+//! fractions and circled digits), and they follow a newer Unicode than
+//! Python 3.12. The brain's heuristics (`redact`'s "looks random" and "looks
+//! base64") are written on Python's, so the tables are Python's own
+//! (`tables.rs`, generated), not an approximation.
+//!
+//! `tests/fixtures/str_predicates.json` holds the same ranges for the parity
+//! test, which walks every code point.
+
+#![forbid(unsafe_code)]
+
+mod tables;
+
+pub use tables::holds;
+
+/// `str.isdigit()`: a decimal digit or a Numeric_Type Digit character.
+pub fn is_digit(c: char) -> bool {
+    tables::isdigit(c)
+}
+
+/// `str.isalpha()`: a letter (categories Lu, Ll, Lt, Lm, Lo).
+pub fn is_alpha(c: char) -> bool {
+    tables::isalpha(c)
+}
+
+/// `str.isalnum()`: a letter or a number (L*, Nd, Nl, No).
+pub fn is_alnum(c: char) -> bool {
+    tables::isalnum(c)
+}
+
+/// `str.isupper()` of one character: the Uppercase property.
+pub fn is_upper(c: char) -> bool {
+    tables::isupper(c)
+}
+
+/// `str.islower()` of one character: the Lowercase property.
+pub fn is_lower(c: char) -> bool {
+    tables::islower(c)
+}

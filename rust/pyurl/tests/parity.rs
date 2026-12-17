@@ -1,6 +1,6 @@
 //! Differential test: the Rust `urlsplit`, `unquote` and `ip_address` against
 //! Python's, on the fixture `gen_fixture.py` writes from Python itself
-//! (`rust/oracles/pyurl/gen_fixture.py`). The split, host, port, every refusal
+//! (`rust/oracles/tools/pyurl_gen_fixture.py`). The split, host, port, every refusal
 //! and every decoding must be the same.
 
 use freefall_pyurl::{IpKind, ip_address, unquote, urlsplit};

@@ -42,7 +42,7 @@ def test_generated_tld_table_is_exactly_the_python_set() -> None:
 
 def test_gen_tlds_script_writes_what_is_committed(tmp_path: pathlib.Path) -> None:
     """Re-running the generator must reproduce the committed file byte for byte."""
-    script = ROOT / "rust" / "oracles" / "links" / "gen_tlds.py"
+    script = ROOT / "rust" / "oracles" / "tools" / "gen_tlds.py"
     committed = (ROOT / "rust" / "links-rs" / "src" / "port" / "tlds.rs").read_text(encoding="utf-8")
     run = subprocess_run([sys.executable, str(script)], check=True, capture_output=True, text=True)
     assert "1284 TLDs" in run.stdout or f"{len(TLDS)} TLDs" in run.stdout
