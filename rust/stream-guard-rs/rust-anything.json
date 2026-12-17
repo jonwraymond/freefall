@@ -1,0 +1,89 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/freefall",
+  "unit": "rust/oracles/stream_guard/",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "stream-guard-rs",
+  "exports": [
+    {
+      "name": "initial",
+      "file": "rust/oracles/stream_guard/guard.py",
+      "line": 16,
+      "params": [],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "feed",
+      "file": "rust/oracles/stream_guard/guard.py",
+      "line": 56,
+      "params": [
+        {
+          "name": "state",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "chunk",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "missing",
+      "file": "rust/oracles/stream_guard/guard.py",
+      "line": 67,
+      "params": [
+        {
+          "name": "state",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "max_pending",
+      "file": "rust/oracles/stream_guard/guard.py",
+      "line": 72,
+      "params": [],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "Delta",
+      "file": "rust/oracles/stream_guard/delta.py",
+      "line": 6,
+      "reason": "class: a str subclass; arrives as {text, offset, attempt}"
+    },
+    {
+      "name": "StreamGuard",
+      "file": "rust/oracles/stream_guard/stream_guard.py",
+      "line": 32,
+      "reason": "class: stateful class; the data-only feed(state, chunk) is the export"
+    }
+  ]
+}

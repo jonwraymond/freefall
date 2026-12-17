@@ -81,3 +81,56 @@ def test_links_oracle_is_a_thin_wrapper_over_the_real_functions() -> None:
 )
 def test_port_artifacts_are_present(path: str) -> None:
     assert (ROOT / path).is_file(), path
+
+
+# ---- stream guard --------------------------------------------------------------
+
+
+def test_stream_guard_oracle_is_the_live_module() -> None:
+    """`rust/oracles/stream_guard/stream_guard.py` is `freefall/brain/stream_guard.py`
+    verbatim but for its one import (Delta, copied next to it in the same way)."""
+    oracle = (ROOT / "rust/oracles/stream_guard/stream_guard.py").read_text()
+    live = (ROOT / "src/freefall/brain/stream_guard.py").read_text()
+    assert oracle == live.replace("from ..providers.base import Delta", "from .delta import Delta")
+
+    base = (ROOT / "src/freefall/providers/base.py").read_text()
+    delta_cls = re.search(r"class Delta\(str\):.*?return d\n", base, re.S).group(0)
+    assert delta_cls in (ROOT / "rust/oracles/stream_guard/delta.py").read_text()
+
+
+def test_stream_guard_guard_round_trips_the_real_class() -> None:
+    """`guard.feed` (state in, state out) is `StreamGuard.feed` on the same state."""
+    sys.path.insert(0, str(ROOT / "rust/oracles"))
+    from stream_guard import guard  # noqa: E402
+    from freefall.brain.stream_guard import Delta, StreamGuard  # noqa: E402
+
+    g = StreamGuard()
+    state = guard.initial()
+    chunks = ["plain\n", Delta("cli", 6, 0), Delta("ck 1 2\n", 9, 0), Delta("ck 1 2\n", 9, 0), Delta("scroll down\n", 0, 0)]
+    for chunk in chunks:
+        as_json = chunk if not isinstance(chunk, Delta) else {"text": str(chunk), "offset": chunk.offset, "attempt": chunk.attempt}
+        out = guard.feed(state, as_json)
+        # A live Delta object is accepted as its dict too (the oracle's module is a copy).
+        assert guard.feed(state, chunk)["emit"] == out["emit"] or isinstance(chunk, str)
+        assert out.pop("emit") == g.feed(chunk)
+        assert out["text"] == g.text and out["got"] == g._got and out["diverged"] == g.diverged
+        assert out["pending"] == [[o, s] for o, s in g._pending.items()]
+        assert out["repeats"] == g.repeats and out["reordered"] == g.reordered and out["restarts"] == g.restarts
+        assert guard.missing(out) == g.missing
+        state = out
+    assert guard.max_pending() == 256
+
+
+@pytest.mark.parametrize(
+    "path",
+    [
+        "rust/stream-guard-rs/cases.jsonl",
+        "rust/stream-guard-rs/src/port.rs",
+        "rust/redact-rs/cases.jsonl",
+        "rust/redact-rs/src/port.rs",
+        "rust/pytext/src/tables.rs",
+        "rust/pytext/tests/fixtures/str_predicates.json",
+    ],
+)
+def test_port_artifacts_are_present_more(path: str) -> None:
+    assert (ROOT / path).is_file(), path
