@@ -4,7 +4,7 @@ roles the fast path acts on, the keys an element is named by, the code points of
 category Nd (decimal digits), and the code points whose Unicode name starts with
 each script `fast_name_ok` knows.
 
-    python rust/oracles/tools/fastpath_gen_tables.py
+    python rust/oracles/tools/fastpath_gen_tables.py [out.rs]
 """
 
 from __future__ import annotations
@@ -62,11 +62,17 @@ text = (
     "/// `commands.NAME_KEYS`: the keys an element is named by, in order.\n"
     "pub const NAME_KEYS: &[&str] = &[" + keys + "];\n\n"
     "/// Code points of Unicode category Nd (a decimal digit), inclusive ranges.\n"
+    "#[rustfmt::skip]\n"
     "pub const ND_RANGES: &[(u32, u32)] = " + rs_ranges(nd) + ";\n\n"
     "/// For each script in `gate._KNOWN_SCRIPTS` order: the letter code points whose\n"
     "/// Unicode name starts with it, inclusive ranges.\n"
+    "#[rustfmt::skip]\n"
     "pub const SCRIPT_RANGES: &[(&str, &[(u32, u32)])] = &[" + script_rows + "\n];\n"
 )
-OUT.parent.mkdir(parents=True, exist_ok=True)
-OUT.write_text(text)
-print(f"{OUT} {len(text)} bytes; Nd ranges {len(nd)}; script ranges {[len(r) for _, r in scripts]}")
+# `#[rustfmt::skip]`: a generated table stays as written, so the generator's output is what the
+# crate commits and `cargo fmt --check` is green without a reformat after every run.
+# An optional argument is the file to write (the tests write to scratch, never over the crate).
+out = Path(sys.argv[1]) if len(sys.argv) > 1 else OUT
+out.parent.mkdir(parents=True, exist_ok=True)
+out.write_text(text)
+print(f"{out} {len(text)} bytes; Nd ranges {len(nd)}; script ranges {[len(r) for _, r in scripts]}")

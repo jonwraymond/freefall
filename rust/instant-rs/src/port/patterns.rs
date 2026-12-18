@@ -90,4 +90,5 @@ pub const MAX_TYPE_CHARS: i64 = 2000;
 pub const MAX_LINK_CHARS: i64 = 200;
 
 /// `_NUM`: number words a page count may use.
+#[rustfmt::skip]
 pub const NUM: [(&str, i64); 7] = [("a", 1), ("one", 1), ("1", 1), ("two", 2), ("three", 3), ("four", 4), ("five", 5)];

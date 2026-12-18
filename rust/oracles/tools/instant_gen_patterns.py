@@ -2,7 +2,7 @@
 sources, browser names, shortcut names and constants, read from the live
 module (never retyped).
 
-    .venv/bin/python rust/oracles/tools/instant_gen_patterns.py
+    .venv/bin/python rust/oracles/tools/instant_gen_patterns.py [out.rs]
 """
 
 from __future__ import annotations
@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 import pathlib
 import re
+import sys
 import unicodedata
 
 import freefall.commands as C
@@ -66,10 +67,14 @@ def main() -> None:
         ty = "f64" if "." in val else "i64"
         out.append(f"/// `{name}`.\npub const {name}: {ty} = {val};\n")
     num = ", ".join(f'("{k}", {v})' for k, v in I._NUM.items())
-    out.append(f"\n/// `_NUM`: number words a page count may use.\npub const NUM: [(&str, i64); {len(I._NUM)}] = [{num}];\n")
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text("".join(out))
-    print(f"wrote {OUT}: {len(PATTERNS)} patterns, {len(I._BROWSER_NAMES)} browsers, {len(consts)} constants")
+    # `#[rustfmt::skip]`: a generated table stays as written, so the generator's output is what
+    # the crate commits and `cargo fmt --check` is green without a reformat after every run.
+    out.append(f"\n/// `_NUM`: number words a page count may use.\n#[rustfmt::skip]\npub const NUM: [(&str, i64); {len(I._NUM)}] = [{num}];\n")
+    # An optional argument is the file to write (the tests write to scratch, never over the crate).
+    target = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else OUT
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text("".join(out))
+    print(f"wrote {target}: {len(PATTERNS)} patterns, {len(I._BROWSER_NAMES)} browsers, {len(consts)} constants")
 
 
 if __name__ == "__main__":

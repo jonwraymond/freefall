@@ -2,10 +2,13 @@
 //! `freefall.commands` and `freefall.elements` — do not edit.
 
 /// `commands.MUTATING`: the verbs a recording acknowledges.
+#[rustfmt::skip]
 pub const MUTATING: &[&str] = &["click", "copy", "double", "drag", "el_focus", "el_press", "el_type", "hold", "open", "press", "scroll", "type"];
 
 /// `elements.ACTIONABLE`: the roles a routine can replay.
+#[rustfmt::skip]
 pub const ACTIONABLE: &[&str] = &["AXButton", "AXCell", "AXCheckBox", "AXColorWell", "AXComboBox", "AXDisclosureTriangle", "AXIncrementor", "AXLink", "AXMenuButton", "AXMenuItem", "AXPopUpButton", "AXRadioButton", "AXRow", "AXSearchField", "AXSlider", "AXTab", "AXTextArea", "AXTextField"];
 
 /// `commands.ELEMENT_REF_VERBS`: the verbs whose command carries an element.
+#[rustfmt::skip]
 pub const ELEMENT_REF_VERBS: &[&str] = &["el_answer", "el_arrow", "el_box", "el_card", "el_circle", "el_ellipse", "el_focus", "el_highlight", "el_label", "el_point", "el_press", "el_step", "el_type"];

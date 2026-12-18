@@ -57,6 +57,21 @@ def subprocess_run(*args, **kwargs):
     return subprocess.run(*args, **kwargs)
 
 
+def _regenerated(generator: str, committed: pathlib.Path, tmp_path: pathlib.Path) -> str:
+    """What a table generator writes for `committed`, produced in a scratch directory.
+
+    A test must never run a generator over the crate itself. A regeneration there
+    silently replaces the file with the generator's raw output, and the next
+    `git add` commits that: three crates lost their `cargo fmt` this way."""
+    out = tmp_path / committed.name
+    run = subprocess_run(
+        [sys.executable, str(ROOT / "rust/oracles/tools" / generator), str(out)],
+        cwd=ROOT, capture_output=True, text=True,
+    )
+    assert run.returncode == 0, run.stdout[-2000:] + run.stderr[-2000:]
+    return out.read_text()
+
+
 def test_links_oracle_is_the_live_modules() -> None:
     """`open_links_source.py` and `tlds_source.py` are the live modules, verbatim
     but for one import; the facade exposes the TLD table as a function."""
@@ -272,17 +287,16 @@ def test_the_links_port_is_a_plain_library_the_other_ports_share() -> None:
     assert 'freefall-links = { path = "../freefall-links" }' in (ROOT / "rust/instant-rs/Cargo.toml").read_text()
 
 
-def test_instant_patterns_rs_is_what_the_module_compiles() -> None:
+def test_instant_patterns_rs_is_what_the_module_compiles(tmp_path: pathlib.Path) -> None:
     """`rust/instant-rs/src/port/patterns.rs` carries the grammar's regex sources,
     browser names, shortcut names and constants as the live module has them."""
     from freefall import commands
     from freefall import instant as live
 
     out = ROOT / "rust/instant-rs/src/port/patterns.rs"
-    before = out.read_text()
-    subprocess_run([sys.executable, str(ROOT / "rust/oracles/tools/instant_gen_patterns.py")], check=True, capture_output=True)
-    regenerated = out.read_text()
-    assert before == regenerated
+    # Regenerated into scratch: the committed file is exactly what the generator writes.
+    regenerated = _regenerated("instant_gen_patterns.py", out, tmp_path)
+    assert regenerated == out.read_text()
     for name in ("TASKY", "ARTICLE", "OPEN_NAME", "POLITE", "PLEASE_SUFFIX", "SCROLL", "PAGE_SCROLL", "PAGE_KEY", "ANOTHER_PAGE", "TAB", "ZOOM", "CLICK", "SHORTCUT", "REPEAT", "BROWSER_FAMILY"):
         assert f"pub const {name}: &str = " in regenerated, name
     # pycompat translates no named groups: the shortcut phrases are plain groups in name order.
@@ -647,16 +661,10 @@ def test_fastpath_oracle_is_the_live_modules() -> None:
     assert gate.fast_name_ok("Search") and not gate.fast_name_ok("Сard") and not gate.fast_name_ok("Digit 1")
 
 
-def test_fastpath_tables_and_hook() -> None:
-    """`tables.rs` regenerates byte-stable from the live modules; upstream's fast-path test runs green through the hook."""
+def test_fastpath_tables_and_hook(tmp_path: pathlib.Path) -> None:
+    """`tables.rs` is exactly what the generator writes; upstream's fast-path test runs green through the hook."""
     tables = ROOT / "rust/freefall-fastpath/src/tables.rs"
-    before = tables.read_bytes()
-    gen = subprocess_run([sys.executable, str(ROOT / "rust/oracles/tools/fastpath_gen_tables.py")], cwd=ROOT, capture_output=True, text=True)
-    assert gen.returncode == 0, gen.stderr[-2000:]
-    # The committed file has been through rustfmt; the generator's raw output differs only in
-    # whitespace and the trailing commas rustfmt adds — neither carries information here.
-    strip = lambda b: re.sub(rb"[,\s]", b"", b)
-    assert strip(tables.read_bytes()) == strip(before)
+    assert _regenerated("fastpath_gen_tables.py", tables, tmp_path) == tables.read_text()
     result = subprocess_run(
         [sys.executable, "-m", "pytest", "tests/test_gate_fast_path.py", "-p", "fastpath_oracle_hook", "-q", "-p", "no:cacheprovider"],
         cwd=ROOT, capture_output=True, text=True,
@@ -712,14 +720,10 @@ def test_routines_oracle_is_the_live_module() -> None:
     assert oracle.recording_candidate_flat(state, "partial") is None
 
 
-def test_routines_tables_and_hook() -> None:
-    """`tables.rs` regenerates byte-stable; upstream's routine tests run green through the hook."""
+def test_routines_tables_and_hook(tmp_path: pathlib.Path) -> None:
+    """`tables.rs` is exactly what the generator writes; upstream's routine tests run green through the hook."""
     tables = ROOT / "rust/routines-rs/src/port/tables.rs"
-    before = tables.read_bytes()
-    gen = subprocess_run([sys.executable, str(ROOT / "rust/oracles/tools/routines_gen_tables.py")], cwd=ROOT, capture_output=True, text=True)
-    assert gen.returncode == 0, gen.stderr[-2000:]
-    strip = lambda b: re.sub(rb"[,\s]", b"", b)  # rustfmt rewraps and adds trailing commas
-    assert strip(tables.read_bytes()) == strip(before)
+    assert _regenerated("routines_gen_tables.py", tables, tmp_path) == tables.read_text()
     result = subprocess_run(
         [sys.executable, "-m", "pytest", "tests/test_routines.py", "tests/test_routine_steps.py", "tests/test_routine_errors.py",
          "-p", "routines_oracle_hook", "-q", "-p", "no:cacheprovider"],
