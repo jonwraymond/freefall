@@ -1,0 +1,14 @@
+[package]
+name = "freefall-redact"
+version = "0.1.0"
+edition = "2024"
+description = "freefall's text scrubbing rules (redact.py), shared by the redaction port and the routine planner"
+publish = false
+
+[lib]
+
+[dependencies]
+freefall-pycompat = { path = "../../clients/brain/pycompat" }
+freefall-pyurl = { path = "../pyurl" }
+freefall-pytext = { path = "../pytext" }
+fancy-regex = "0.20"

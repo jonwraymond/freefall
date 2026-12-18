@@ -50,6 +50,7 @@ version = "0.1.0"
 dependencies = [
  "freefall-pycompat",
  "unicode-general-category",
+ "unicode-normalization",
 ]
 
 [[package]]
@@ -58,6 +59,16 @@ version = "0.1.0"
 dependencies = [
  "freefall-pycompat",
  "unicode-normalization",
+]
+
+[[package]]
+name = "freefall-redact"
+version = "0.1.0"
+dependencies = [
+ "fancy-regex",
+ "freefall-pycompat",
+ "freefall-pytext",
+ "freefall-pyurl",
 ]
 
 [[package]]
@@ -173,6 +184,7 @@ dependencies = [
  "freefall-pycompat",
  "freefall-pytext",
  "freefall-pyurl",
+ "freefall-redact",
  "pyo3",
 ]
 
@@ -230,9 +242,9 @@ checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 
 [[package]]
 name = "unicode-normalization"
-version = "0.1.26"
+version = "0.1.22"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "75cd3fb03d5288b3ba9a1ee103ac7e9cbb59f0b03d64f8ddfcc04dd42758a85d"
+checksum = "5c5713f0fc4b5db668a2ac63cdb7bb4469d8c9fed047b1d0292cc7b0ce2ba921"
 dependencies = [
  "tinyvec",
 ]
