@@ -45,6 +45,7 @@ predicates, full case folding, the Mn category (`rust/oracles/tools/*gen*.py`).
 | `rust/prompt-rs` | `brain/prompt.py` — the planner prompt assembled per OS, client and mode (`system_prompt`: the app client's `open` lines, the overlay and element sections, the pointer lane, the language hint) and the per-turn context (`build_context`: task, transcript, notes, the user's app notes, the screenshot line in pixels or on the 0-1000 grid, cursor, elements, held modifiers, confirmed commands, feedback, hints, the mode line) plus `plain_note`; the speech-to-text language table it reads | 3,133 (3133/3133) | 0.8x | `c330576` |
 | `rust/catalog-rs` | `catalog.py`'s parsing — `parse` over OpenRouter and Vercel answers (which models drive Freefall: text output, image input, tools, context), `Catalog.filtered`, `Model.drives_freefall`, `_valid_cached_model`, `to_json` with its date line | 1,795 (1795/1795) | 1.9x | `0e4a92a` |
 | `rust/questions-rs` | `decide/base.py`'s five standard questions (`addressed_to_agent`, `target`, `step_done`, `risk`, `needs_replan`) — the wording every backend sees, in one place | 67 (67/67) | 0.6x | `06ed2be` |
+| `rust/app-notes-rs` | `app_notes.py`'s validation — `app_key` (how app names compare), `shown_name_hint`, and the `_check_app` / `_check_line` checks before a write; the rest of the module is locked file I/O | 514 (514/514) | 0.4x | `b4a79c3` |
 
 `commands.py` (581 lines) and `act/keys.py`'s `parse_combo` are **not
 duplicated**: upstream's `clients/brain/lines` already has `commands.rs` and
@@ -107,9 +108,6 @@ Data-only surfaces (the API change `analyze` names for a class):
    name checks as their own unit, then routines.
 2. **`safety/`** rules beyond the gate upstream ports (confirm-before-send and
    the rest): each needs the same risk-word machinery as (1).
-3. `app_notes.py`'s validation (`app_key`, `shown_name_hint`, `_check_app`,
-   `_check_line`) as data-only; the rest of the module is file I/O.
-   units, if the brain's Rust consumers want them.
 
 ## Corrections the replays forced (for whoever continues)
 
@@ -177,6 +175,19 @@ Data-only surfaces (the API change `analyze` names for a class):
 - `Model.drives_freefall` is `vision and tools` — the operand it stops on, not a
   bool; `Model(**fields)` has defaults for `context` and `tested` and CPython's
   own `**`-call errors, in its order (mapping, unexpected keyword, missing).
+- The facade must be transparent. A first `shown_name_hint_flat` rewrote each
+  pair with `tuple(pair)` before the live call, so a non-iterable pair raised
+  `'NoneType' object is not iterable` from the facade before the module saw
+  anything, and the port was written to the wrong error (23 mismatches). A list
+  unpacks like a tuple; pass `running` through and the module's own `cannot
+  unpack non-iterable int object` / `not enough values to unpack (expected 2,
+  got N)` come out.
+- `for bundle, shown in running` iterates a str by character and a dict by key,
+  so a two-character string is a pair; `app_key` on a non-str raises at
+  `.strip()` (`'int' object has no attribute 'strip'`).
+- `_check_line` tests `isprintable()` before the length; `_check_app` tests both
+  in one condition with one message. Lone surrogates are not generated (JSON
+  cannot carry them; serde reads `\ud800` as U+FFFD, which is printable).
 - A `dict` annotation bridges as `serde_json::Value`; `Any` as a bare `Value`
   the generated `lib.rs` cannot see. After `refresh` (which copies type text
   from `port.rs`), public signatures spell `serde_json::Value` in full.
