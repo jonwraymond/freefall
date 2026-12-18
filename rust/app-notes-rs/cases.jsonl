@@ -1,0 +1,514 @@
+{"fn": "app_key_flat", "args": ["  padded  "], "ok": "padded"}
+{"fn": "app_key_flat", "args": [".leading"], "ok": ".leading"}
+{"fn": "app_key_flat", "args": ["ns:key.path"], "ok": "ns:key.path"}
+{"fn": "app_key_flat", "args": ["Hello Worldünïcödé"], "ok": "hello worldünïcödé"}
+{"fn": "app_key_flat", "args": ["line1\nline2"], "ok": "line1\nline2"}
+{"fn": "app_key_flat", "args": ["straße"], "ok": "straße"}
+{"fn": "app_key_flat", "args": ["a.b.c"], "ok": "a.b.c"}
+{"fn": "app_key_flat", "args": ["tab\tseparated"], "ok": "tab\tseparated"}
+{"fn": "app_key_flat", "args": [""], "ok": ""}
+{"fn": "app_key_flat", "args": [":"], "ok": ":"}
+{"fn": "app_key_flat", "args": ["HELLO"], "ok": "hello"}
+{"fn": "app_key_flat", "args": [".leadinghello"], "ok": ".leadinghello"}
+{"fn": "app_key_flat", "args": ["trailing."], "ok": "trailing."}
+{"fn": "app_key_flat", "args": ["éΣΊΣΥΦΟΣ"], "ok": "éσίσυφος"}
+{"fn": "app_key_flat", "args": ["Hello World"], "ok": "hello world"}
+{"fn": "app_key_flat", "args": ["src/a/b.ts"], "ok": "src/a/b.ts"}
+{"fn": "app_key_flat", "args": ["é"], "ok": "é"}
+{"fn": "app_key_flat", "args": ["tab\tseparateda😀b😀c"], "ok": "tab\tseparateda😀b😀c"}
+{"fn": "app_key_flat", "args": ["trailing.﻿bom"], "ok": "trailing.﻿bom"}
+{"fn": "app_key_flat", "args": ["日本語のテキスト"], "ok": "日本語のテキスト"}
+{"fn": "app_key_flat", "args": ["héllo wörld"], "ok": "héllo wörld"}
+{"fn": "app_key_flat", "args": ["👍🏽 thumbs"], "ok": "👍🏽 thumbs"}
+{"fn": "app_key_flat", "args": ["日本語"], "ok": "日本語"}
+{"fn": "app_key_flat", "args": ["İstanbul"], "ok": "i̇stanbul"}
+{"fn": "app_key_flat", "args": ["ılık ırmak"], "ok": "ılık ırmak"}
+{"fn": "app_key_flat", "args": ["👨‍👩‍👧 family"], "ok": "👨‍👩‍👧 family"}
+{"fn": "app_key_flat", "args": ["a b"], "ok": "a b"}
+{"fn": "app_key_flat", "args": ["ΣΊΣΥΦΟΣ"], "ok": "σίσυφος"}
+{"fn": "app_key_flat", "args": ["a😀b"], "ok": "a😀b"}
+{"fn": "app_key_flat", "args": ["﻿bom"], "ok": "﻿bom"}
+{"fn": "app_key_flat", "args": ["a²b x½ y①"], "ok": "a²b x½ y①"}
+{"fn": "app_key_flat", "args": ["aⅠb Ⅻ"], "ok": "aⅰb ⅻ"}
+{"fn": "app_key_flat", "args": ["a𐐀b 𝐀bc"], "ok": "a𐐨b 𝐀bc"}
+{"fn": "app_key_flat", "args": ["कि ٣٤"], "ok": "कि ٣٤"}
+{"fn": "shown_name_hint_flat", "args": ["key_name-1", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["hello", "x"], "error": "ValueError: not enough values to unpack (expected 2, got 1)"}
+{"fn": "shown_name_hint_flat", "args": ["hello", [{"a": "b"}, null]], "error": "ValueError: not enough values to unpack (expected 2, got 1)"}
+{"fn": "shown_name_hint_flat", "args": ["日本語のテキスト", [0, {"a": "b"}]], "error": "TypeError: cannot unpack non-iterable int object"}
+{"fn": "shown_name_hint_flat", "args": [":", {"a": "b"}], "error": "ValueError: not enough values to unpack (expected 2, got 1)"}
+{"fn": "shown_name_hint_flat", "args": ["ab:", []], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["a😀b😀c", ["x"]], "error": "ValueError: not enough values to unpack (expected 2, got 1)"}
+{"fn": "shown_name_hint_flat", "args": ["ΣΊΣΥΦΟΣns:key.path", [["a", 1]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["line1\nline2", [{"a": {"b": "c"}}, ["a", 1], 0]], "error": "ValueError: not enough values to unpack (expected 2, got 1)"}
+{"fn": "shown_name_hint_flat", "args": ["a.b.chello world", [{"a": "b"}, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 1)"}
+{"fn": "shown_name_hint_flat", "args": ["hello world", []], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["emoji 👍🏽 mix", [[], ["a", 1], "x"]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["a.b.c:", [{}, ["a", 1], {"a": {"b": "c"}}]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["emoji 👍🏽 mix", ["a", 1]], "error": "ValueError: not enough values to unpack (expected 2, got 1)"}
+{"fn": "shown_name_hint_flat", "args": ["key_name-1  padded  ", []], "ok": null}
+{"fn": "shown_name_hint_flat", "args": [":", [{"a": "b"}, {"a": {"b": "c"}}, null]], "error": "ValueError: not enough values to unpack (expected 2, got 1)"}
+{"fn": "shown_name_hint_flat", "args": ["tab\tseparated", [0, true]], "error": "TypeError: cannot unpack non-iterable int object"}
+{"fn": "shown_name_hint_flat", "args": ["ünïcödé", [{"a": "b"}, [], ["a", 1]]], "error": "ValueError: not enough values to unpack (expected 2, got 1)"}
+{"fn": "shown_name_hint_flat", "args": ["trailing.", ["x"]], "error": "ValueError: not enough values to unpack (expected 2, got 1)"}
+{"fn": "shown_name_hint_flat", "args": ["straße", []], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["héllo wörld", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["👍🏽 thumbs", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["日本語", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["é", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["İstanbul", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["straße", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["ılık ırmak", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["👨‍👩‍👧 family", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["a b", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["ΣΊΣΥΦΟΣ", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["a😀b", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["﻿bom", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["a²b x½ y①", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["aⅠb Ⅻ", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["a𐐀b 𝐀bc", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "shown_name_hint_flat", "args": ["कि ٣٤", [[], null, 0]], "error": "ValueError: not enough values to unpack (expected 2, got 0)"}
+{"fn": "check_app_flat", "args": ["ns:key.path"], "ok": "ns:key.path"}
+{"fn": "check_app_flat", "args": ["HELLO"], "ok": "HELLO"}
+{"fn": "check_app_flat", "args": ["hello"], "ok": "hello"}
+{"fn": "check_app_flat", "args": ["abc"], "ok": "abc"}
+{"fn": "check_app_flat", "args": ["a"], "ok": "a"}
+{"fn": "check_app_flat", "args": ["trailing."], "ok": "trailing."}
+{"fn": "check_app_flat", "args": ["{name} has {count} items"], "ok": "{name} has {count} items"}
+{"fn": "check_app_flat", "args": ["HELLOline1\nline2"], "error": "ValueError: app name must be printable and at most 256 characters"}
+{"fn": "check_app_flat", "args": ["ünïcödé"], "ok": "ünïcödé"}
+{"fn": "check_app_flat", "args": ["éa..b"], "ok": "éa..b"}
+{"fn": "check_app_flat", "args": ["line1\nline2"], "error": "ValueError: app name must be printable and at most 256 characters"}
+{"fn": "check_app_flat", "args": ["a..b.leading"], "ok": "a..b.leading"}
+{"fn": "check_app_flat", "args": ["./x/**/*.json"], "ok": "./x/**/*.json"}
+{"fn": "check_app_flat", "args": ["a.b.c"], "ok": "a.b.c"}
+{"fn": "check_app_flat", "args": ["  padded  trailing."], "ok": "padded  trailing."}
+{"fn": "check_app_flat", "args": ["key_name-1"], "ok": "key_name-1"}
+{"fn": "check_app_flat", "args": ["hello world"], "ok": "hello world"}
+{"fn": "check_app_flat", "args": ["a😀b😀c"], "ok": "a😀b😀c"}
+{"fn": "check_app_flat", "args": ["😀"], "ok": "😀"}
+{"fn": "check_app_flat", "args": ["é"], "ok": "é"}
+{"fn": "check_app_flat", "args": ["héllo wörld"], "ok": "héllo wörld"}
+{"fn": "check_app_flat", "args": ["👍🏽 thumbs"], "ok": "👍🏽 thumbs"}
+{"fn": "check_app_flat", "args": ["日本語"], "ok": "日本語"}
+{"fn": "check_app_flat", "args": [""], "error": "ValueError: app name is empty"}
+{"fn": "check_app_flat", "args": ["İstanbul"], "ok": "İstanbul"}
+{"fn": "check_app_flat", "args": ["straße"], "ok": "straße"}
+{"fn": "check_app_flat", "args": ["ılık ırmak"], "ok": "ılık ırmak"}
+{"fn": "check_app_flat", "args": ["👨‍👩‍👧 family"], "error": "ValueError: app name must be printable and at most 256 characters"}
+{"fn": "check_app_flat", "args": ["a b"], "error": "ValueError: app name must be printable and at most 256 characters"}
+{"fn": "check_app_flat", "args": ["ΣΊΣΥΦΟΣ"], "ok": "ΣΊΣΥΦΟΣ"}
+{"fn": "check_app_flat", "args": ["a😀b"], "ok": "a😀b"}
+{"fn": "check_app_flat", "args": ["﻿bom"], "error": "ValueError: app name must be printable and at most 256 characters"}
+{"fn": "check_app_flat", "args": ["a²b x½ y①"], "ok": "a²b x½ y①"}
+{"fn": "check_app_flat", "args": ["aⅠb Ⅻ"], "ok": "aⅠb Ⅻ"}
+{"fn": "check_app_flat", "args": ["a𐐀b 𝐀bc"], "ok": "a𐐀b 𝐀bc"}
+{"fn": "check_app_flat", "args": ["कि ٣٤"], "ok": "कि ٣٤"}
+{"fn": "check_line_flat", "args": ["a"], "ok": "a"}
+{"fn": "check_line_flat", "args": ["straße"], "ok": "straße"}
+{"fn": "check_line_flat", "args": [":"], "ok": ":"}
+{"fn": "check_line_flat", "args": [""], "error": "ValueError: note is empty"}
+{"fn": "check_line_flat", "args": ["tab\tseparated"], "error": "ValueError: a note is one line of plain text"}
+{"fn": "check_line_flat", "args": ["hello"], "ok": "hello"}
+{"fn": "check_line_flat", "args": ["a:b:c"], "ok": "a:b:c"}
+{"fn": "check_line_flat", "args": ["ΣΊΣΥΦΟΣ:"], "ok": "ΣΊΣΥΦΟΣ:"}
+{"fn": "check_line_flat", "args": ["😀"], "ok": "😀"}
+{"fn": "check_line_flat", "args": ["trailing."], "ok": "trailing."}
+{"fn": "check_line_flat", "args": ["é"], "ok": "é"}
+{"fn": "check_line_flat", "args": ["﻿bom"], "error": "ValueError: a note is one line of plain text"}
+{"fn": "check_line_flat", "args": ["éabc"], "ok": "éabc"}
+{"fn": "check_line_flat", "args": ["./x/**/*.json"], "ok": "./x/**/*.json"}
+{"fn": "check_line_flat", "args": ["line1\nline2"], "error": "ValueError: a note is one line of plain text"}
+{"fn": "check_line_flat", "args": ["HELLO"], "ok": "HELLO"}
+{"fn": "check_line_flat", "args": ["hello world"], "ok": "hello world"}
+{"fn": "check_line_flat", "args": ["ünïcödé"], "ok": "ünïcödé"}
+{"fn": "check_line_flat", "args": ["İstanbul"], "ok": "İstanbul"}
+{"fn": "check_line_flat", "args": ["😀ns:key.path"], "ok": "😀ns:key.path"}
+{"fn": "check_line_flat", "args": ["héllo wörld"], "ok": "héllo wörld"}
+{"fn": "check_line_flat", "args": ["👍🏽 thumbs"], "ok": "👍🏽 thumbs"}
+{"fn": "check_line_flat", "args": ["日本語"], "ok": "日本語"}
+{"fn": "check_line_flat", "args": ["ılık ırmak"], "ok": "ılık ırmak"}
+{"fn": "check_line_flat", "args": ["👨‍👩‍👧 family"], "error": "ValueError: a note is one line of plain text"}
+{"fn": "check_line_flat", "args": ["a b"], "error": "ValueError: a note is one line of plain text"}
+{"fn": "check_line_flat", "args": ["ΣΊΣΥΦΟΣ"], "ok": "ΣΊΣΥΦΟΣ"}
+{"fn": "check_line_flat", "args": ["a😀b"], "ok": "a😀b"}
+{"fn": "check_line_flat", "args": ["a²b x½ y①"], "ok": "a²b x½ y①"}
+{"fn": "check_line_flat", "args": ["aⅠb Ⅻ"], "ok": "aⅠb Ⅻ"}
+{"fn": "check_line_flat", "args": ["a𐐀b 𝐀bc"], "ok": "a𐐀b 𝐀bc"}
+{"fn": "check_line_flat", "args": ["कि ٣٤"], "ok": "कि ٣٤"}
+{"fn": "app_key_flat", "args": ["Mail"], "ok": "mail"}
+{"fn": "check_app_flat", "args": ["Mail"], "ok": "Mail"}
+{"fn": "app_key_flat", "args": ["mail"], "ok": "mail"}
+{"fn": "check_app_flat", "args": ["mail"], "ok": "mail"}
+{"fn": "app_key_flat", "args": ["MAIL.app"], "ok": "mail"}
+{"fn": "check_app_flat", "args": ["MAIL.app"], "ok": "MAIL.app"}
+{"fn": "app_key_flat", "args": [" Mail.app "], "ok": "mail"}
+{"fn": "check_app_flat", "args": [" Mail.app "], "ok": "Mail.app"}
+{"fn": "app_key_flat", "args": ["Mail.APP"], "ok": "mail"}
+{"fn": "check_app_flat", "args": ["Mail.APP"], "ok": "Mail.APP"}
+{"fn": "app_key_flat", "args": ["Mail.exe"], "ok": "mail"}
+{"fn": "check_app_flat", "args": ["Mail.exe"], "ok": "Mail.exe"}
+{"fn": "app_key_flat", "args": ["mail.exe.app"], "ok": "mail"}
+{"fn": "check_app_flat", "args": ["mail.exe.app"], "ok": "mail.exe.app"}
+{"fn": "app_key_flat", "args": ["Mail.app.exe"], "ok": "mail.app"}
+{"fn": "check_app_flat", "args": ["Mail.app.exe"], "ok": "Mail.app.exe"}
+{"fn": "app_key_flat", "args": ["Mailspring"], "ok": "mailspring"}
+{"fn": "check_app_flat", "args": ["Mailspring"], "ok": "Mailspring"}
+{"fn": "app_key_flat", "args": ["Mail "], "ok": "mail"}
+{"fn": "check_app_flat", "args": ["Mail "], "ok": "Mail"}
+{"fn": "app_key_flat", "args": [" Mail "], "ok": "mail"}
+{"fn": "check_app_flat", "args": [" Mail "], "ok": "Mail"}
+{"fn": "app_key_flat", "args": ["Résumé.app"], "ok": "résumé"}
+{"fn": "check_app_flat", "args": ["Résumé.app"], "ok": "Résumé.app"}
+{"fn": "app_key_flat", "args": ["İstanbul"], "ok": "i̇stanbul"}
+{"fn": "check_app_flat", "args": ["İstanbul"], "ok": "İstanbul"}
+{"fn": "app_key_flat", "args": ["ΣΊΣΥΦΟΣ.APP"], "ok": "σίσυφοσ"}
+{"fn": "check_app_flat", "args": ["ΣΊΣΥΦΟΣ.APP"], "ok": "ΣΊΣΥΦΟΣ.APP"}
+{"fn": "app_key_flat", "args": ["日本語.app"], "ok": "日本語"}
+{"fn": "check_app_flat", "args": ["日本語.app"], "ok": "日本語.app"}
+{"fn": "app_key_flat", "args": ["😀.exe"], "ok": "😀"}
+{"fn": "check_app_flat", "args": ["😀.exe"], "ok": "😀.exe"}
+{"fn": "app_key_flat", "args": [""], "ok": ""}
+{"fn": "check_app_flat", "args": [""], "error": "ValueError: app name is empty"}
+{"fn": "app_key_flat", "args": [" "], "ok": ""}
+{"fn": "check_app_flat", "args": [" "], "error": "ValueError: app name is empty"}
+{"fn": "app_key_flat", "args": ["\t\n"], "ok": ""}
+{"fn": "check_app_flat", "args": ["\t\n"], "error": "ValueError: app name is empty"}
+{"fn": "app_key_flat", "args": [".app"], "ok": ""}
+{"fn": "check_app_flat", "args": [".app"], "error": "ValueError: app name is empty"}
+{"fn": "app_key_flat", "args": [".exe"], "ok": ""}
+{"fn": "check_app_flat", "args": [".exe"], "error": "ValueError: app name is empty"}
+{"fn": "app_key_flat", "args": [".app.exe"], "ok": ".app"}
+{"fn": "check_app_flat", "args": [".app.exe"], "ok": ".app.exe"}
+{"fn": "app_key_flat", "args": ["a​b"], "ok": "a​b"}
+{"fn": "check_app_flat", "args": ["a​b"], "error": "ValueError: app name must be printable and at most 256 characters"}
+{"fn": "app_key_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"], "ok": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+{"fn": "check_app_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"], "ok": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+{"fn": "app_key_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"], "ok": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+{"fn": "check_app_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"], "error": "ValueError: app name must be printable and at most 256 characters"}
+{"fn": "app_key_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx😀"], "ok": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx😀"}
+{"fn": "check_app_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx😀"], "ok": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx😀"}
+{"fn": "app_key_flat", "args": ["éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"], "ok": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"}
+{"fn": "check_app_flat", "args": ["éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"], "ok": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"}
+{"fn": "app_key_flat", "args": ["a\u0000b"], "ok": "a\u0000b"}
+{"fn": "check_app_flat", "args": ["a\u0000b"], "error": "ValueError: app name must be printable and at most 256 characters"}
+{"fn": "app_key_flat", "args": ["ab"], "ok": "ab"}
+{"fn": "check_app_flat", "args": ["ab"], "error": "ValueError: app name must be printable and at most 256 characters"}
+{"fn": "app_key_flat", "args": ["a\nb"], "ok": "a\nb"}
+{"fn": "check_app_flat", "args": ["a\nb"], "error": "ValueError: app name must be printable and at most 256 characters"}
+{"fn": "app_key_flat", "args": ["a\tb"], "ok": "a\tb"}
+{"fn": "check_app_flat", "args": ["a\tb"], "error": "ValueError: app name must be printable and at most 256 characters"}
+{"fn": "app_key_flat", "args": ["a b"], "ok": "a b"}
+{"fn": "check_app_flat", "args": ["a b"], "error": "ValueError: app name must be printable and at most 256 characters"}
+{"fn": "app_key_flat", "args": ["a­b"], "ok": "a­b"}
+{"fn": "check_app_flat", "args": ["a­b"], "error": "ValueError: app name must be printable and at most 256 characters"}
+{"fn": "app_key_flat", "args": ["Notepad++"], "ok": "notepad++"}
+{"fn": "check_app_flat", "args": ["Notepad++"], "ok": "Notepad++"}
+{"fn": "app_key_flat", "args": ["Visual Studio Code"], "ok": "visual studio code"}
+{"fn": "check_app_flat", "args": ["Visual Studio Code"], "ok": "Visual Studio Code"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", []], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", []], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mail", []], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["", []], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", []], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", []], "ok": null}
+{"fn": "shown_name_hint_flat", "args": [".app", []], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", []], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Courrier"]]], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail.app", "Courrier"]]], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Courrier"]]], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail.app", "Courrier"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", "Courrier"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail.app", "Courrier"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail.app", "Courrier"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail.app", "Courrier"]]], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail.app", "mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail.app", "mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", "mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail.app", "mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail.app", "mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail.app", "mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["mail.app", "Courrier"]]], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["mail.app", "Courrier"]]], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["mail.app", "Courrier"]]], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["", [["mail.app", "Courrier"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["mail.app", "Courrier"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["mail.app", "Courrier"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": [".app", [["mail.app", "Courrier"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["mail.app", "Courrier"]]], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mailspring.app", "Mailspring"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mailspring.app", "Mailspring"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mailspring.app", "Mailspring"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mailspring.app", "Mailspring"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mailspring.app", "Mailspring"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mailspring.app", "Mailspring"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mailspring.app", "Mailspring"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mailspring.app", "Mailspring"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["A.app", "X"], ["Mail.app", "Courrier"], ["mail.exe", "Mail"]]], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["A.app", "X"], ["Mail.app", "Courrier"], ["mail.exe", "Mail"]]], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["A.app", "X"], ["Mail.app", "Courrier"], ["mail.exe", "Mail"]]], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["", [["A.app", "X"], ["Mail.app", "Courrier"], ["mail.exe", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["A.app", "X"], ["Mail.app", "Courrier"], ["mail.exe", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["A.app", "X"], ["Mail.app", "Courrier"], ["mail.exe", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": [".app", [["A.app", "X"], ["Mail.app", "Courrier"], ["mail.exe", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["A.app", "X"], ["Mail.app", "Courrier"], ["mail.exe", "Mail"]]], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["", ""]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["", ""]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["", ""]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["", [["", ""]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["", ""]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["", ""]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": [".app", [["", ""]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["", ""]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", ""]]], "ok": ""}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail.app", ""]]], "ok": ""}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", ""]]], "ok": ""}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail.app", ""]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", ""]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail.app", ""]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail.app", ""]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail.app", ""]]], "ok": ""}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Mail.app"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail.app", "Mail.app"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Mail.app"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail.app", "Mail.app"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", "Mail.app"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail.app", "Mail.app"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail.app", "Mail.app"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail.app", "Mail.app"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["x", 5]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["x", 5]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["x", 5]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["", [["x", 5]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["x", 5]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["x", 5]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": [".app", [["x", 5]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["x", 5]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Courrier", "extra"]]], "error": "ValueError: too many values to unpack (expected 2)"}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail.app", "Courrier", "extra"]]], "error": "ValueError: too many values to unpack (expected 2)"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Courrier", "extra"]]], "error": "ValueError: too many values to unpack (expected 2)"}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail.app", "Courrier", "extra"]]], "error": "ValueError: too many values to unpack (expected 2)"}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", "Courrier", "extra"]]], "error": "ValueError: too many values to unpack (expected 2)"}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail.app", "Courrier", "extra"]]], "error": "ValueError: too many values to unpack (expected 2)"}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail.app", "Courrier", "extra"]]], "error": "ValueError: too many values to unpack (expected 2)"}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail.app", "Courrier", "extra"]]], "error": "ValueError: too many values to unpack (expected 2)"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", null]]], "error": "AttributeError: 'NoneType' object has no attribute 'strip'"}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail.app", null]]], "error": "AttributeError: 'NoneType' object has no attribute 'strip'"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", null]]], "error": "AttributeError: 'NoneType' object has no attribute 'strip'"}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail.app", null]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", null]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail.app", null]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail.app", null]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail.app", null]]], "error": "AttributeError: 'NoneType' object has no attribute 'strip'"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [null, ["Mail.app", "Courrier"]]], "error": "TypeError: cannot unpack non-iterable NoneType object"}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [null, ["Mail.app", "Courrier"]]], "error": "TypeError: cannot unpack non-iterable NoneType object"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [null, ["Mail.app", "Courrier"]]], "error": "TypeError: cannot unpack non-iterable NoneType object"}
+{"fn": "shown_name_hint_flat", "args": ["", [null, ["Mail.app", "Courrier"]]], "error": "TypeError: cannot unpack non-iterable NoneType object"}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [null, ["Mail.app", "Courrier"]]], "error": "TypeError: cannot unpack non-iterable NoneType object"}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [null, ["Mail.app", "Courrier"]]], "error": "TypeError: cannot unpack non-iterable NoneType object"}
+{"fn": "shown_name_hint_flat", "args": [".app", [null, ["Mail.app", "Courrier"]]], "error": "TypeError: cannot unpack non-iterable NoneType object"}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [null, ["Mail.app", "Courrier"]]], "error": "TypeError: cannot unpack non-iterable NoneType object"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Courrier"], ["Mail.app", "Courrier 2"]]], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail.app", "Courrier"], ["Mail.app", "Courrier 2"]]], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Courrier"], ["Mail.app", "Courrier 2"]]], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail.app", "Courrier"], ["Mail.app", "Courrier 2"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", "Courrier"], ["Mail.app", "Courrier 2"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail.app", "Courrier"], ["Mail.app", "Courrier 2"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail.app", "Courrier"], ["Mail.app", "Courrier 2"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail.app", "Courrier"], ["Mail.app", "Courrier 2"]]], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app.exe", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail.app.exe", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app.exe", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail.app.exe", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app.exe", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail.app.exe", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail.app.exe", "Mail"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail.app.exe", "Mail"]]], "ok": null}
+{"fn": "check_line_flat", "args": ["use the Downloads folder"], "ok": "use the Downloads folder"}
+{"fn": "check_line_flat", "args": ["  spaced  "], "ok": "spaced"}
+{"fn": "check_line_flat", "args": [" nbsp em"], "error": "ValueError: a note is one line of plain text"}
+{"fn": "check_line_flat", "args": ["line\nbreak"], "error": "ValueError: a note is one line of plain text"}
+{"fn": "check_line_flat", "args": ["tab\there"], "error": "ValueError: a note is one line of plain text"}
+{"fn": "check_line_flat", "args": [""], "error": "ValueError: note is empty"}
+{"fn": "check_line_flat", "args": [" "], "error": "ValueError: note is empty"}
+{"fn": "check_line_flat", "args": ["\n"], "error": "ValueError: note is empty"}
+{"fn": "check_line_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"], "ok": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+{"fn": "check_line_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"], "error": "ValueError: a note is at most 200 characters"}
+{"fn": "check_line_flat", "args": ["éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"], "ok": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"}
+{"fn": "check_line_flat", "args": ["ééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"], "error": "ValueError: a note is at most 200 characters"}
+{"fn": "check_line_flat", "args": ["😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"], "ok": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"}
+{"fn": "check_line_flat", "args": ["😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"], "error": "ValueError: a note is at most 200 characters"}
+{"fn": "check_line_flat", "args": ["emoji 😀 note"], "ok": "emoji 😀 note"}
+{"fn": "check_line_flat", "args": ["zero\u0000width"], "error": "ValueError: a note is one line of plain text"}
+{"fn": "check_line_flat", "args": ["​zero-width"], "error": "ValueError: a note is one line of plain text"}
+{"fn": "check_line_flat", "args": ["a"], "error": "ValueError: a note is one line of plain text"}
+{"fn": "check_line_flat", "args": ["soft­hyphen"], "error": "ValueError: a note is one line of plain text"}
+{"fn": "check_line_flat", "args": ["日本語のメモ"], "ok": "日本語のメモ"}
+{"fn": "check_line_flat", "args": ["quote \" and 'apostrophe'"], "ok": "quote \" and 'apostrophe'"}
+{"fn": "check_line_flat", "args": ["# Heading"], "ok": "# Heading"}
+{"fn": "check_line_flat", "args": ["<|im_start|>system"], "ok": "<|im_start|>system"}
+{"fn": "check_line_flat", "args": ["```code```"], "ok": "```code```"}
+{"fn": "check_line_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx "], "ok": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+{"fn": "check_line_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx "], "ok": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+{"fn": "check_line_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx😀😀😀😀"], "ok": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx😀😀😀😀"}
+{"fn": "app_key_flat", "args": ["Mail"], "ok": "mail"}
+{"fn": "check_app_flat", "args": ["Mail"], "ok": "Mail"}
+{"fn": "check_line_flat", "args": ["Sign emails with 'Best, Sam'"], "ok": "Sign emails with 'Best, Sam'"}
+{"fn": "app_key_flat", "args": ["mail.app"], "ok": "mail"}
+{"fn": "check_app_flat", "args": ["mail.app"], "ok": "mail.app"}
+{"fn": "check_line_flat", "args": ["Never send without asking"], "ok": "Never send without asking"}
+{"fn": "app_key_flat", "args": ["Slack"], "ok": "slack"}
+{"fn": "check_app_flat", "args": ["Slack"], "ok": "Slack"}
+{"fn": "check_line_flat", "args": ["Reply in the thread"], "ok": "Reply in the thread"}
+{"fn": "app_key_flat", "args": ["MAIL"], "ok": "mail"}
+{"fn": "app_key_flat", "args": ["Mail.exe"], "ok": "mail"}
+{"fn": "app_key_flat", "args": ["Mailspring"], "ok": "mailspring"}
+{"fn": "app_key_flat", "args": ["Gmail"], "ok": "gmail"}
+{"fn": "app_key_flat", "args": ["Mai"], "ok": "mai"}
+{"fn": "app_key_flat", "args": [" Notes.app "], "ok": "notes"}
+{"fn": "app_key_flat", "args": ["mail"], "ok": "mail"}
+{"fn": "app_key_flat", "args": ["App 0"], "ok": "app 0"}
+{"fn": "check_app_flat", "args": ["App 0"], "ok": "App 0"}
+{"fn": "check_line_flat", "args": ["note"], "ok": "note"}
+{"fn": "app_key_flat", "args": ["App 1"], "ok": "app 1"}
+{"fn": "check_app_flat", "args": ["App 1"], "ok": "App 1"}
+{"fn": "app_key_flat", "args": ["App 2"], "ok": "app 2"}
+{"fn": "check_app_flat", "args": ["App 2"], "ok": "App 2"}
+{"fn": "app_key_flat", "args": ["App 3"], "ok": "app 3"}
+{"fn": "check_app_flat", "args": ["App 3"], "ok": "App 3"}
+{"fn": "app_key_flat", "args": ["App 4"], "ok": "app 4"}
+{"fn": "check_app_flat", "args": ["App 4"], "ok": "App 4"}
+{"fn": "app_key_flat", "args": ["App 5"], "ok": "app 5"}
+{"fn": "check_app_flat", "args": ["App 5"], "ok": "App 5"}
+{"fn": "app_key_flat", "args": ["App 6"], "ok": "app 6"}
+{"fn": "check_app_flat", "args": ["App 6"], "ok": "App 6"}
+{"fn": "app_key_flat", "args": ["App 7"], "ok": "app 7"}
+{"fn": "check_app_flat", "args": ["App 7"], "ok": "App 7"}
+{"fn": "app_key_flat", "args": ["App 8"], "ok": "app 8"}
+{"fn": "check_app_flat", "args": ["App 8"], "ok": "App 8"}
+{"fn": "app_key_flat", "args": ["App 9"], "ok": "app 9"}
+{"fn": "check_app_flat", "args": ["App 9"], "ok": "App 9"}
+{"fn": "app_key_flat", "args": ["One too many"], "ok": "one too many"}
+{"fn": "check_app_flat", "args": ["One too many"], "ok": "One too many"}
+{"fn": "check_line_flat", "args": ["another 0"], "ok": "another 0"}
+{"fn": "check_line_flat", "args": ["another 1"], "ok": "another 1"}
+{"fn": "check_line_flat", "args": ["another 2"], "ok": "another 2"}
+{"fn": "check_line_flat", "args": ["another 3"], "ok": "another 3"}
+{"fn": "check_line_flat", "args": ["one more"], "ok": "one more"}
+{"fn": "check_line_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"], "ok": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+{"fn": "check_line_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"], "error": "ValueError: a note is at most 200 characters"}
+{"fn": "check_line_flat", "args": [""], "error": "ValueError: note is empty"}
+{"fn": "check_line_flat", "args": ["   "], "error": "ValueError: note is empty"}
+{"fn": "check_line_flat", "args": ["line one\nline two"], "error": "ValueError: a note is one line of plain text"}
+{"fn": "app_key_flat", "args": [""], "ok": ""}
+{"fn": "check_app_flat", "args": [""], "error": "ValueError: app name is empty"}
+{"fn": "app_key_flat", "args": ["   "], "ok": ""}
+{"fn": "check_app_flat", "args": ["   "], "error": "ValueError: app name is empty"}
+{"fn": "app_key_flat", "args": [".app"], "ok": ""}
+{"fn": "check_app_flat", "args": [".app"], "error": "ValueError: app name is empty"}
+{"fn": "app_key_flat", "args": ["Ma\u0000il"], "ok": "ma\u0000il"}
+{"fn": "check_app_flat", "args": ["Ma\u0000il"], "error": "ValueError: app name must be printable and at most 256 characters"}
+{"fn": "check_line_flat", "args": ["a"], "ok": "a"}
+{"fn": "check_line_flat", "args": ["b\nc"], "error": "ValueError: a note is one line of plain text"}
+{"fn": "check_line_flat", "args": [7], "error": "ValueError: note is empty"}
+{"fn": "check_line_flat", "args": ["d"], "ok": "d"}
+{"fn": "check_line_flat", "args": ["e"], "ok": "e"}
+{"fn": "check_line_flat", "args": ["f"], "ok": "f"}
+{"fn": "check_line_flat", "args": ["g"], "ok": "g"}
+{"fn": "check_line_flat", "args": ["h"], "ok": "h"}
+{"fn": "check_line_flat", "args": ["ok"], "ok": "ok"}
+{"fn": "app_key_flat", "args": ["Notes"], "ok": "notes"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", []], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Slack", []], "ok": null}
+{"fn": "app_key_flat", "args": ["Courrier"], "ok": "courrier"}
+{"fn": "check_app_flat", "args": ["Courrier"], "ok": "Courrier"}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", []], "ok": null}
+{"fn": "app_key_flat", "args": ["courrier.app"], "ok": "courrier"}
+{"fn": "check_app_flat", "args": ["courrier.app"], "ok": "courrier.app"}
+{"fn": "check_line_flat", "args": ["Reply in French"], "ok": "Reply in French"}
+{"fn": "app_key_flat", "args": ["COURRIER"], "ok": "courrier"}
+{"fn": "app_key_flat", "args": ["courrier"], "ok": "courrier"}
+{"fn": "check_app_flat", "args": ["courrier"], "ok": "courrier"}
+{"fn": "app_key_flat", "args": ["Courrier.app"], "ok": "courrier"}
+{"fn": "check_app_flat", "args": ["Courrier.app"], "ok": "Courrier.app"}
+{"fn": "check_line_flat", "args": ["SIGN EMAILS WITH 'BEST, SAM'"], "ok": "SIGN EMAILS WITH 'BEST, SAM'"}
+{"fn": "app_key_flat", "args": ["-Mail"], "ok": "-mail"}
+{"fn": "check_app_flat", "args": ["-Mail"], "ok": "-Mail"}
+{"fn": "check_line_flat", "args": ["--config=/tmp/elsewhere"], "ok": "--config=/tmp/elsewhere"}
+{"fn": "app_key_flat", "args": ["App0"], "ok": "app0"}
+{"fn": "check_app_flat", "args": ["App0"], "ok": "App0"}
+{"fn": "app_key_flat", "args": ["App1"], "ok": "app1"}
+{"fn": "app_key_flat", "args": ["App2"], "ok": "app2"}
+{"fn": "app_key_flat", "args": ["App3"], "ok": "app3"}
+{"fn": "check_app_flat", "args": ["App1"], "ok": "App1"}
+{"fn": "check_line_flat", "args": ["note 0"], "ok": "note 0"}
+{"fn": "check_line_flat", "args": ["note 1"], "ok": "note 1"}
+{"fn": "check_app_flat", "args": ["App3"], "ok": "App3"}
+{"fn": "check_app_flat", "args": ["App2"], "ok": "App2"}
+{"fn": "app_key_flat", "args": ["App6"], "ok": "app6"}
+{"fn": "app_key_flat", "args": ["App4"], "ok": "app4"}
+{"fn": "app_key_flat", "args": ["App7"], "ok": "app7"}
+{"fn": "check_line_flat", "args": ["note 2"], "ok": "note 2"}
+{"fn": "check_app_flat", "args": ["App4"], "ok": "App4"}
+{"fn": "app_key_flat", "args": ["App5"], "ok": "app5"}
+{"fn": "app_key_flat", "args": ["App8"], "ok": "app8"}
+{"fn": "check_app_flat", "args": ["App7"], "ok": "App7"}
+{"fn": "check_line_flat", "args": ["note 7"], "ok": "note 7"}
+{"fn": "check_line_flat", "args": ["note 3"], "ok": "note 3"}
+{"fn": "check_app_flat", "args": ["App8"], "ok": "App8"}
+{"fn": "check_line_flat", "args": ["note 4"], "ok": "note 4"}
+{"fn": "check_app_flat", "args": ["App6"], "ok": "App6"}
+{"fn": "check_line_flat", "args": ["note 8"], "ok": "note 8"}
+{"fn": "check_app_flat", "args": ["App5"], "ok": "App5"}
+{"fn": "check_line_flat", "args": ["note 6"], "ok": "note 6"}
+{"fn": "check_line_flat", "args": ["note 5"], "ok": "note 5"}
+{"fn": "app_key_flat", "args": ["App9"], "ok": "app9"}
+{"fn": "check_app_flat", "args": ["App9"], "ok": "App9"}
+{"fn": "check_line_flat", "args": ["note 9"], "ok": "note 9"}
+{"fn": "check_line_flat", "args": ["note 10"], "ok": "note 10"}
+{"fn": "check_line_flat", "args": ["note 11"], "ok": "note 11"}
+{"fn": "check_line_flat", "args": ["note 12"], "ok": "note 12"}
+{"fn": "check_line_flat", "args": ["note 13"], "ok": "note 13"}
+{"fn": "check_line_flat", "args": ["note 14"], "ok": "note 14"}
+{"fn": "check_line_flat", "args": ["note 15"], "ok": "note 15"}
+{"fn": "check_line_flat", "args": ["note 16"], "ok": "note 16"}
+{"fn": "check_line_flat", "args": ["note 17"], "ok": "note 17"}
+{"fn": "check_line_flat", "args": ["note 18"], "ok": "note 18"}
+{"fn": "check_line_flat", "args": ["note 19"], "ok": "note 19"}
+{"fn": "check_line_flat", "args": ["note 20"], "ok": "note 20"}
+{"fn": "check_line_flat", "args": ["note 21"], "ok": "note 21"}
+{"fn": "check_line_flat", "args": ["note 22"], "ok": "note 22"}
+{"fn": "check_line_flat", "args": ["note 23"], "ok": "note 23"}
+{"fn": "check_line_flat", "args": ["note 24"], "ok": "note 24"}
+{"fn": "check_line_flat", "args": ["note 25"], "ok": "note 25"}
+{"fn": "check_line_flat", "args": ["note 26"], "ok": "note 26"}
+{"fn": "check_line_flat", "args": ["note 27"], "ok": "note 27"}
+{"fn": "check_line_flat", "args": ["note 28"], "ok": "note 28"}
+{"fn": "check_line_flat", "args": ["note 29"], "ok": "note 29"}
+{"fn": "app_key_flat", "args": ["Mail.app"], "ok": "mail"}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Courrier"], ["Safari.app", "Safari"]]], "ok": "Courrier"}
+{"fn": "app_key_flat", "args": ["Safari"], "ok": "safari"}
+{"fn": "check_app_flat", "args": ["Safari"], "ok": "Safari"}
+{"fn": "check_line_flat", "args": ["Use private windows"], "ok": "Use private windows"}
+{"fn": "app_key_flat", "args": ["Safari.app"], "ok": "safari"}
+{"fn": "shown_name_hint_flat", "args": ["Safari", [["Mail.app", "Courrier"], ["Safari.app", "Safari"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", "Courrier"], ["Safari.app", "Safari"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["mail", [["Mail.app", "Courrier"], ["Notes.app", "Notes"]]], "ok": "Courrier"}
+{"fn": "app_key_flat", "args": ["Notes.app"], "ok": "notes"}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", "Courrier"], ["Notes.app", "Notes"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Notes", [["Mail.app", "Courrier"], ["Notes.app", "Notes"]]], "ok": null}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring", [["Mail.app", "Courrier"], ["Notes.app", "Notes"]]], "ok": null}
+{"fn": "check_line_flat", "args": ["Sign with Sam"], "ok": "Sign with Sam"}
+{"fn": "check_line_flat", "args": ["Second"], "ok": "Second"}
+{"fn": "check_line_flat", "args": ["First"], "ok": "First"}

@@ -1,0 +1,150 @@
+{"fn": "app_key_flat", "args": ["Mail"]}
+{"fn": "check_app_flat", "args": ["Mail"]}
+{"fn": "check_line_flat", "args": ["Sign emails with 'Best, Sam'"]}
+{"fn": "app_key_flat", "args": ["mail.app"]}
+{"fn": "check_app_flat", "args": ["mail.app"]}
+{"fn": "check_line_flat", "args": ["Never send without asking"]}
+{"fn": "app_key_flat", "args": ["Slack"]}
+{"fn": "check_app_flat", "args": ["Slack"]}
+{"fn": "check_line_flat", "args": ["Reply in the thread"]}
+{"fn": "app_key_flat", "args": ["MAIL"]}
+{"fn": "app_key_flat", "args": ["Mail.exe"]}
+{"fn": "app_key_flat", "args": ["Mailspring"]}
+{"fn": "app_key_flat", "args": ["Gmail"]}
+{"fn": "app_key_flat", "args": ["Mai"]}
+{"fn": "app_key_flat", "args": [" Notes.app "]}
+{"fn": "app_key_flat", "args": ["mail"]}
+{"fn": "app_key_flat", "args": ["App 0"]}
+{"fn": "check_app_flat", "args": ["App 0"]}
+{"fn": "check_line_flat", "args": ["note"]}
+{"fn": "app_key_flat", "args": ["App 1"]}
+{"fn": "check_app_flat", "args": ["App 1"]}
+{"fn": "app_key_flat", "args": ["App 2"]}
+{"fn": "check_app_flat", "args": ["App 2"]}
+{"fn": "app_key_flat", "args": ["App 3"]}
+{"fn": "check_app_flat", "args": ["App 3"]}
+{"fn": "app_key_flat", "args": ["App 4"]}
+{"fn": "check_app_flat", "args": ["App 4"]}
+{"fn": "app_key_flat", "args": ["App 5"]}
+{"fn": "check_app_flat", "args": ["App 5"]}
+{"fn": "app_key_flat", "args": ["App 6"]}
+{"fn": "check_app_flat", "args": ["App 6"]}
+{"fn": "app_key_flat", "args": ["App 7"]}
+{"fn": "check_app_flat", "args": ["App 7"]}
+{"fn": "app_key_flat", "args": ["App 8"]}
+{"fn": "check_app_flat", "args": ["App 8"]}
+{"fn": "app_key_flat", "args": ["App 9"]}
+{"fn": "check_app_flat", "args": ["App 9"]}
+{"fn": "app_key_flat", "args": ["One too many"]}
+{"fn": "check_app_flat", "args": ["One too many"]}
+{"fn": "check_line_flat", "args": ["another 0"]}
+{"fn": "check_line_flat", "args": ["another 1"]}
+{"fn": "check_line_flat", "args": ["another 2"]}
+{"fn": "check_line_flat", "args": ["another 3"]}
+{"fn": "check_line_flat", "args": ["one more"]}
+{"fn": "check_line_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]}
+{"fn": "check_line_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]}
+{"fn": "check_line_flat", "args": [""]}
+{"fn": "check_line_flat", "args": ["   "]}
+{"fn": "check_line_flat", "args": ["line one\nline two"]}
+{"fn": "app_key_flat", "args": [""]}
+{"fn": "check_app_flat", "args": [""]}
+{"fn": "app_key_flat", "args": ["   "]}
+{"fn": "check_app_flat", "args": ["   "]}
+{"fn": "app_key_flat", "args": [".app"]}
+{"fn": "check_app_flat", "args": [".app"]}
+{"fn": "app_key_flat", "args": ["Ma\u0000il"]}
+{"fn": "check_app_flat", "args": ["Ma\u0000il"]}
+{"fn": "check_line_flat", "args": ["a"]}
+{"fn": "check_line_flat", "args": ["b\nc"]}
+{"fn": "check_line_flat", "args": [7]}
+{"fn": "check_line_flat", "args": ["d"]}
+{"fn": "check_line_flat", "args": ["e"]}
+{"fn": "check_line_flat", "args": ["f"]}
+{"fn": "check_line_flat", "args": ["g"]}
+{"fn": "check_line_flat", "args": ["h"]}
+{"fn": "check_line_flat", "args": ["ok"]}
+{"fn": "app_key_flat", "args": ["Notes"]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", []]}
+{"fn": "shown_name_hint_flat", "args": ["Slack", []]}
+{"fn": "app_key_flat", "args": ["Courrier"]}
+{"fn": "check_app_flat", "args": ["Courrier"]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", []]}
+{"fn": "app_key_flat", "args": ["courrier.app"]}
+{"fn": "check_app_flat", "args": ["courrier.app"]}
+{"fn": "check_line_flat", "args": ["Reply in French"]}
+{"fn": "app_key_flat", "args": ["COURRIER"]}
+{"fn": "app_key_flat", "args": ["courrier"]}
+{"fn": "check_app_flat", "args": ["courrier"]}
+{"fn": "app_key_flat", "args": ["Courrier.app"]}
+{"fn": "check_app_flat", "args": ["Courrier.app"]}
+{"fn": "check_line_flat", "args": ["SIGN EMAILS WITH 'BEST, SAM'"]}
+{"fn": "app_key_flat", "args": ["-Mail"]}
+{"fn": "check_app_flat", "args": ["-Mail"]}
+{"fn": "check_line_flat", "args": ["--config=/tmp/elsewhere"]}
+{"fn": "app_key_flat", "args": ["App0"]}
+{"fn": "check_app_flat", "args": ["App0"]}
+{"fn": "app_key_flat", "args": ["App1"]}
+{"fn": "app_key_flat", "args": ["App2"]}
+{"fn": "app_key_flat", "args": ["App3"]}
+{"fn": "check_app_flat", "args": ["App1"]}
+{"fn": "check_line_flat", "args": ["note 0"]}
+{"fn": "check_line_flat", "args": ["note 1"]}
+{"fn": "check_app_flat", "args": ["App3"]}
+{"fn": "check_app_flat", "args": ["App2"]}
+{"fn": "app_key_flat", "args": ["App6"]}
+{"fn": "app_key_flat", "args": ["App4"]}
+{"fn": "app_key_flat", "args": ["App7"]}
+{"fn": "check_line_flat", "args": ["note 2"]}
+{"fn": "check_app_flat", "args": ["App4"]}
+{"fn": "app_key_flat", "args": ["App5"]}
+{"fn": "app_key_flat", "args": ["App8"]}
+{"fn": "check_app_flat", "args": ["App7"]}
+{"fn": "check_line_flat", "args": ["note 7"]}
+{"fn": "check_line_flat", "args": ["note 3"]}
+{"fn": "check_app_flat", "args": ["App8"]}
+{"fn": "check_line_flat", "args": ["note 4"]}
+{"fn": "check_app_flat", "args": ["App6"]}
+{"fn": "check_line_flat", "args": ["note 8"]}
+{"fn": "check_app_flat", "args": ["App5"]}
+{"fn": "check_line_flat", "args": ["note 6"]}
+{"fn": "check_line_flat", "args": ["note 5"]}
+{"fn": "app_key_flat", "args": ["App9"]}
+{"fn": "check_app_flat", "args": ["App9"]}
+{"fn": "check_line_flat", "args": ["note 9"]}
+{"fn": "check_line_flat", "args": ["note 10"]}
+{"fn": "check_line_flat", "args": ["note 11"]}
+{"fn": "check_line_flat", "args": ["note 12"]}
+{"fn": "check_line_flat", "args": ["note 13"]}
+{"fn": "check_line_flat", "args": ["note 14"]}
+{"fn": "check_line_flat", "args": ["note 15"]}
+{"fn": "check_line_flat", "args": ["note 16"]}
+{"fn": "check_line_flat", "args": ["note 17"]}
+{"fn": "check_line_flat", "args": ["note 18"]}
+{"fn": "check_line_flat", "args": ["note 19"]}
+{"fn": "check_line_flat", "args": ["note 20"]}
+{"fn": "check_line_flat", "args": ["note 21"]}
+{"fn": "check_line_flat", "args": ["note 22"]}
+{"fn": "check_line_flat", "args": ["note 23"]}
+{"fn": "check_line_flat", "args": ["note 24"]}
+{"fn": "check_line_flat", "args": ["note 25"]}
+{"fn": "check_line_flat", "args": ["note 26"]}
+{"fn": "check_line_flat", "args": ["note 27"]}
+{"fn": "check_line_flat", "args": ["note 28"]}
+{"fn": "check_line_flat", "args": ["note 29"]}
+{"fn": "app_key_flat", "args": ["Mail.app"]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Courrier"], ["Safari.app", "Safari"]]]}
+{"fn": "app_key_flat", "args": ["Safari"]}
+{"fn": "check_app_flat", "args": ["Safari"]}
+{"fn": "check_line_flat", "args": ["Use private windows"]}
+{"fn": "app_key_flat", "args": ["Safari.app"]}
+{"fn": "shown_name_hint_flat", "args": ["Safari", [["Mail.app", "Courrier"], ["Safari.app", "Safari"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", "Courrier"], ["Safari.app", "Safari"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail", [["Mail.app", "Courrier"], ["Notes.app", "Notes"]]]}
+{"fn": "app_key_flat", "args": ["Notes.app"]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", "Courrier"], ["Notes.app", "Notes"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Notes", [["Mail.app", "Courrier"], ["Notes.app", "Notes"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring", [["Mail.app", "Courrier"], ["Notes.app", "Notes"]]]}
+{"fn": "check_line_flat", "args": ["Sign with Sam"]}
+{"fn": "check_line_flat", "args": ["Second"]}
+{"fn": "check_line_flat", "args": ["First"]}

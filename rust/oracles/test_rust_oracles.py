@@ -565,3 +565,53 @@ def test_questions_hook_agrees_with_the_live_module() -> None:
         env={**os.environ, "PYTHONPATH": f"{ROOT / 'rust/oracles'}:{ROOT / 'rust/oracles/tools'}"},
     )
     assert result.returncode == 0, result.stdout[-2000:] + result.stderr[-2000:]
+
+
+def test_app_notes_oracle_is_the_live_module() -> None:
+    """`app_notes_source.py` is `src/freefall/app_notes.py` byte for byte; the flat checks agree
+    with the live ones, `AppNotesError`'s message included."""
+    import importlib
+
+    import freefall.app_notes as live
+
+    assert (ROOT / "rust/oracles/app_notes/app_notes_source.py").read_bytes() == (ROOT / "src/freefall/app_notes.py").read_bytes()
+    sys.path.insert(0, str(ROOT / "rust/oracles"))
+    oracle = importlib.import_module("app_notes.app_notes")
+    for name in ("Mail", "mail.app", " Mail.EXE ", "Mailspring", "İstanbul", "Mail.app.exe"):
+        assert oracle.app_key_flat(name) == live.app_key(name)
+    assert oracle.shown_name_hint_flat("Mail", [["Mail.app", "Courrier"]]) == live.shown_name_hint("Mail", [("Mail.app", "Courrier")]) == "Courrier"
+    assert oracle.shown_name_hint_flat("Mail", [["Mail.app", "mail"]]) is None
+    for name in ("Mail", "x" * 256, "x" * 257, "a\nb", ""):
+        try:
+            got = oracle.check_app_flat(name)
+        except ValueError as flat_exc:
+            try:
+                live._check_app(name)
+            except live.AppNotesError as exc:
+                assert str(flat_exc) == str(exc)
+            else:
+                raise AssertionError(f"live returned where the oracle raises: {flat_exc}")
+        else:
+            assert got == live._check_app(name)
+    for line in ("note", "x" * 200, "x" * 201, "a\u00adb"):
+        try:
+            got = oracle.check_line_flat(line)
+        except ValueError as flat_exc:
+            try:
+                live._check_line(line)
+            except live.AppNotesError as exc:
+                assert str(flat_exc) == str(exc)
+        else:
+            assert got == live._check_line(line)
+
+
+def test_app_notes_hook_agrees_with_the_live_module() -> None:
+    """Upstream's app-notes tests run green through `app_notes_oracle_hook`."""
+    result = subprocess_run(
+        [sys.executable, "-m", "pytest", "tests/test_app_notes.py", "-p", "app_notes_oracle_hook", "-q", "-p", "no:cacheprovider"],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        env={**os.environ, "PYTHONPATH": f"{ROOT / 'rust/oracles'}:{ROOT / 'rust/oracles/tools'}"},
+    )
+    assert result.returncode == 0, result.stdout[-2000:] + result.stderr[-2000:]

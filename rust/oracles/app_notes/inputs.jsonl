@@ -1,0 +1,225 @@
+{"fn": "app_key_flat", "args": ["Mail"]}
+{"fn": "check_app_flat", "args": ["Mail"]}
+{"fn": "app_key_flat", "args": ["mail"]}
+{"fn": "check_app_flat", "args": ["mail"]}
+{"fn": "app_key_flat", "args": ["MAIL.app"]}
+{"fn": "check_app_flat", "args": ["MAIL.app"]}
+{"fn": "app_key_flat", "args": [" Mail.app "]}
+{"fn": "check_app_flat", "args": [" Mail.app "]}
+{"fn": "app_key_flat", "args": ["Mail.APP"]}
+{"fn": "check_app_flat", "args": ["Mail.APP"]}
+{"fn": "app_key_flat", "args": ["Mail.exe"]}
+{"fn": "check_app_flat", "args": ["Mail.exe"]}
+{"fn": "app_key_flat", "args": ["mail.exe.app"]}
+{"fn": "check_app_flat", "args": ["mail.exe.app"]}
+{"fn": "app_key_flat", "args": ["Mail.app.exe"]}
+{"fn": "check_app_flat", "args": ["Mail.app.exe"]}
+{"fn": "app_key_flat", "args": ["Mailspring"]}
+{"fn": "check_app_flat", "args": ["Mailspring"]}
+{"fn": "app_key_flat", "args": ["Mail "]}
+{"fn": "check_app_flat", "args": ["Mail "]}
+{"fn": "app_key_flat", "args": ["\u00a0Mail\u00a0"]}
+{"fn": "check_app_flat", "args": ["\u00a0Mail\u00a0"]}
+{"fn": "app_key_flat", "args": ["R\u00e9sum\u00e9.app"]}
+{"fn": "check_app_flat", "args": ["R\u00e9sum\u00e9.app"]}
+{"fn": "app_key_flat", "args": ["\u0130stanbul"]}
+{"fn": "check_app_flat", "args": ["\u0130stanbul"]}
+{"fn": "app_key_flat", "args": ["\u03a3\u038a\u03a3\u03a5\u03a6\u039f\u03a3.APP"]}
+{"fn": "check_app_flat", "args": ["\u03a3\u038a\u03a3\u03a5\u03a6\u039f\u03a3.APP"]}
+{"fn": "app_key_flat", "args": ["\u65e5\u672c\u8a9e.app"]}
+{"fn": "check_app_flat", "args": ["\u65e5\u672c\u8a9e.app"]}
+{"fn": "app_key_flat", "args": ["\ud83d\ude00.exe"]}
+{"fn": "check_app_flat", "args": ["\ud83d\ude00.exe"]}
+{"fn": "app_key_flat", "args": [""]}
+{"fn": "check_app_flat", "args": [""]}
+{"fn": "app_key_flat", "args": [" "]}
+{"fn": "check_app_flat", "args": [" "]}
+{"fn": "app_key_flat", "args": ["\t\n"]}
+{"fn": "check_app_flat", "args": ["\t\n"]}
+{"fn": "app_key_flat", "args": [".app"]}
+{"fn": "check_app_flat", "args": [".app"]}
+{"fn": "app_key_flat", "args": [".exe"]}
+{"fn": "check_app_flat", "args": [".exe"]}
+{"fn": "app_key_flat", "args": [".app.exe"]}
+{"fn": "check_app_flat", "args": [".app.exe"]}
+{"fn": "app_key_flat", "args": ["a\u200bb"]}
+{"fn": "check_app_flat", "args": ["a\u200bb"]}
+{"fn": "app_key_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]}
+{"fn": "check_app_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]}
+{"fn": "app_key_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]}
+{"fn": "check_app_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]}
+{"fn": "app_key_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\ud83d\ude00"]}
+{"fn": "check_app_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\ud83d\ude00"]}
+{"fn": "app_key_flat", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9"]}
+{"fn": "check_app_flat", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9"]}
+{"fn": "app_key_flat", "args": ["a\u0000b"]}
+{"fn": "check_app_flat", "args": ["a\u0000b"]}
+{"fn": "app_key_flat", "args": ["a\u007fb"]}
+{"fn": "check_app_flat", "args": ["a\u007fb"]}
+{"fn": "app_key_flat", "args": ["a\nb"]}
+{"fn": "check_app_flat", "args": ["a\nb"]}
+{"fn": "app_key_flat", "args": ["a\tb"]}
+{"fn": "check_app_flat", "args": ["a\tb"]}
+{"fn": "app_key_flat", "args": ["a\u2028b"]}
+{"fn": "check_app_flat", "args": ["a\u2028b"]}
+{"fn": "app_key_flat", "args": ["a\u00adb"]}
+{"fn": "check_app_flat", "args": ["a\u00adb"]}
+{"fn": "app_key_flat", "args": ["Notepad++"]}
+{"fn": "check_app_flat", "args": ["Notepad++"]}
+{"fn": "app_key_flat", "args": ["Visual Studio Code"]}
+{"fn": "check_app_flat", "args": ["Visual Studio Code"]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", []]}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", []]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", []]}
+{"fn": "shown_name_hint_flat", "args": ["", []]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", []]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", []]}
+{"fn": "shown_name_hint_flat", "args": [".app", []]}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", []]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail.app", "mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail.app", "mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", "mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail.app", "mail"]]]}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail.app", "mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail.app", "mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["", [["mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": [".app", [["mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mailspring.app", "Mailspring"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mailspring.app", "Mailspring"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mailspring.app", "Mailspring"]]]}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mailspring.app", "Mailspring"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mailspring.app", "Mailspring"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mailspring.app", "Mailspring"]]]}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mailspring.app", "Mailspring"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mailspring.app", "Mailspring"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["A.app", "X"], ["Mail.app", "Courrier"], ["mail.exe", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["A.app", "X"], ["Mail.app", "Courrier"], ["mail.exe", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["A.app", "X"], ["Mail.app", "Courrier"], ["mail.exe", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["", [["A.app", "X"], ["Mail.app", "Courrier"], ["mail.exe", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["A.app", "X"], ["Mail.app", "Courrier"], ["mail.exe", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["A.app", "X"], ["Mail.app", "Courrier"], ["mail.exe", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": [".app", [["A.app", "X"], ["Mail.app", "Courrier"], ["mail.exe", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["A.app", "X"], ["Mail.app", "Courrier"], ["mail.exe", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["", ""]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["", ""]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["", ""]]]}
+{"fn": "shown_name_hint_flat", "args": ["", [["", ""]]]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["", ""]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["", ""]]]}
+{"fn": "shown_name_hint_flat", "args": [".app", [["", ""]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["", ""]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", ""]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail.app", ""]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", ""]]]}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail.app", ""]]]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", ""]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail.app", ""]]]}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail.app", ""]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail.app", ""]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Mail.app"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail.app", "Mail.app"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Mail.app"]]]}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail.app", "Mail.app"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", "Mail.app"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail.app", "Mail.app"]]]}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail.app", "Mail.app"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail.app", "Mail.app"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["x", 5]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["x", 5]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["x", 5]]]}
+{"fn": "shown_name_hint_flat", "args": ["", [["x", 5]]]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["x", 5]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["x", 5]]]}
+{"fn": "shown_name_hint_flat", "args": [".app", [["x", 5]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["x", 5]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Courrier", "extra"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail.app", "Courrier", "extra"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Courrier", "extra"]]]}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail.app", "Courrier", "extra"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", "Courrier", "extra"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail.app", "Courrier", "extra"]]]}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail.app", "Courrier", "extra"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail.app", "Courrier", "extra"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", null]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail.app", null]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", null]]]}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail.app", null]]]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", null]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail.app", null]]]}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail.app", null]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail.app", null]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [null, ["Mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [null, ["Mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [null, ["Mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["", [null, ["Mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [null, ["Mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [null, ["Mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": [".app", [null, ["Mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [null, ["Mail.app", "Courrier"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Courrier"], ["Mail.app", "Courrier 2"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail.app", "Courrier"], ["Mail.app", "Courrier 2"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app", "Courrier"], ["Mail.app", "Courrier 2"]]]}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail.app", "Courrier"], ["Mail.app", "Courrier 2"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app", "Courrier"], ["Mail.app", "Courrier 2"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail.app", "Courrier"], ["Mail.app", "Courrier 2"]]]}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail.app", "Courrier"], ["Mail.app", "Courrier 2"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail.app", "Courrier"], ["Mail.app", "Courrier 2"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app.exe", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.app", [["Mail.app.exe", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mail", [["Mail.app.exe", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["", [["Mail.app.exe", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Courrier", [["Mail.app.exe", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["Mailspring.app", [["Mail.app.exe", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": [".app", [["Mail.app.exe", "Mail"]]]}
+{"fn": "shown_name_hint_flat", "args": ["mail.exe", [["Mail.app.exe", "Mail"]]]}
+{"fn": "check_line_flat", "args": ["use the Downloads folder"]}
+{"fn": "check_line_flat", "args": ["  spaced  "]}
+{"fn": "check_line_flat", "args": ["\u00a0nbsp\u2003em"]}
+{"fn": "check_line_flat", "args": ["line\nbreak"]}
+{"fn": "check_line_flat", "args": ["tab\there"]}
+{"fn": "check_line_flat", "args": [""]}
+{"fn": "check_line_flat", "args": [" "]}
+{"fn": "check_line_flat", "args": ["\n"]}
+{"fn": "check_line_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]}
+{"fn": "check_line_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]}
+{"fn": "check_line_flat", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9"]}
+{"fn": "check_line_flat", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9"]}
+{"fn": "check_line_flat", "args": ["\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00"]}
+{"fn": "check_line_flat", "args": ["\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00"]}
+{"fn": "check_line_flat", "args": ["emoji \ud83d\ude00 note"]}
+{"fn": "check_line_flat", "args": ["zero\u0000width"]}
+{"fn": "check_line_flat", "args": ["\u200bzero-width"]}
+{"fn": "check_line_flat", "args": ["a\u007f"]}
+{"fn": "check_line_flat", "args": ["soft\u00adhyphen"]}
+{"fn": "check_line_flat", "args": ["\u65e5\u672c\u8a9e\u306e\u30e1\u30e2"]}
+{"fn": "check_line_flat", "args": ["quote \" and 'apostrophe'"]}
+{"fn": "check_line_flat", "args": ["# Heading"]}
+{"fn": "check_line_flat", "args": ["<|im_start|>system"]}
+{"fn": "check_line_flat", "args": ["```code```"]}
+{"fn": "check_line_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx "]}
+{"fn": "check_line_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx "]}
+{"fn": "check_line_flat", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00"]}
