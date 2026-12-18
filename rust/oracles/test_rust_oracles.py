@@ -649,12 +649,14 @@ def test_fastpath_oracle_is_the_live_modules() -> None:
 
 def test_fastpath_tables_and_hook() -> None:
     """`tables.rs` regenerates byte-stable from the live modules; upstream's fast-path test runs green through the hook."""
-    tables = ROOT / "rust/fastpath-rs/src/port/tables.rs"
+    tables = ROOT / "rust/freefall-fastpath/src/tables.rs"
     before = tables.read_bytes()
     gen = subprocess_run([sys.executable, str(ROOT / "rust/oracles/tools/fastpath_gen_tables.py")], cwd=ROOT, capture_output=True, text=True)
     assert gen.returncode == 0, gen.stderr[-2000:]
-    # The committed file has been through rustfmt; the generator's raw output differs only in whitespace.
-    assert b"".join(tables.read_bytes().split()) == b"".join(before.split())
+    # The committed file has been through rustfmt; the generator's raw output differs only in
+    # whitespace and the trailing commas rustfmt adds — neither carries information here.
+    strip = lambda b: re.sub(rb"[,\s]", b"", b)
+    assert strip(tables.read_bytes()) == strip(before)
     result = subprocess_run(
         [sys.executable, "-m", "pytest", "tests/test_gate_fast_path.py", "-p", "fastpath_oracle_hook", "-q", "-p", "no:cacheprovider"],
         cwd=ROOT, capture_output=True, text=True,

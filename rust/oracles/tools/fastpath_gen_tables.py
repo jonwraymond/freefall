@@ -1,4 +1,4 @@
-"""Write `rust/fastpath-rs/src/port/tables.rs` from the live modules and the
+"""Write `rust/freefall-fastpath/src/tables.rs` from the live modules and the
 source interpreter's Unicode database: the sensitive-field regex source, the
 roles the fast path acts on, the keys an element is named by, the code points of
 category Nd (decimal digits), and the code points whose Unicode name starts with
@@ -18,7 +18,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from freefall import commands  # noqa: E402
 from freefall.safety import gate  # noqa: E402
 
-OUT = ROOT / "rust" / "fastpath-rs" / "src" / "port" / "tables.rs"
+OUT = ROOT / "rust" / "freefall-fastpath" / "src" / "tables.rs"
 
 
 def ranges(points: list[int]) -> list[tuple[int, int]]:

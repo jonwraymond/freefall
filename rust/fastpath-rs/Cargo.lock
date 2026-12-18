@@ -47,9 +47,9 @@ dependencies = [
 name = "fastpath-rs"
 version = "0.1.0"
 dependencies = [
+ "freefall-fastpath",
  "freefall-pycompat",
  "freefall-pytext",
- "freefall-risk",
  "pyo3",
  "serde",
  "serde_json",
@@ -60,6 +60,16 @@ name = "foldhash"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb"
+
+[[package]]
+name = "freefall-fastpath"
+version = "0.1.0"
+dependencies = [
+ "freefall-pycompat",
+ "freefall-pytext",
+ "freefall-risk",
+ "serde_json",
+]
 
 [[package]]
 name = "freefall-pycompat"

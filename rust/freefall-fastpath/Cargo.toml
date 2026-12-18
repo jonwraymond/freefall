@@ -1,0 +1,14 @@
+[package]
+name = "freefall-fastpath"
+version = "0.1.0"
+edition = "2024"
+description = "freefall's gate fast path (fast_name_ok, SENSITIVE_FIELD, fast_field, the element name helpers), shared by the fast-path port and the routine planner"
+publish = false
+
+[lib]
+
+[dependencies]
+freefall-risk = { path = "../freefall-risk" }
+freefall-pycompat = { path = "../../clients/brain/pycompat" }
+freefall-pytext = { path = "../pytext" }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
