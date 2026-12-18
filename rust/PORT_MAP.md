@@ -39,13 +39,14 @@ predicates, full case folding, the Mn category (`rust/oracles/tools/*gen*.py`).
 | `rust/links-rs` (port in `rust/freefall-links`) | `open_links.py`, `tlds.py` — what "open Safari" may open | 3,334 (3334/3334) | 0.0x on the re-export; port 1.3x | `61d3981`; library + verbatim oracle `1ad8464` |
 | `rust/redact-rs` | `redact.py` — scrubbing credentials before text is shown or logged | 25,712 (25712/25712) | 1.1x | `cc5986b`, oracle `3f299a3` |
 | `rust/stream-guard-rs` | `brain/stream_guard.py` — each streamed line runs once | 4,169 (4169/4169) | 1.6x | `e8fb394` |
-| `rust/decide-local-rs` | `decide/local.py` — the offline heuristic decider (`--decider local`) | 22,957 (22957/22957) | 1.2x | `1fb8647` |
+| `rust/decide-local-rs` | `decide/local.py` — the offline heuristic decider (`--decider local`) | 22,957 (22957/22957) | 1.2x (the gate now measures the 169-line re-export; the 150-line text machinery lives in `rust/freefall-risk`, a plain library) | `1fb8647` |
 | `rust/instant-rs` | `instant.py` — the commands that need no model ("scroll down", "next tab", "zoom in", "press cmd+t", "open Safari", "again"), their command lines on a frame and the pointer-in-frame test; `platforms.resolve_platform` | 6,045 (6045/6045) | 1.9x | `1ad8464` |
 | `rust/egress-rs` | `safety/egress.py` — which providers and deciders a caller may pick: what stays on this computer (`is_local`, `stt_is_local`), `keep_local` / `keep_unnamed_local`, the allow-list `check`; plus `config.split_spec`, `config._is_loopback`, `config.check_base_url` | 3,025 (3025/3025) | 1.6x | `fc3a13e` |
 | `rust/prompt-rs` | `brain/prompt.py` — the planner prompt assembled per OS, client and mode (`system_prompt`: the app client's `open` lines, the overlay and element sections, the pointer lane, the language hint) and the per-turn context (`build_context`: task, transcript, notes, the user's app notes, the screenshot line in pixels or on the 0-1000 grid, cursor, elements, held modifiers, confirmed commands, feedback, hints, the mode line) plus `plain_note`; the speech-to-text language table it reads | 3,133 (3133/3133) | 0.8x | `c330576` |
 | `rust/catalog-rs` | `catalog.py`'s parsing — `parse` over OpenRouter and Vercel answers (which models drive Freefall: text output, image input, tools, context), `Catalog.filtered`, `Model.drives_freefall`, `_valid_cached_model`, `to_json` with its date line | 1,795 (1795/1795) | 1.9x | `0e4a92a` |
 | `rust/questions-rs` | `decide/base.py`'s five standard questions (`addressed_to_agent`, `target`, `step_done`, `risk`, `needs_replan`) — the wording every backend sees, in one place | 67 (67/67) | 0.6x | `06ed2be` |
 | `rust/app-notes-rs` | `app_notes.py`'s validation — `app_key` (how app names compare), `shown_name_hint`, and the `_check_app` / `_check_line` checks before a write; the rest of the module is locked file I/O | 514 (514/514) | 0.4x | `b4a79c3` |
+| `rust/fastpath-rs` | the safety gate's fast path — `fast_name_ok` (a field name the fast path understands and that names nothing sensitive: digits, one letter, an unknown script, Latin mixed with Cyrillic, a risk word or a sensitive stem in any reading all fail closed), `SENSITIVE_FIELD`, `SafetyGate.fast_field`, and the `commands.py` element helpers it stands on (`element_name`, `element_names`, `element_dialog`); on `freefall-risk` | 4,687 (4687/4687) | 0.2x | `c959d10` |
 
 `commands.py` (581 lines) and `act/keys.py`'s `parse_combo` are **not
 duplicated**: upstream's `clients/brain/lines` already has `commands.rs` and
@@ -96,16 +97,15 @@ Data-only surfaces (the API change `analyze` names for a class):
 
 ## Sensible, not yet ported (in the order worth doing them)
 
-1. **`tasks/routines.py` (196)** — portable steps from an acknowledged task. Sensible,
-   but it stands on things no crate can hand it yet: `SafetyGate.fast_field` →
-   `fast_name_ok` → `risky` + `SENSITIVE_FIELD` (gate.py's risk-word machinery,
-   which upstream's Rust gate does not carry), `decide.local.readings` /
-   `normalize` (ported inside `decide-local-rs`, a pyo3 crate another
-   rust-anything crate cannot link — the `PyInit__native` clash the links unit
-   hit), `redact` (the same, in `redact-rs`), and `commands.command_element` /
-   `element_dialog` with the `ACTIONABLE` / `MUTATING` sets. Order: move
-   `readings` and `redact` into plain library crates, port the gate's fast-path
-   name checks as their own unit, then routines.
+1. **`tasks/routines.py` (196)** — portable steps from an acknowledged task. Its
+   prerequisites are mostly in place now: the gate's `fast_field` /
+   `fast_name_ok` (`fastpath-rs`), `readings` / `normalize` / `risky`
+   (`freefall-risk`, the plain library `decide-local-rs` re-exports) and
+   `element_dialog` (`fastpath-rs`). What no crate can hand it yet: `redact`
+   (ported inside `redact-rs`, a pyo3 crate — the `PyInit__native` clash; move
+   it into a plain library the way `freefall-risk` was moved), and
+   `commands.command_element` with the `ACTIONABLE` / `MUTATING` sets. Order:
+   `freefall-redact`, then `command_element`, then routines.
 2. **`safety/`** rules beyond the gate upstream ports (confirm-before-send and
    the rest): each needs the same risk-word machinery as (1).
 
@@ -175,6 +175,20 @@ Data-only surfaces (the API change `analyze` names for a class):
 - `Model.drives_freefall` is `vision and tools` — the operand it stops on, not a
   bool; `Model(**fields)` has defaults for `context` and `tested` and CPython's
   own `**`-call errors, in its order (mapping, unexpected keyword, missing).
+- A `@staticmethod` the hook wraps must be rebound as a `staticmethod`
+  (`setattr(cls, name, wrapper)` makes it a plain method and every caller gains
+  an implicit first argument); the facade calls it without a gate object.
+- The bridge refuses to overwrite a crate in progress, so a keep list that
+  misses a public name (an `async def` is one — grep `^(async def|def|class)`)
+  leaves a generated binding with no port stub: move `port.rs` and `tables.rs`
+  aside, remove the crate, re-bridge with the full list, restore.
+- A generated table that goes through `rustfmt` is no longer byte-identical to
+  its generator's output; the byte-stability test compares with whitespace
+  removed, and the generator's run is followed by `cargo fmt` before any diff.
+- `unicodedata.category(ch) == "Nd"` and `unicodedata.name(ch).startswith(...)`
+  are generated range tables from the source interpreter (64 Nd ranges, 129
+  script ranges over the eight scripts the word lists cover): Rust's own `char`
+  methods read other Unicode properties.
 - The facade must be transparent. A first `shown_name_hint_flat` rewrote each
   pair with `tuple(pair)` before the live call, so a non-iterable pair raised
   `'NoneType' object is not iterable` from the facade before the module saw
