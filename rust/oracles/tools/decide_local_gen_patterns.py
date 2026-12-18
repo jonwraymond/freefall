@@ -1,4 +1,4 @@
-"""Write `rust/decide-local-rs/src/port/patterns.rs`: the local decider's regex
+"""Write `rust/freefall-risk/src/patterns.rs`: the local decider's regex
 sources and lookalike letters, read from the live module (never retyped).
 
     .venv/bin/python rust/oracles/tools/decide_local_gen_patterns.py
@@ -13,7 +13,7 @@ import unicodedata
 from freefall.decide import local as L
 
 ROOT = pathlib.Path(__file__).resolve().parents[3]
-OUT = ROOT / "rust" / "decide-local-rs" / "src" / "port" / "patterns.rs"
+OUT = ROOT / "rust" / "freefall-risk" / "src" / "patterns.rs"
 
 NAMES = [
     ("RISKY", L.RISKY),

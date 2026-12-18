@@ -1,0 +1,12 @@
+[package]
+name = "freefall-risk"
+version = "0.1.0"
+edition = "2024"
+description = "freefall's risk-word machinery (decide/local.py's normalize, strip_marks, readings, risky, risk_level), shared by the offline decider and the safety gate's fast path"
+publish = false
+
+[lib]
+
+[dependencies]
+freefall-pycompat = { path = "../../clients/brain/pycompat" }
+freefall-pytext = { path = "../pytext" }

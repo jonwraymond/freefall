@@ -32,6 +32,7 @@ version = "0.1.0"
 dependencies = [
  "freefall-pycompat",
  "freefall-pytext",
+ "freefall-risk",
  "pyo3",
  "serde",
  "serde_json",
@@ -74,6 +75,14 @@ dependencies = [
  "freefall-pycompat",
  "unicode-general-category",
  "unicode-normalization",
+]
+
+[[package]]
+name = "freefall-risk"
+version = "0.1.0"
+dependencies = [
+ "freefall-pycompat",
+ "freefall-pytext",
 ]
 
 [[package]]

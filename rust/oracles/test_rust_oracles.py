@@ -204,7 +204,7 @@ def test_decide_local_patterns_rs_is_what_the_module_compiles() -> None:
 
     sys.path.insert(0, str(ROOT / "rust/oracles/tools"))
     gen = importlib.import_module("decide_local_gen_patterns")
-    rs = (ROOT / "rust/decide-local-rs/src/port/patterns.rs").read_text()
+    rs = (ROOT / "rust/freefall-risk/src/patterns.rs").read_text()
     for name, rx in gen.NAMES:
         assert f"pub const {name}: &str = " in rs, name
     for a, b in live._LOOKALIKES.items():

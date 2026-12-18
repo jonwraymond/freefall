@@ -3,21 +3,16 @@
 //!
 //! On `freefall_pycompat` (Python `re` and `str`), on `freefall_pytext` for
 //! Python's own `casefold`, the NFC/NFD/NFKC forms and the Mn category. The
-//! regex sources and the lookalike letters are generated (`port/patterns.rs`).
+//! regex sources and the lookalike letters are generated (`freefall-risk/src/patterns.rs`).
 
 #![forbid(unsafe_code)]
 
-mod patterns;
-
-use freefall_pycompat::pattern::Flags;
-use freefall_pycompat::re::{PyRe, group};
 use freefall_pycompat::text::lower;
-use freefall_pytext::casefold;
-use freefall_pytext::unicodedata::{is_mn, nfc, nfd, nfkc};
+use freefall_risk::{
+    find_words, normalize as normalize_, res, risk_level as risk_level_, risky as risky_,
+    strip_marks as strip_marks_, translate,
+};
 use serde_json::{Map, Value, json};
-use std::sync::OnceLock;
-
-use patterns::LOOKALIKES;
 
 /// Port of `normalize` (`rust/oracles/decide_local/local_source.py:163`).
 pub fn normalize(text: String) -> Result<String, String> {
@@ -69,127 +64,6 @@ pub fn decider_name() -> Result<String, String> {
     Ok("local".to_string())
 }
 
-// ---- the module, as it reads in Python --------------------------------------
-
-struct Res {
-    risky: PyRe,
-    mild: PyRe,
-    imperative: PyRe,
-    risky_i18n: PyRe,
-    risky_i18n_plain: PyRe,
-    imperative_i18n: PyRe,
-    imperative_i18n_plain: PyRe,
-    invisible: PyRe,
-    marked_safe: PyRe,
-    word: PyRe,
-}
-
-fn res() -> &'static Res {
-    static RES: OnceLock<Res> = OnceLock::new();
-    RES.get_or_init(|| Res {
-        risky: PyRe::new(
-            patterns::RISKY,
-            Flags {
-                ignore_case: true,
-                ..Default::default()
-            },
-        ),
-        mild: PyRe::new(
-            patterns::MILD,
-            Flags {
-                ignore_case: true,
-                ..Default::default()
-            },
-        ),
-        imperative: PyRe::new(
-            patterns::IMPERATIVE,
-            Flags {
-                ignore_case: true,
-                ..Default::default()
-            },
-        ),
-        risky_i18n: PyRe::new(
-            patterns::RISKY_I18N,
-            Flags {
-                ignore_case: true,
-                ..Default::default()
-            },
-        ),
-        risky_i18n_plain: PyRe::plain(patterns::RISKY_I18N_PLAIN),
-        imperative_i18n: PyRe::new(
-            patterns::IMPERATIVE_I18N,
-            Flags {
-                ignore_case: true,
-                ..Default::default()
-            },
-        ),
-        imperative_i18n_plain: PyRe::plain(patterns::IMPERATIVE_I18N_PLAIN),
-        invisible: PyRe::plain(patterns::INVISIBLE),
-        marked_safe: PyRe::plain(patterns::MARKED_SAFE),
-        word: PyRe::plain(r"\w+"),
-    })
-}
-
-/// The text as a reader sees it: NFKC, invisible characters dropped, case folded.
-fn normalize_(text: &str) -> String {
-    let n = nfkc(text);
-    casefold(&res().invisible.sub(&n, 0, |_| String::new()))
-}
-
-/// The text without combining marks (Mn), recomposed.
-fn strip_marks_(text: &str) -> String {
-    let decomposed = nfd(text);
-    let kept: String = decomposed.chars().filter(|c| !is_mn(*c)).collect();
-    nfc(&kept)
-}
-
-/// `str.translate(_LOOKALIKES)`.
-fn translate(text: &str) -> String {
-    text.chars()
-        .map(|c| {
-            LOOKALIKES
-                .iter()
-                .find(|(k, _)| *k == c)
-                .map_or(c, |(_, v)| *v)
-        })
-        .collect()
-}
-
-/// `_match`: a risk word in any of the three lists.
-fn has_risk_word(text: &str) -> bool {
-    res().risky.is_search(text)
-        || res().risky_i18n.is_search(text)
-        || res().risky_i18n_plain.is_search(text)
-}
-
-/// `risky`: after `normalize`, read four ways. An underscore is read as a
-/// space, so `send_button` has the word boundary `send` needs.
-fn risky_(text: &str) -> bool {
-    let n = normalize_(text).replace('_', " ");
-    let stripped = strip_marks_(&res().marked_safe.sub(&n, 0, |_| " ".to_string()));
-    for t in [&n, &stripped] {
-        if has_risk_word(t) || has_risk_word(&translate(t)) {
-            return true;
-        }
-    }
-    false
-}
-
-/// `risk_level` over `levels` as a number (the source's `levels` may be any
-/// number once `decide` passes a question's `levels` through).
-fn risk_level_(text: &str, levels: f64) -> f64 {
-    let top = levels - 1.0;
-    if risky_(text) {
-        return top;
-    }
-    if res().mild.is_search(text) {
-        // `max(1, top // 2)`: the floor of the half, but at least 1.
-        return (top / 2.0).floor().max(1.0);
-    }
-    0.0
-}
-
-/// A question's field, as `Question(**fields)` would hold it.
 struct Fields<'a>(&'a Map<String, Value>);
 
 impl<'a> Fields<'a> {
@@ -335,14 +209,4 @@ fn py_sum(scores: &[f64]) -> f64 {
         total = t;
     }
     total + comp
-}
-
-/// `re.findall(r"\w+", s)`.
-fn find_words(s: &str) -> Vec<String> {
-    let mut out = Vec::new();
-    res().word.sub(s, 0, |c| {
-        out.push(group(c, 0).to_string());
-        String::new()
-    });
-    out
 }
