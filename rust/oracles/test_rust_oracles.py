@@ -663,3 +663,67 @@ def test_fastpath_tables_and_hook() -> None:
         env={**os.environ, "PYTHONPATH": f"{ROOT / 'rust/oracles'}:{ROOT / 'rust/oracles/tools'}"},
     )
     assert result.returncode == 0, result.stdout[-2000:] + result.stderr[-2000:]
+
+
+def test_routines_oracle_is_the_live_module() -> None:
+    """`routines_source.py` is `src/freefall/tasks/routines.py` with its relative imports made
+    absolute and nothing else; the flat readers and the recording agree with the live ones."""
+    import importlib
+
+    import freefall.tasks.routines as live
+
+    text = (ROOT / "rust/oracles/routines/routines_source.py").read_text()
+    assert not any(l.startswith("from .") for l in text.splitlines())
+    assert _without_imports(text) == _without_imports((ROOT / "src/freefall/tasks/routines.py").read_text())
+    sys.path.insert(0, str(ROOT / "rust/oracles"))
+    oracle = importlib.import_module("routines.routines")
+    request = "find the quarterly report and open it"
+    for value, limit in (("Open", 200), ("Bearer abcdefghijklmnop", 200), ("x" * 201, 200), ("", 512)):
+        assert oracle.public_line_flat(value, limit) == live._public_line(value, limit)
+    assert oracle.word_flat(request, 3) == live._word(request, 3) == "quarterly"
+    # Seven words: every index from 1 to len(words) is in range, so 6 is "open", not an error.
+    for good, word in ((1, "find"), (6, "open"), (7, "it")):
+        assert oracle.word_flat(request, good) == live._word(request, good) == word
+    # `type(index) is not int`: bool and float are refused even when they compare equal to a
+    # valid index.
+    for bad in (0, 8, -1, None, True, False, 1.0, "3"):
+        for call in (lambda b=bad: oracle.word_flat(request, b), lambda b=bad: live._word(request, b)):
+            try:
+                call()
+            except ValueError as exc:
+                assert str(exc) == "invalid routine word"
+            else:
+                raise AssertionError(f"{bad!r} was accepted")
+    step = {"action": "type", "role": "AXSearchField", "label": "Search", "word": 2}
+    assert oracle.step_read_flat(step, request, "routine step 1") == {
+        "action": "type", "role": "AXSearchField", "label": "Search", "word": 2,
+    } == dict(**{f: getattr(live.Step.read(step, request), f) for f in ("action", "role", "label", "word")})
+    for bad in ({"action": "press", "role": "AXWindow", "label": "Open"}, {"action": "press", "role": "AXButton", "label": "Open", "word": 2}, {"action": "press", "role": "AXButton"}):
+        for call in (lambda b=bad: oracle.step_read_flat(b, request, "routine step 1"), lambda b=bad: live.Step.read(b, request, "routine step 1")):
+            try:
+                call()
+            except ValueError as exc:
+                message = str(exc)
+        assert message.startswith("routine step 1: "), message
+    new = oracle.recording_new_flat(request, "Preview")
+    state = oracle.recording_acknowledge_flat(new, {"verb": "el_press", "args": {"element": {"role": "AXButton", "title": "Open"}}, "raw": "press #1"}, None)
+    assert state["steps"] == [{"action": "press", "role": "AXButton", "label": "Open", "word": None}] and state["eligible"] is True
+    assert oracle.recording_candidate_flat(state, "done") == {"request": request, "target": "Preview", "steps": [{"action": "press", "role": "AXButton", "label": "Open"}]}
+    assert oracle.recording_candidate_flat(state, "partial") is None
+
+
+def test_routines_tables_and_hook() -> None:
+    """`tables.rs` regenerates byte-stable; upstream's routine tests run green through the hook."""
+    tables = ROOT / "rust/routines-rs/src/port/tables.rs"
+    before = tables.read_bytes()
+    gen = subprocess_run([sys.executable, str(ROOT / "rust/oracles/tools/routines_gen_tables.py")], cwd=ROOT, capture_output=True, text=True)
+    assert gen.returncode == 0, gen.stderr[-2000:]
+    strip = lambda b: re.sub(rb"[,\s]", b"", b)  # rustfmt rewraps and adds trailing commas
+    assert strip(tables.read_bytes()) == strip(before)
+    result = subprocess_run(
+        [sys.executable, "-m", "pytest", "tests/test_routines.py", "tests/test_routine_steps.py", "tests/test_routine_errors.py",
+         "-p", "routines_oracle_hook", "-q", "-p", "no:cacheprovider"],
+        cwd=ROOT, capture_output=True, text=True,
+        env={**os.environ, "PYTHONPATH": f"{ROOT / 'rust/oracles'}:{ROOT / 'rust/oracles/tools'}"},
+    )
+    assert result.returncode == 0, result.stdout[-2000:] + result.stderr[-2000:]
