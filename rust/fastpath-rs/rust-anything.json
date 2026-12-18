@@ -1,0 +1,427 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/freefall",
+  "unit": "rust/oracles/fastpath/",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "fastpath-rs",
+  "exports": [
+    {
+      "name": "fast_name_ok_flat",
+      "file": "rust/oracles/fastpath/fastpath.py",
+      "line": 16,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "sensitive_field_flat",
+      "file": "rust/oracles/fastpath/fastpath.py",
+      "line": 21,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "element_name_flat",
+      "file": "rust/oracles/fastpath/fastpath.py",
+      "line": 26,
+      "params": [
+        {
+          "name": "el",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "element_names_flat",
+      "file": "rust/oracles/fastpath/fastpath.py",
+      "line": 31,
+      "params": [
+        {
+          "name": "el",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "element_dialog_flat",
+      "file": "rust/oracles/fastpath/fastpath.py",
+      "line": 36,
+      "params": [
+        {
+          "name": "el",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "fast_field_flat",
+      "file": "rust/oracles/fastpath/fastpath.py",
+      "line": 41,
+      "params": [
+        {
+          "name": "el",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "quote",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 121,
+      "reason": "kept on request"
+    },
+    {
+      "name": "element_name",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 130,
+      "reason": "kept on request"
+    },
+    {
+      "name": "element_role",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 140,
+      "reason": "kept on request"
+    },
+    {
+      "name": "element_describe",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 146,
+      "reason": "kept on request"
+    },
+    {
+      "name": "element_names",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 158,
+      "reason": "kept on request"
+    },
+    {
+      "name": "element_dialog",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 169,
+      "reason": "kept on request"
+    },
+    {
+      "name": "command_element",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 176,
+      "reason": "kept on request"
+    },
+    {
+      "name": "element_text",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 180,
+      "reason": "kept on request"
+    },
+    {
+      "name": "describe_command",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 188,
+      "reason": "kept on request"
+    },
+    {
+      "name": "parse_line",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 357,
+      "reason": "kept on request"
+    },
+    {
+      "name": "grid_to_px",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 568,
+      "reason": "kept on request"
+    },
+    {
+      "name": "grid_len_to_px",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 574,
+      "reason": "kept on request"
+    },
+    {
+      "name": "format_command",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 579,
+      "reason": "kept on request"
+    },
+    {
+      "name": "grid_to_frame",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 604,
+      "reason": "kept on request"
+    },
+    {
+      "name": "parse_all",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 690,
+      "reason": "kept on request"
+    },
+    {
+      "name": "coordinate_space",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 697,
+      "reason": "kept on request"
+    },
+    {
+      "name": "model_space",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 708,
+      "reason": "kept on request"
+    },
+    {
+      "name": "Command",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 196,
+      "reason": "class: kept on request"
+    },
+    {
+      "name": "Rejected",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 214,
+      "reason": "class: kept on request"
+    },
+    {
+      "name": "LineParser",
+      "file": "rust/oracles/fastpath/commands_source.py",
+      "line": 630,
+      "reason": "class: kept on request"
+    },
+    {
+      "name": "windows_deny_v1",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 366,
+      "reason": "kept on request"
+    },
+    {
+      "name": "prose_start",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 451,
+      "reason": "kept on request"
+    },
+    {
+      "name": "windows_asks",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 480,
+      "reason": "kept on request"
+    },
+    {
+      "name": "windows_deny",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 495,
+      "reason": "kept on request"
+    },
+    {
+      "name": "at_command_position",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 545,
+      "reason": "kept on request"
+    },
+    {
+      "name": "starts_freefall_agent",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 566,
+      "reason": "kept on request"
+    },
+    {
+      "name": "ansi_c_strings",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1039,
+      "reason": "kept on request"
+    },
+    {
+      "name": "ansi_c_strings_v1",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1090,
+      "reason": "kept on request"
+    },
+    {
+      "name": "ansi_c_spells_command",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1095,
+      "reason": "kept on request"
+    },
+    {
+      "name": "join_continuations",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1130,
+      "reason": "kept on request"
+    },
+    {
+      "name": "normalize_for_deny",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1137,
+      "reason": "kept on request"
+    },
+    {
+      "name": "normalize_for_deny_v1",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1177,
+      "reason": "kept on request"
+    },
+    {
+      "name": "presses_return",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1220,
+      "reason": "kept on request"
+    },
+    {
+      "name": "search_or_address_field",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1228,
+      "reason": "kept on request"
+    },
+    {
+      "name": "element_surroundings",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1305,
+      "reason": "kept on request"
+    },
+    {
+      "name": "editor_text_area",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1316,
+      "reason": "kept on request"
+    },
+    {
+      "name": "return_may_send",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1332,
+      "reason": "kept on request"
+    },
+    {
+      "name": "is_focus_key",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1343,
+      "reason": "kept on request"
+    },
+    {
+      "name": "has_line_break",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1354,
+      "reason": "kept on request"
+    },
+    {
+      "name": "presses_focus",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1358,
+      "reason": "kept on request"
+    },
+    {
+      "name": "leaves_field_at",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1366,
+      "reason": "kept on request"
+    },
+    {
+      "name": "line_after",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1407,
+      "reason": "kept on request"
+    },
+    {
+      "name": "typed_key",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1421,
+      "reason": "kept on request"
+    },
+    {
+      "name": "fast_name_ok",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1550,
+      "reason": "kept on request"
+    },
+    {
+      "name": "plain_line",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1574,
+      "reason": "kept on request"
+    },
+    {
+      "name": "normalized_score",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1590,
+      "reason": "kept on request"
+    },
+    {
+      "name": "risk_answer",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1610,
+      "reason": "kept on request"
+    },
+    {
+      "name": "terminal_confirm",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 2109,
+      "reason": "kept on request"
+    },
+    {
+      "name": "TypedLine",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1399,
+      "reason": "class: kept on request"
+    },
+    {
+      "name": "Verdict",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1581,
+      "reason": "class: kept on request"
+    },
+    {
+      "name": "SafetyGate",
+      "file": "rust/oracles/fastpath/gate_source.py",
+      "line": 1619,
+      "reason": "class: kept on request"
+    }
+  ]
+}

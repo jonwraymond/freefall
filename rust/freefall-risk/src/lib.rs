@@ -91,6 +91,13 @@ pub fn strip_marks(text: &str) -> String {
     nfc(&kept)
 }
 
+/// `readings`: the text read four ways — as is, without marks, each translated.
+pub fn readings(text: &str) -> Vec<String> {
+    let n = normalize(text);
+    let s = strip_marks(&n);
+    vec![n.clone(), s.clone(), translate(&n), translate(&s)]
+}
+
 /// `str.translate(_LOOKALIKES)`.
 pub fn translate(text: &str) -> String {
     text.chars()

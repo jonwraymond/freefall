@@ -9,8 +9,8 @@
 
 use freefall_pycompat::text::lower;
 use freefall_risk::{
-    find_words, normalize as normalize_, res, risk_level as risk_level_, risky as risky_,
-    strip_marks as strip_marks_, translate,
+    find_words, normalize as normalize_, readings as readings_, res, risk_level as risk_level_,
+    risky as risky_, strip_marks as strip_marks_,
 };
 use serde_json::{Map, Value, json};
 
@@ -26,9 +26,7 @@ pub fn strip_marks(text: String) -> Result<String, String> {
 
 /// Port of `readings` (`rust/oracles/decide_local/local_source.py:184`).
 pub fn readings(text: String) -> Result<Vec<String>, String> {
-    let n = normalize_(&text);
-    let s = strip_marks_(&n);
-    Ok(vec![n.clone(), s.clone(), translate(&n), translate(&s)])
+    Ok(readings_(&text))
 }
 
 /// Port of `risky` (`rust/oracles/decide_local/local_source.py:196`).

@@ -615,3 +615,49 @@ def test_app_notes_hook_agrees_with_the_live_module() -> None:
         env={**os.environ, "PYTHONPATH": f"{ROOT / 'rust/oracles'}:{ROOT / 'rust/oracles/tools'}"},
     )
     assert result.returncode == 0, result.stdout[-2000:] + result.stderr[-2000:]
+
+
+def _without_imports(text: str) -> str:
+    return "".join(l for l in text.splitlines(keepends=True) if not l.startswith(("from .", "from freefall", "import freefall")))
+
+
+def test_fastpath_oracle_is_the_live_modules() -> None:
+    """`gate_source.py` and `commands_source.py` are the live modules with relative imports
+    made absolute and nothing else; the flat functions agree with the live ones."""
+    import importlib
+
+    import freefall.commands as cmd
+    import freefall.safety.gate as gate
+
+    for copy, live in (("gate_source.py", "src/freefall/safety/gate.py"), ("commands_source.py", "src/freefall/commands.py")):
+        text = (ROOT / "rust/oracles/fastpath" / copy).read_text()
+        assert not any(l.startswith("from .") for l in text.splitlines()), copy
+        assert _without_imports(text) == _without_imports((ROOT / live).read_text()), copy
+    sys.path.insert(0, str(ROOT / "rust/oracles"))
+    oracle = importlib.import_module("fastpath.fastpath")
+    for name in ("Search", "Password", "Digit 1", "Сard", "ユーザー名", "שם", "user id", "To", "ᵃᵇ"):
+        assert oracle.fast_name_ok_flat(name) == gate.fast_name_ok(name), name
+        assert oracle.sensitive_field_flat(name) == bool(gate.SENSITIVE_FIELD.search(name)), name
+    for el in ({"role": "AXTextField", "title": "Search"}, {"role": "AXTextField", "title": "Password"}, {"role": "AXSearchField", "ancestor": "Toolbar"},
+               {"role": "AXTextField", "title": "Search", "dialog": "Delete?"}, {"role": "AXTextField", "title": "Search", "subrole": "SecureTextField"}, {"title": "Search"}):
+        assert oracle.fast_field_flat(el) == gate.SafetyGate.fast_field(el), el
+        assert oracle.element_name_flat(el) == cmd.element_name(el), el
+        assert oracle.element_names_flat(el) == cmd.element_names(el), el
+        assert oracle.element_dialog_flat(el) == cmd.element_dialog(el), el
+    assert gate.fast_name_ok("Search") and not gate.fast_name_ok("Сard") and not gate.fast_name_ok("Digit 1")
+
+
+def test_fastpath_tables_and_hook() -> None:
+    """`tables.rs` regenerates byte-stable from the live modules; upstream's fast-path test runs green through the hook."""
+    tables = ROOT / "rust/fastpath-rs/src/port/tables.rs"
+    before = tables.read_bytes()
+    gen = subprocess_run([sys.executable, str(ROOT / "rust/oracles/tools/fastpath_gen_tables.py")], cwd=ROOT, capture_output=True, text=True)
+    assert gen.returncode == 0, gen.stderr[-2000:]
+    # The committed file has been through rustfmt; the generator's raw output differs only in whitespace.
+    assert b"".join(tables.read_bytes().split()) == b"".join(before.split())
+    result = subprocess_run(
+        [sys.executable, "-m", "pytest", "tests/test_gate_fast_path.py", "-p", "fastpath_oracle_hook", "-q", "-p", "no:cacheprovider"],
+        cwd=ROOT, capture_output=True, text=True,
+        env={**os.environ, "PYTHONPATH": f"{ROOT / 'rust/oracles'}:{ROOT / 'rust/oracles/tools'}"},
+    )
+    assert result.returncode == 0, result.stdout[-2000:] + result.stderr[-2000:]
